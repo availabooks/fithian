@@ -5,5 +5,113 @@
   ],
   "appSlug": "fithian",
   "pagesProjectName": "book-fithian",
-  "cloudflareAccountId": "0bfdb544606ce71a8c67be03fabd48ee"
+  "cloudflareAccountId": "0bfdb544606ce71a8c67be03fabd48ee",
+  "versions": {
+    "default": {
+      "chapters": [
+        {
+          "id": "title-and-preface",
+          "title": "Title Page & Preface",
+          "filename": "1.html"
+        },
+        {
+          "id": "virginia-golden-age",
+          "title": "Introduction I: Virginia During the Golden Age",
+          "filename": "2.html"
+        },
+        {
+          "id": "fithian-and-carters",
+          "title": "Introduction II: Philip Fithian and the Carter Family",
+          "filename": "3.html"
+        },
+        {
+          "id": "july-1773",
+          "title": "July 1773",
+          "filename": "4.html"
+        },
+        {
+          "id": "august-1773",
+          "title": "August 1773",
+          "filename": "5.html"
+        },
+        {
+          "id": "september-1773",
+          "title": "September 1773",
+          "filename": "6.html"
+        },
+        {
+          "id": "october-1773",
+          "title": "October 1773",
+          "filename": "7.html"
+        },
+        {
+          "id": "november-1773",
+          "title": "November 1773",
+          "filename": "8.html"
+        },
+        {
+          "id": "december-1773",
+          "title": "December 1773",
+          "filename": "9.html"
+        },
+        {
+          "id": "january-1774",
+          "title": "January 1774",
+          "filename": "10.html"
+        },
+        {
+          "id": "february-1774",
+          "title": "February 1774",
+          "filename": "11.html"
+        },
+        {
+          "id": "march-1774",
+          "title": "March 1774",
+          "filename": "12.html"
+        },
+        {
+          "id": "april-1774",
+          "title": "April 1774",
+          "filename": "13.html"
+        },
+        {
+          "id": "may-1774",
+          "title": "May 1774",
+          "filename": "14.html"
+        },
+        {
+          "id": "june-1774",
+          "title": "June 1774",
+          "filename": "15.html"
+        },
+        {
+          "id": "july-1774",
+          "title": "July 1774",
+          "filename": "16.html"
+        },
+        {
+          "id": "august-1774",
+          "title": "August 1774",
+          "filename": "17.html"
+        },
+        {
+          "id": "september-1774",
+          "title": "September 1774",
+          "filename": "18.html"
+        },
+        {
+          "id": "october-1774",
+          "title": "October 1774",
+          "filename": "19.html"
+        },
+        {
+          "id": "appendix-library-catalogue",
+          "title": "Appendix: Catalogue of Robert Carter's Library",
+          "filename": "20.html"
+        }
+      ]
+    }
+  },
+  "system": "dev",
+  "chapterLabel": "Chapter"
 }
