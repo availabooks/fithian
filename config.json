@@ -115,5 +115,6 @@
     }
   },
   "system": "dev",
-  "chapterLabel": "Chapter"
+  "chapterLabel": "Chapter",
+  "audioEnabled": true
 }
