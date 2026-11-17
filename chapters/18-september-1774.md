@@ -143,9 +143,11 @@ Warm to day, but dry & clear. Mr *Leech* & Mr *Hodge* spent last evening with us
 
 Nomini Hall Septr: 29th. 1774.
 
+::: {lang=la}
 "Aetas Parentum, pejor avis, tulit\
 Nos nequiores; mox daturos\
 Progeniem vitiosiorem."
+:::
 
 Sir.\
 
