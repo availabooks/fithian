@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Journal & Letters of Philip Vickers Fithian</title>
+<!-- external libraries -->
+<script src="https://unpkg.com/turndown/dist/turndown.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/vanjs-org/van/public/van-1.6.1.nomodule.min.js" type="text/javascript"></script>
+<!-- font links -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet"/>
+<!-- button icon -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link rel="stylesheet" href="https://availabooks.org/dev/css.css"/>
+<script src="https://availabooks.org/dev/reader-store.js" defer></script>
+<script src="https://availabooks.org/dev/synced-storage.js" defer></script>
+<script src="https://availabooks.org/dev/notes-store.js" defer></script>
+<script src="https://availabooks.org/dev/save-status.js" defer></script>
+<script src="https://availabooks.org/dev/page-volume.js" defer></script>
+<script src="https://availabooks.org/dev/system.js" defer></script>
+<script src="https://availabooks.org/dev/audio-player.js" defer></script>
+<script src="https://availabooks.org/dev/feedback.js" defer></script>
+<script src="https://availabooks.org/dev/annotations-anchor.js" defer></script>
+<script src="https://availabooks.org/dev/annotations.js" defer></script>
+<script type="text/javascript">
+	// `|| location.origin` matters even though https://availabooks.org is
+	// usually "" (root-relative, see the <head> comment above): several
+	// frozen tools/system-files modules (assessment.js, sql.js) branch on
+	// `window.SYSTEM_FILES_BASE` being *truthy* to decide "are we
+	// Cloudflare-hosted at all" before building their own lazy-load URLs —
+	// an empty string would read as false and misroute them into decommissioned
+	// Blogger-JSONP code. This keeps the static tags above root-relative
+	// (fast, no extra hop) while still giving those modules a real,
+	// always-truthy origin to build their own dev-relative
+	// URLs from.
+	const SYSTEM_FILES_BASE = "https://availabooks.org" || location.origin
+	const SYSTEM_VERSION = "dev"
+	// Mirrored onto window so other system modules (sql.js, assessment.js,
+	// etc.) can still build SYSTEM_FILES_BASE/SYSTEM_VERSION-relative URLs
+	// for scripts they only decide to lazily load once the page is already
+	// running (e.g. sql-grader.js).
+	window.SYSTEM_FILES_BASE = SYSTEM_FILES_BASE
+	window.SYSTEM_VERSION = SYSTEM_VERSION
+
+    function loadCrossOrigin(src){
+        const script = document.createElement("script");
+        script.src = src
+        document.head.appendChild(script);
+    }
+
+    // Still needed: other frozen system modules (sql.js, websql.js,
+    // assessment.js) make their own independent Blogger JSONP calls with
+    // &callback=loadCode — this isn't dead code just because our own
+    // system.js/css.css loading stopped using it.
+    function loadCode(x){
+      injectJs(x.feed.entry[0].content.$t)
+    }
+
+    function injectJs(code){
+      const s = document.createElement(`script`)
+      s.replaceChildren(code)
+      document.head.appendChild(s)
+    }
+
+    function loadBook() {
+      // Unlike Blogger, this page's own origin serves book.json as a plain
+      // static JSON asset (see staticSite.js's buildBookJson) — no feed
+      // shape to unwrap, just fetch and hand it to initialize(). Relative
+      // (not root-relative) so it still resolves correctly when served
+      // under a path prefix (e.g. availabooks.org/js/).
+      fetch('book.json')
+        .then((response) => response.json())
+        .then((bookInfo) => initialize(bookInfo));
+    }
+  </script>
+</head>
+<body>
+<div id="msg-galley"></div>
+<div class="index-boxnbt">
+<header class="entry-header" style="display:flex;align-items:center;justify-content:space-between;">
+<button type="button" class="material-symbols-outlined menu-button open-menu-button" onclick="showMenu()" aria-label="Contents and tools" aria-controls="menu" aria-expanded="false">menu</button>
+<h1 class="post-title entry-title" itemprop="headline"><span id='title'>August 1773</span></h1>
+<button type="button" class="material-symbols-outlined menu-button login-button" onclick="handleLogin()" title="Log in" aria-label="Log in" aria-expanded="false">person</button>
+</header>
+<div id="menu" role="dialog" aria-label="Contents and tools" hidden></div>
+<div class="post-body entry-content" data-pagefind-body><h1 data-pagefind-meta="title" data-block-id="pd6f6g" data-audio-id="pd6f6g">Chapter 5: August 1773</h1><h2 data-number="5.1" id="sunday.-august-1" data-block-id="cwyz7i" data-audio-id="cwyz7i"><span class="header-section-number">5.1</span> Sunday. August 1:</h2>
+<p data-block-id="kaetb3" data-audio-id="kaetb3">Rose pretty early. Attended the Funeral of Mr <em>Hugh Stethern</em>. who died yesterday morning. Many are now ill of what is called the <em>Fall Fever</em>.</p>
+<p data-block-id="5wp7pq" data-audio-id="5wp7pq">Mr <em>Hunter</em><a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> preached both Parts of the Day.</p>
+<h2 data-number="5.2" id="monday-august-2" data-block-id="466r71" data-audio-id="466r71"><span class="header-section-number">5.2</span> Monday August 2</h2>
+<p data-block-id="wdb83z" data-audio-id="wdb83z">Concluded, this Day, with the Concurrence of Mr <em>Hunter</em>, to set of for Princeton, &amp; know of Dr Witherspoon something more particular concerning the Proposal for my going to <em>Virginia</em>. Busy all the Afternoon in preparing to go.—Evening very hot. Went on foot to the Stage.—Drank a Bowl of Punch with Mr <em>Richard</em> Howel, &amp; to bed by ten.</p>
+<h2 data-number="5.3" id="monday-august-9" data-block-id="uy8iiu" data-audio-id="uy8iiu"><span class="header-section-number">5.3</span> Monday August 9</h2>
+<p data-block-id="qcrxz0" data-audio-id="qcrxz0">Waited on Dr Witherspoon, about nine o Clock, to hear his Proposal for my going to <em>Virginia</em>—He read me a Letter which he receivd from Col: Carter, &amp; proposed the following Terms—To teach his Children, five Daughters, &amp; three Sons, who are from five to seventeen years Old—The young Ladies are to be taught the English Language. And the Boys are to study the English Language carefully; &amp; to be instructed in the Latin, &amp; Greek—And he proposes to give thirty five Pounds Sterling, which is about Sixty Pounds currency; Provide all Accommodations; Allow him the undisturbed Use of a Room; And the Use of his own Library; find Provender for a Horse; &amp; a Servant to Wait—</p>
+<p><img src="https://www.gutenberg.org/files/40044/40044-h/images/illus-037.jpg" title="Man in nightcap. Is it the doctor?" width="400" height="368" alt="Man in nightcap"></p>
+<p data-block-id="pebmbq" data-audio-id="pebmbq">—By the Advice of the Dr &amp; his Recommendation of the Gentleman, &amp; the Place, I accepted the Offer, &amp; agreed to go in the Fall into <em>Virginia</em>—</p>
+<p data-block-id="cgx77e" data-audio-id="cgx77e">I took this morning, from Dr Wiggins, a Balsam that has removed the Pain wholly from my Breast; he called it the Balsam of <em>Cappewee</em>. Probably I spell it Wrong.</p>
+<h2 data-number="5.4" id="teusday-august-17" data-block-id="1nh18v" data-audio-id="1nh18v"><span class="header-section-number">5.4</span> Teusday August 17</h2>
+<p data-block-id="rzfg4g" data-audio-id="rzfg4g">Rose at seven—Very much fatigued with yesterdays Ride—Found the Students well; &amp; the Seniors in particular In high Spirits on their Expectation of speedy Liberty—I begin to grow sick of my Virginia Voyage; But sick or sorry I must away—I waited on the Dr, But he has yet received no Intelligence.</p>
+<p data-block-id="pfx45m" data-audio-id="pfx45m">After Evening-Prayrs, by particular Requests, I attended in the respectful Whigg-Society<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a>—The Members are Orderly—Their Exercises are well chosen—And generally well-conducted; &amp; as to speaking, &amp; Composition well-performed—</p>
+<p data-block-id="oug9ox" data-audio-id="oug9ox">They conferrd Degrees formally on Six who are to be graduated in the College the ensuing Commencement. The Moderator for the Time being confers the Degree; The Formula is short &amp; eligant, &amp; pronounced in latin—They give also Diploma's, in Latin likewise, which are plain &amp; full.</p>
+<p data-block-id="ukq55z" data-audio-id="ukq55z">Expence of this Day.<br>
+For the Hire of our Carriage 10s.<br>
+For a Bowl of Punch 1s/6d<br>
+For a Glass of Bitters 4d Sum 11s 10d.<br>
+</p>
+<h2 data-number="5.5" id="letter-of-philip-v.-fithian-to-elizabeth-beatty" data-block-id="r9y8dx" data-audio-id="r9y8dx"><span class="header-section-number">5.5</span> Letter of Philip V. Fithian To Elizabeth Beatty</h2>
+<p data-block-id="xykcxt" data-audio-id="xykcxt">Prince-ton. August 17th: 1773.</p>
+<p data-block-id="2pm617" data-audio-id="2pm617">To Laura.<br>
+</p>
+<p data-block-id="52496j" data-audio-id="52496j">If I could only tell you the Incidents of Yesterday, you would laugh as loud &amp; as cordially as ever—Smith did all the Oddities of Miss Cateness.</p>
+<p data-block-id="ws7ppl" data-audio-id="ws7ppl">I was, &amp; for my Life, could not avoid, being dumpish &amp; melancholy, in the midst of Humour &amp; Pleasantry—Smith<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> was in great Distress on Account of his approaching Examination; He is in the Senior-Class, &amp; that Class is to be examined for their Degree tomorrow, so that he too was sour all Day.—Directly opposite to both was your Brother; he was noisy, &amp; troublesome; We dined at Mr Irwin's. Your Brother kindly rode with us to the Ferry, where we parted; he for Mr McConkey's; We for Princeton. I am to day happy as Amusements &amp; good-Company, in this lovely Habitation of the Muses, can render me.</p>
+<p data-block-id="76svnx" data-audio-id="76svnx">There is yet, among my Acquaintances, a young Lady; &amp; She is also, I firmly believe, one of your most agreeable Intimates, whose Friendship I think so valuable, &amp; whose Manner every Way, is so peculiarly engaging, that if you should soon see her, whom you have sometimes heard me call Laura, give my Duty, my Love to her, &amp; acquaint her with what I have often told you of her, that She is, in my undisguised Oppinion, "A Pattern for Female Excellence."</p>
+<p data-block-id="tyfzw1" data-audio-id="tyfzw1">Tell her also, that a singular, &amp; very important Occurrence, which has lately presented itself to me, seems to make it necessary, if it be any how agreeable to her, She should in some Way, chosen by Herself, signify to you that I may thereby know, whether She favours or dislikes what I have told her.</p>
+<p data-block-id="laavj6" data-audio-id="laavj6">I assure you, Madam, so strong is the Esteem I have for that dear Girl, which certainly I shall ever retain, that neither, Place, nor Time, nor any Alteration in my Condition of Life, will blot it out.</p>
+<p data-block-id="xeg4il" data-audio-id="xeg4il">This, however, I intrust only to you, &amp; put so great Confidence in the many Expressions of your Friendship for me, that I hope you will use your Influence to persuade her that what I write is Truth.</p>
+<p data-block-id="wcvbde" data-audio-id="wcvbde">I expect to leave Deerfield<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> &amp; go Home next Week; But I am not determined yet upon going to Virginia. Dr Witherspoon desires &amp; advises me to go—My Directors here seem backward, &amp; rather unwilling.—I myself Am yet in doubt—But, on the Whole, it is probable I shall go down in October. But whether I do the one or the other I am always</p>
+<p data-block-id="d5hn2i" data-audio-id="d5hn2i">Yours,</p>
+<p data-block-id="4ekvkk" data-audio-id="4ekvkk">Philip. V Fithian.<br>
+</p>
+<h2 data-number="5.6" id="monday-august-30" data-block-id="bp9ywt" data-audio-id="bp9ywt"><span class="header-section-number">5.6</span> Monday August 30</h2>
+<p data-block-id="7bl7l8" data-audio-id="7bl7l8">Rose by half after six—Wrote a Letter to Dr Witherspoon concerning my going to Virginia—I hear that many of my Friends in this Place are unwilling I should go—I am indeed in a Dilimma—But I have agreed—Well, I must away—And I hope in the Kindness of him who was my Fathers God, &amp; has been the Guide of my Youth, that he will save me from being corrupted, or carried away with the Vices which prevail in that Country—Wrote a Letter to And: Hunter—In the Evening, rode with my Letters, to the Stage—Saw there by Chance, the famous Miss <em>Betsy Elmore</em>: famous for <em>Wit</em>, Extensive Knowledge, but especially for <em>Volubility of Tongue</em>—</p>
+<h2 data-number="5.7" id="letter-of-philip-v.-fithian-to-dr.-witherspoon" data-block-id="9iyjvt" data-audio-id="9iyjvt"><span class="header-section-number">5.7</span> Letter of Philip V. Fithian To Dr. Witherspoon</h2>
+<p data-block-id="8w2hhk" data-audio-id="8w2hhk">Greenwich august 30th 1773.</p>
+<p data-block-id="1nbs7t" data-audio-id="1nbs7t"><em>Revd Sir.</em><br>
+</p>
+<p data-block-id="alk2ib"><span class="audio-chunk" data-audio-id="83bzro">I am sorry that I may inform you of the dissattisfaction which my friends in general since my return home seem to discover, with my intention of going this fall to <em>Virginia</em>. However willing I am myself to accept the proposal and go, it will not be easy to break through the entreaties of those who are my neares[t] relations, and who have all along, with the warmest friendship interested themselves to procure my welfare. I do not intend by any means, abruptly to decline the fulfilling my agreement, but only desire to know, if there are not some to be found among the late Seniors who would willingly discharge me by accepting the offer themselves. </span><span class="audio-chunk" data-audio-id="mqs3rq">If not I have only further to beg, that you would be pleased, Revd Sir, to favour me with the proposal of the gentleman; and so soon as there is a return from him, I shall be glad to know the time when I must leave home;</span></p>
+<p data-block-id="yqi90e" data-audio-id="yqi90e">I am Revd Sir,<br>
+with great respect<br>
+your humble Servt</p>
+<p data-block-id="d805b6" data-audio-id="d805b6">Philip V. Fithian<br>
+</p>
+<p data-block-id="yyz93o" data-audio-id="yyz93o">P. S. Letters come safe sent by the princeton stage, and directed to me at Greenwich.</p>
+<h2 data-number="5.8" id="philip-v.-fithian-to-elizabeth-beatty" data-block-id="9jxnqr" data-audio-id="9jxnqr"><span class="header-section-number">5.8</span> Philip V. Fithian To Elizabeth Beatty</h2>
+<p data-block-id="bnea9i" data-audio-id="bnea9i">Princeton. August 31. 1773.</p>
+<p data-block-id="2pm617-2" data-audio-id="2pm617-2">To Laura.<br>
+</p>
+<p data-block-id="glaq7z" data-audio-id="glaq7z">As an old Sinner, who has been long accustomed to Mishief, cannot bear to think of quitting his much-loved Practice; so I, from Time to Time, with few Returns, am intruding my Epistles upon you.</p>
+<p data-block-id="6p3hps" data-audio-id="6p3hps">I have just been reading Yorrick's celebrated Letters to Eliza: They are familiar—They are plain—They are beautiful. I love Eliza, from the admirable Description he has given of her: But possibly he has been wholly romantic; &amp; only painted the Woman he could love; or, if has given his own candid Sentiments, &amp; described that Woman in Truth; There is in America an Eliza I would venture, from Yorricks own Picture, to set against it; &amp; let Yorrick himself be Judge, should I venture never so largely, I am sure I should succeed—</p>
+<p data-block-id="deou7f" data-audio-id="deou7f">I was, yesterday, at Deerfield, &amp; heard News enough—I was told that a civil, good looking Gentleman; who had been lately from N—n, told them he saw me there with you—That I was wild, &amp; noisy—He thinks I shall make a damn'd droll Figure in a Pulpit, with Powdered-Hair; a long Cue; &amp; deep Ruffles!—I fancy myself it would appear odd!—I was told there also every Circumstance of our Ride from Princeton to N—n. Of my being with your Brother in Philadelphia as I went up, &amp; returned—Of almost the whole of my Company &amp; Conduct while in Town.</p>
+<p data-block-id="jhozb3" data-audio-id="jhozb3">It is something curious, tho' by no Means troublesome, that every part of my Behaviour, is in whatever Place I go, so circumstantially inspected.—I shall suppress all I heard of you, only that you are soon to be married, &amp; I should not have mentioned this, but that I might let you know it was told in Triumph to dash me!—Yet if it had wounded my Soul I would have sustained &amp; concealed the Pain, to outbrave such Insolence! I cannot help, however, when I am alone in my Chamber, reflecting on the Danger of the Impropriety I may possibly be guilty of in thus continuing my Intimacy with you.</p>
+<p data-block-id="fq7ai8" data-audio-id="fq7ai8">But I turn it all off with a Smile, &amp;, if the Report be true, with a Wish, in the Language of the Poet Walter to a Lady of his Acquaintance "That you may possess all your Wishes, as to earthly Happiness &amp; Comfort, in the Society of him whom you have preferr'd to the rest of Men; &amp; that you may feel as much for him, of that Anxiety which arises from Esteem, as others have felt for you"—I am going, next Month to Virginia, unless the Remonstrances of my Relations prevail with me to decline it.</p>
+<p data-block-id="biqpbm" data-audio-id="biqpbm">But on I go little thinking how much I may incur your Censure by writing so freely, &amp; so long—O Laura, I wish most ardently, that I could with Propriety, from the present Moment, spend all my hours near your Person.—They would then, with their purple Wings, fly along through the Sorrows, &amp; Tumults of Life, wholly unnoticed.</p>
+<p data-block-id="21ypmu" data-audio-id="21ypmu">Laura, yours</p>
+<p data-block-id="h1h12e" data-audio-id="h1h12e">Philip. V. Fithian.</p>
+<h2 data-number="5.9" id="andrew-hunter-to-philip-fithian" data-block-id="rx1ho1" data-audio-id="rx1ho1"><span class="header-section-number">5.9</span> Andrew Hunter To Philip Fithian</h2>
+<p data-block-id="dsw1f3" data-audio-id="dsw1f3">Nassau Hall Septr 6th 1773</p>
+<p data-block-id="jpoyv4" data-audio-id="jpoyv4">Dr Sir.<br>
+</p>
+<p data-block-id="2hc1yy" data-audio-id="2hc1yy">I am very sorry that I cannot answer your letter so much to your satisfaction as I could desire. Doctor Witherspoon is gone to New-England to the convention and is not expected home 'till the latter end of this week—he received no account from Virginia before he went from home. You may trust that I will let you know when ever I can hear any thing related to your prospect of going to the southward.</p>
+<p data-block-id="d2bg4a" data-audio-id="d2bg4a">Mr Imlay<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> is gone from College and is not expected back 'till near commencement, however I have talked with some of his acquaintances, and they say he expects to go.</p>
+<p data-block-id="2pnzjh" data-audio-id="2pnzjh">I would have the spelling of your name corrected, but the catalogue is sent off, and I suppose by this time is in the press. I must thank you for the good news you give me concerning the young lady's health.</p>
+<p data-block-id="1yfbv8" data-audio-id="1yfbv8">I was very uneasy about the account we heard before you left princeton.</p>
+<p data-block-id="nnr0kg" data-audio-id="nnr0kg">We go on pretty well in College, but I hope we shall have two or three of the <em>possessed swine</em> turned off when the Doctor comes home.</p>
+<p data-block-id="jokeh0" data-audio-id="jokeh0">Do write me every week and give what news you can.</p>
+<p data-block-id="3xi804" data-audio-id="3xi804">I am, Sir,<br>
+Your friend.</p>
+<p data-block-id="hqan54-2" data-audio-id="hqan54-2">Andw Hunter.<br>
+</p>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>The Reverend Andrew Hunter.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>The American Whig Society and the Cliosophic Society were rival literary organizations at the College of New Jersey at Princeton.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>William R. Smith, who was one of Fithian's classmates, was afterwards ordained as a Presbyterian minister. Cf. Williams, ed., <em>Fithian</em>, p. 34, fn. 2.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>Fithian was studying theology in Deerfield under the supervision of the Reverend Enoch Green, at the same time he was being taught Hebrew by Andrew Hunter, Sr., in nearby Greenwich.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>William Eugene Imlay was graduated at Princeton in 1773. Cf. Williams, ed., <em>Fithian</em>, p. 41.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+<script type="application/json" id="audio-manifest">[{"id":"pd6f6g","src":"/audio/fithian/pd6f6g.mp3"},{"id":"cwyz7i","src":"/audio/fithian/cwyz7i.mp3"},{"id":"kaetb3","src":"/audio/fithian/kaetb3.mp3"},{"id":"5wp7pq","src":"/audio/fithian/5wp7pq.mp3"},{"id":"466r71","src":"/audio/fithian/466r71.mp3"},{"id":"wdb83z","src":"/audio/fithian/wdb83z.mp3"},{"id":"uy8iiu","src":"/audio/fithian/uy8iiu.mp3"},{"id":"qcrxz0","src":"/audio/fithian/qcrxz0.mp3"},{"id":"pebmbq","src":"/audio/fithian/pebmbq.mp3"},{"id":"cgx77e","src":"/audio/fithian/cgx77e.mp3"},{"id":"1nh18v","src":"/audio/fithian/1nh18v.mp3"},{"id":"rzfg4g","src":"/audio/fithian/rzfg4g.mp3"},{"id":"pfx45m","src":"/audio/fithian/pfx45m.mp3"},{"id":"oug9ox","src":"/audio/fithian/oug9ox.mp3"},{"id":"ukq55z","src":"/audio/fithian/ukq55z.mp3"},{"id":"r9y8dx","src":"/audio/fithian/r9y8dx.mp3"},{"id":"xykcxt","src":"/audio/fithian/xykcxt.mp3"},{"id":"2pm617","src":"/audio/fithian/2pm617.mp3"},{"id":"52496j","src":"/audio/fithian/52496j.mp3"},{"id":"ws7ppl","src":"/audio/fithian/ws7ppl.mp3"},{"id":"76svnx","src":"/audio/fithian/76svnx.mp3"},{"id":"tyfzw1","src":"/audio/fithian/tyfzw1.mp3"},{"id":"laavj6","src":"/audio/fithian/laavj6.mp3"},{"id":"xeg4il","src":"/audio/fithian/xeg4il.mp3"},{"id":"wcvbde","src":"/audio/fithian/wcvbde.mp3"},{"id":"d5hn2i","src":"/audio/fithian/d5hn2i.mp3"},{"id":"4ekvkk","src":"/audio/fithian/4ekvkk.mp3"},{"id":"bp9ywt","src":"/audio/fithian/bp9ywt.mp3"},{"id":"7bl7l8","src":"/audio/fithian/7bl7l8.mp3"},{"id":"9iyjvt","src":"/audio/fithian/9iyjvt.mp3"},{"id":"8w2hhk","src":"/audio/fithian/8w2hhk.mp3"},{"id":"1nbs7t","src":"/audio/fithian/1nbs7t.mp3"},{"id":"83bzro","src":"/audio/fithian/83bzro.mp3"},{"id":"mqs3rq","src":"/audio/fithian/mqs3rq.mp3"},{"id":"yqi90e","src":"/audio/fithian/yqi90e.mp3"},{"id":"d805b6","src":"/audio/fithian/d805b6.mp3"},{"id":"yyz93o","src":"/audio/fithian/yyz93o.mp3"},{"id":"9jxnqr","src":"/audio/fithian/9jxnqr.mp3"},{"id":"bnea9i","src":"/audio/fithian/bnea9i.mp3"},{"id":"2pm617-2","src":"/audio/fithian/2pm617-2.mp3"},{"id":"glaq7z","src":"/audio/fithian/glaq7z.mp3"},{"id":"6p3hps","src":"/audio/fithian/6p3hps.mp3"},{"id":"deou7f","src":"/audio/fithian/deou7f.mp3"},{"id":"jhozb3","src":"/audio/fithian/jhozb3.mp3"},{"id":"fq7ai8","src":"/audio/fithian/fq7ai8.mp3"},{"id":"biqpbm","src":"/audio/fithian/biqpbm.mp3"},{"id":"21ypmu","src":"/audio/fithian/21ypmu.mp3"},{"id":"h1h12e","src":"/audio/fithian/h1h12e.mp3"},{"id":"rx1ho1","src":"/audio/fithian/rx1ho1.mp3"},{"id":"dsw1f3","src":"/audio/fithian/dsw1f3.mp3"},{"id":"jpoyv4","src":"/audio/fithian/jpoyv4.mp3"},{"id":"2hc1yy","src":"/audio/fithian/2hc1yy.mp3"},{"id":"d2bg4a","src":"/audio/fithian/d2bg4a.mp3"},{"id":"2pnzjh","src":"/audio/fithian/2pnzjh.mp3"},{"id":"1yfbv8","src":"/audio/fithian/1yfbv8.mp3"},{"id":"nnr0kg","src":"/audio/fithian/nnr0kg.mp3"},{"id":"jokeh0","src":"/audio/fithian/jokeh0.mp3"},{"id":"3xi804","src":"/audio/fithian/3xi804.mp3"},{"id":"hqan54-2","src":"/audio/fithian/hqan54-2.mp3"}]</script></div>
+</div>
+</body>
+</html>

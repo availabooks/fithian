@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Journal & Letters of Philip Vickers Fithian</title>
+<!-- external libraries -->
+<script src="https://unpkg.com/turndown/dist/turndown.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/vanjs-org/van/public/van-1.6.1.nomodule.min.js" type="text/javascript"></script>
+<!-- font links -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet"/>
+<!-- button icon -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link rel="stylesheet" href="https://availabooks.org/dev/css.css"/>
+<script src="https://availabooks.org/dev/reader-store.js" defer></script>
+<script src="https://availabooks.org/dev/synced-storage.js" defer></script>
+<script src="https://availabooks.org/dev/notes-store.js" defer></script>
+<script src="https://availabooks.org/dev/save-status.js" defer></script>
+<script src="https://availabooks.org/dev/page-volume.js" defer></script>
+<script src="https://availabooks.org/dev/system.js" defer></script>
+<script src="https://availabooks.org/dev/audio-player.js" defer></script>
+<script src="https://availabooks.org/dev/feedback.js" defer></script>
+<script src="https://availabooks.org/dev/annotations-anchor.js" defer></script>
+<script src="https://availabooks.org/dev/annotations.js" defer></script>
+<script type="text/javascript">
+	// `|| location.origin` matters even though https://availabooks.org is
+	// usually "" (root-relative, see the <head> comment above): several
+	// frozen tools/system-files modules (assessment.js, sql.js) branch on
+	// `window.SYSTEM_FILES_BASE` being *truthy* to decide "are we
+	// Cloudflare-hosted at all" before building their own lazy-load URLs —
+	// an empty string would read as false and misroute them into decommissioned
+	// Blogger-JSONP code. This keeps the static tags above root-relative
+	// (fast, no extra hop) while still giving those modules a real,
+	// always-truthy origin to build their own dev-relative
+	// URLs from.
+	const SYSTEM_FILES_BASE = "https://availabooks.org" || location.origin
+	const SYSTEM_VERSION = "dev"
+	// Mirrored onto window so other system modules (sql.js, assessment.js,
+	// etc.) can still build SYSTEM_FILES_BASE/SYSTEM_VERSION-relative URLs
+	// for scripts they only decide to lazily load once the page is already
+	// running (e.g. sql-grader.js).
+	window.SYSTEM_FILES_BASE = SYSTEM_FILES_BASE
+	window.SYSTEM_VERSION = SYSTEM_VERSION
+
+    function loadCrossOrigin(src){
+        const script = document.createElement("script");
+        script.src = src
+        document.head.appendChild(script);
+    }
+
+    // Still needed: other frozen system modules (sql.js, websql.js,
+    // assessment.js) make their own independent Blogger JSONP calls with
+    // &callback=loadCode — this isn't dead code just because our own
+    // system.js/css.css loading stopped using it.
+    function loadCode(x){
+      injectJs(x.feed.entry[0].content.$t)
+    }
+
+    function injectJs(code){
+      const s = document.createElement(`script`)
+      s.replaceChildren(code)
+      document.head.appendChild(s)
+    }
+
+    function loadBook() {
+      // Unlike Blogger, this page's own origin serves book.json as a plain
+      // static JSON asset (see staticSite.js's buildBookJson) — no feed
+      // shape to unwrap, just fetch and hand it to initialize(). Relative
+      // (not root-relative) so it still resolves correctly when served
+      // under a path prefix (e.g. availabooks.org/js/).
+      fetch('book.json')
+        .then((response) => response.json())
+        .then((bookInfo) => initialize(bookInfo));
+    }
+  </script>
+</head>
+<body>
+<div id="msg-galley"></div>
+<div class="index-boxnbt">
+<header class="entry-header" style="display:flex;align-items:center;justify-content:space-between;">
+<button type="button" class="material-symbols-outlined menu-button open-menu-button" onclick="showMenu()" aria-label="Contents and tools" aria-controls="menu" aria-expanded="false">menu</button>
+<h1 class="post-title entry-title" itemprop="headline"><span id='title'>October 1773</span></h1>
+<button type="button" class="material-symbols-outlined menu-button login-button" onclick="handleLogin()" title="Log in" aria-label="Log in" aria-expanded="false">person</button>
+</header>
+<div id="menu" role="dialog" aria-label="Contents and tools" hidden></div>
+<div class="post-body entry-content" data-pagefind-body><h1 data-pagefind-meta="title" data-block-id="f4fbmc" data-audio-id="f4fbmc">Chapter 7: October 1773</h1><h2 data-number="7.1" id="wednesday.-octob.-6" data-block-id="87qjed" data-audio-id="87qjed"><span class="header-section-number">7.1</span> Wednesday. Octob. 6</h2>
+<p data-block-id="qgpr8n" data-audio-id="qgpr8n">Walked with <em>Paterson</em>, after Breakfast to Mr <em>Hunters</em>, where we met with Mr <em>Smith</em>, &amp; Mr <em>Irwin</em> two young Clergimen, &amp; Mr Hunter Junr. They came down yesterday, &amp; inform that the Commencement was the most splendid, &amp; honoured with the greatest Number of Strangers of any one, perhaps, since it was founded, May it still increase, &amp; long flourish!—Immediately after Dinner <em>Smith</em> &amp; <em>Irwin</em> set off for <em>Cape-May</em>—Andrew brings me Word that I must by the twentieth of this Month meet Mr <em>Imlay</em> in New-Castle, who is going down into Virginia. And I must at last, away—The thought is indeed hard!</p>
+<h2 data-number="7.2" id="thursday-octob-7" data-block-id="05tf9s" data-audio-id="05tf9s"><span class="header-section-number">7.2</span> Thursday Octob: 7</h2>
+<p data-block-id="d274lt" data-audio-id="d274lt">Slept but little last Night; my Mind seems troubled and involuntarily disturbs me! Rose early—After Breakfast rode to Deerfield. Settled all my Affairs, &amp; took a formal, final Leave of my Friends, &amp; Relations there! Rode home in the Evening. By the State I received a Letter from Mr <em>McCalla</em>,<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> with a Suit of <em>Cloths</em>. Cost £6/16/6.</p>
+<p data-block-id="8tjhaz" data-audio-id="8tjhaz">Expence in the Evening for a Bowl of <em>Punch</em> 1/6—</p>
+<h2 data-number="7.3" id="fryday-octob-8" data-block-id="rze8ux" data-audio-id="rze8ux"><span class="header-section-number">7.3</span> Fryday Octob: 8</h2>
+<p data-block-id="rcev0q" data-audio-id="rcev0q">To Day is the Fast before our Sacrament—O that the mighty God would teach me true Humiliation for my many Sin's, &amp; give me Grace that shall enable me to hate &amp; forsake them!—Grace to keep me right in the Path of Life, &amp; to guide me to his heavenly Kingdom.—Mr Hunter preached two useful Sermons, describing worthy, &amp; unworthy Communicants—</p>
+<h2 data-number="7.4" id="saturday-october-9" data-block-id="kohqf5" data-audio-id="kohqf5"><span class="header-section-number">7.4</span> Saturday October 9</h2>
+<p data-block-id="9h8ijy" data-audio-id="9h8ijy">Rode to the <em>Bridge</em>, &amp; bought a Saddle, Bridle, Spurrs, &amp;c. for my intended Journey—Returned before Evening, &amp; of Saml Dennis bought a Pr of Sadle-Bags.—</p>
+<p><img src="https://www.gutenberg.org/files/40044/40044-h/images/illus-046.jpg" title="Lone rider on horse" width="400" height="254" alt="Lone rider on horse"></p>
+<h2 data-number="7.5" id="monday-octob-11" data-block-id="vgqia7" data-audio-id="vgqia7"><span class="header-section-number">7.5</span> Monday Octob: 11</h2>
+<p data-block-id="se79df" data-audio-id="se79df">By Six up—Busy in Preparing for my Journey—Agreed with Uncle for his Horse; I am to give him 25£.—The Money to be paid in May next.</p>
+<h2 data-number="7.6" id="teusday-october-12" data-block-id="3t981m" data-audio-id="3t981m"><span class="header-section-number">7.6</span> Teusday October 12</h2>
+<p data-block-id="oaidw9" data-audio-id="oaidw9">Rose early; very busy—Had my Boots altered &amp; mended—Was measured for a Surtout-Coat—Drew up a Form to settle my Affairs before I leave Home—Afternoon Mrs Peck, Mrs Hoshel, Johnny Peck, Stephen Ranney, Miss Abby Peck call to see me &amp; take a final Adieu for the present—The Thought of Leaving Home haunts me at Times!</p>
+<h2 data-number="7.7" id="wednesday-octob-13" data-block-id="a2tl7v" data-audio-id="a2tl7v"><span class="header-section-number">7.7</span> Wednesday Octob: 13</h2>
+<p data-block-id="ubh9ri" data-audio-id="ubh9ri">Dismissed Study, &amp; begin to take Leave of Relations &amp; Friends!—</p>
+<p data-block-id="hsspmq" data-audio-id="hsspmq">Dined at Mrs Brewsters, and at two went to Mr Danl Mashells; &amp; from thence to Mr John Gibbon's, At all which Places I gave them my last <em>Farewel</em>—</p>
+<h2 data-number="7.8" id="thursday-octob-14" data-block-id="2e20bl" data-audio-id="2e20bl"><span class="header-section-number">7.8</span> Thursday Octob: 14</h2>
+<p data-block-id="wlkbjt" data-audio-id="wlkbjt">Rose early—Busy in making Preparations—Had my Horse shod, Did sundry Pieces of Writing—This Eveng Mr <em>Irwin</em>, &amp; Smith returned from Cape-May.</p>
+<h2 data-number="7.9" id="friday-octob-15" data-block-id="l7xsdn" data-audio-id="l7xsdn"><span class="header-section-number">7.9</span> Friday Octob: 15</h2>
+<p data-block-id="8rv1n2" data-audio-id="8rv1n2">Rose early—Did sundry Pieces of Writing—At twelve Mr Irwin gave us a Sermon, on Felix's trembling before Paul preaching—He preached without Notes; His Sermon was easy, well-digested, plain, yet pathetic, short, and in general much admired—</p>
+<p data-block-id="p7pqfo" data-audio-id="p7pqfo">Mr Smith &amp; Mr Hunter junr dined with me—In the Evening of this Day I had a severe Fit of the Fever &amp; Ague—Violent Pains in my Head, &amp; Back!</p>
+<h2 data-number="7.10" id="saturday.-octob-16" data-block-id="amj1hv" data-audio-id="amj1hv"><span class="header-section-number">7.10</span> Saturday. Octob: 16</h2>
+<p data-block-id="906smr" data-audio-id="906smr">Rose at seven; feel bewildered, &amp; unesy—Finished some necessary Writings, &amp; begin before noon to grow better.</p>
+<h2 data-number="7.11" id="sunday-octob-17" data-block-id="lbk9op" data-audio-id="lbk9op"><span class="header-section-number">7.11</span> Sunday Octob: 17</h2>
+<p data-block-id="yx6c7l" data-audio-id="yx6c7l">Rose early—Not well—Attended Sermon; Mr Smith preached—Before the last Sermon was done I was obliged to come Home with my second fit of the Fever &amp; Ague. It kept on me violently while about seven in the Evening; then went off in a gentle Sweat!—</p>
+<h2 data-number="7.12" id="monday-octob-18" data-block-id="8hyic8" data-audio-id="8hyic8"><span class="header-section-number">7.12</span> Monday Octob: 18</h2>
+<p data-block-id="pvr4vq" data-audio-id="pvr4vq">My Fit is well gone off, &amp; I feel bravely—Finished &amp; executed some Writings to Joel Fithian<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> for the Securing the Several Porttions to the Children—Took my Leave of Mr <em>Wallings</em>, &amp; Mr Ewings Families. Mr Paterson in to see me in the Evening—In the Night we had a fine Shower—I have through this Day taken the Peruvian Bark, to try if by any Means I can break my Fits.</p>
+<h2 data-number="7.13" id="teusday-octob-19" data-block-id="71lmuc" data-audio-id="71lmuc"><span class="header-section-number">7.13</span> Teusday Octob: 19</h2>
+<p data-block-id="thp4it" data-audio-id="thp4it">Early went to Mr Hunters; took my Leave &amp; left them by eleven—Rode &amp; took Leave of all my Relations—How hard is it at last? My Heart misgives, is reluctant, in spite of me; But I must away!</p>
+<p data-block-id="sr0th2" data-audio-id="sr0th2">Protect me, merciful Heaven, &amp; keep me under the Wing of thy over-ruling Providence—Make me know myself, &amp; my constant, &amp; necessary Dependance on thee!</p>
+<p data-block-id="walowa" data-audio-id="walowa">The Continuation of my Journal, &amp;c.</p>
+<h2 data-number="7.14" id="wednesday-october-20th-1773" data-block-id="br7cla" data-audio-id="br7cla"><span class="header-section-number">7.14</span> Wednesday October 20th 1773</h2>
+<p data-block-id="1vflly" data-audio-id="1vflly">Left Greenwich by six in the Morning. Rode to Michael Hoshels 8 Miles. Thence Mr Hoshel, &amp; John Peck along, rode to Quintons-Bridge 8 Miles. Expence there is 1s/: Rode thence to Penn's-Neck Ferry by two oClock 10 Miles. Expence at Toll-Bridge /2. Ferriage over Delaware 4s/6d. Oats &amp; Cordial in New-Castle 1s/2d. Rode thence to Mr Achans Tavern 12 Miles. Whole Distance 38 Miles. Whole Expence 6/10.</p>
+<p data-block-id="l9af0g" data-audio-id="l9af0g"><em>Octob: 21.</em></p>
+<p data-block-id="nyij3k" data-audio-id="nyij3k">Expence at Mr Achans 3s/4d. Rode thence to North-East 12 Miles. Breakfast 1s/6d. Thence to Sesquehannah 10 Miles. Ferriage 1s/: Oats /9d. At Bush-Town by 4 o Clock 12 Miles. Whole Distance 34 Miles. Whole Expence 6s/7d.</p>
+<h2 data-number="7.15" id="fryday-22d" data-block-id="1mh3bb" data-audio-id="1mh3bb"><span class="header-section-number">7.15</span> Fryday 22d</h2>
+<p data-block-id="c23l2z" data-audio-id="c23l2z">Expence at Bush-Town <em>4/2</em>. Rode thence to a small, mean Tavern to Breakfast, 13 Miles—Expence <em>1/6</em>. Thence to Baltimore by one O-Clock 13 Miles. Whole distance 26 Miles—Whole Expence <em>5/8</em>.</p>
+<h2 data-number="7.16" id="saturday-23d" data-block-id="vqc91r" data-audio-id="vqc91r"><span class="header-section-number">7.16</span> Saturday 23d</h2>
+<p data-block-id="xgpjwa" data-audio-id="xgpjwa">Expence at Baltimore <em>15/3</em>. Rode and forded Petapsko<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> to a small Tavern 15 Miles. Expence <em>1/11</em>. Rode thence to Blandensburg 23 Miles. Whole distance 38 Miles. Whole Expence <em>17/2</em>.</p>
+<h2 data-number="7.17" id="sunday-24" data-block-id="elcfef" data-audio-id="elcfef"><span class="header-section-number">7.17</span> Sunday 24</h2>
+<p data-block-id="bld4p6" data-audio-id="bld4p6">Expence at Blandensburg <em>5/7</em>.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> Rode thence to Georgetown<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> 8 <em>Miles</em>. Expence <em>1/6</em>. Ferriage <em>/6</em>.—From thence we rode by <em>Alexandria</em>,<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a> 9 Miles—Thence to Colchester<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a> 18 Miles—Dined—Expence <em>3/9</em>. Ferriage <em>/6</em>. Rode thence to Dumfries 10 Miles.<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a> Whole distance 45 Miles. Whole Expence <em>11/4</em>.</p>
+<h2 data-number="7.18" id="monday-25" data-block-id="xj92ly" data-audio-id="xj92ly"><span class="header-section-number">7.18</span> Monday 25</h2>
+<p data-block-id="almrv1" data-audio-id="almrv1">Expence at Dumfries <em>4/5</em>. Rode thence to Aquia 10 Miles.<a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a> Expence <em>2/4</em>—Rode thence to Stafford-Court-House 12 Miles.<a href="#fn10" class="footnote-ref" id="fnref10" role="doc-noteref"><sup>10</sup></a> Whole Distance 22 Miles. Whole Expence <em>6/6</em>.</p>
+<h2 data-number="7.19" id="teusday-26" data-block-id="ldmwk6" data-audio-id="ldmwk6"><span class="header-section-number">7.19</span> Teusday 26</h2>
+<p data-block-id="oobnva" data-audio-id="oobnva">Expence at Stafford <em>5/.</em> Stopped at Colonel Thomas Lees,<a href="#fn11" class="footnote-ref" id="fnref11" role="doc-noteref"><sup>11</sup></a> only a few Rods from Stafford Tavern. Continued there all day, and the following Night. Expence to Day <em>5/</em>.</p>
+<h2 data-number="7.20" id="wednesday-27" data-block-id="snn4p7" data-audio-id="snn4p7"><span class="header-section-number">7.20</span> Wednesday 27</h2>
+<p data-block-id="1f2sru" data-audio-id="1f2sru">Expence to boy <em>1/</em>. Rode from Mr Lees to a small poor Ordinary 13 Miles—Expence <em>/8</em> for Oats—Rode thence, without feeding to Captain Cheltons.<a href="#fn12" class="footnote-ref" id="fnref12" role="doc-noteref"><sup>12</sup></a> on the Potowmack 32 Miles—Whole Distance 45 Miles. Whole Expence <em>1/9</em>.</p>
+<h2 data-number="7.21" id="thursday-28" data-block-id="lh32h9" data-audio-id="lh32h9"><span class="header-section-number">7.21</span> Thursday 28</h2>
+<p data-block-id="hne8ec" data-audio-id="hne8ec">Rode after Breakfast to the Honorable Rob: Carters the End of my Journey; 12 Miles, by two o-Clock in the Afternoon. Both Myself, and my Horse seem neither tired nor Dispirited—Occasional Expences on the Road. In Baltimore for some <em>Buff-Ball, 1/6</em>. In Blandensburg for having straps put to my Saddle-Bags <em>3/</em>. In Colchester for Shaving and Dressing <em>1/3</em>. The whole <em>5/9</em>. So that my whole Distance appears to be <em>260 Miles</em>, perform'd in seven Days. And my whole Expence appears to be 3£ 6s 6d.</p>
+<h2 data-number="7.22" id="fryday-29" data-block-id="luieqw" data-audio-id="luieqw"><span class="header-section-number">7.22</span> Fryday 29</h2>
+<p data-block-id="unz3a6" data-audio-id="unz3a6">Settled myself in the Room appointed me—and adjusted my Affairs after my Ride.</p>
+<h2 data-number="7.23" id="saturday-30" data-block-id="lz5g49" data-audio-id="lz5g49"><span class="header-section-number">7.23</span> Saturday 30</h2>
+<p data-block-id="2f67a9" data-audio-id="2f67a9">Rode with Mr Carters eldest Son<a href="#fn13" class="footnote-ref" id="fnref13" role="doc-noteref"><sup>13</sup></a> to a Store, about seven Miles—Bought half a Box of Wafers for 1/—And a quire of paper for <em>1/6</em>. Dined at three—And rode into Richmond Parish 15 Miles to Mr Fantleroys<a href="#fn14" class="footnote-ref" id="fnref14" role="doc-noteref"><sup>14</sup></a>—Was introduced to Mr Fantleroy—two of his Sons—Mr Christian<a href="#fn15" class="footnote-ref" id="fnref15" role="doc-noteref"><sup>15</sup></a> a dancing a dancing-Master—</p>
+<h2 data-number="7.24" id="sunday-31" data-block-id="stxim4" data-audio-id="stxim4"><span class="header-section-number">7.24</span> Sunday 31</h2>
+<p data-block-id="uwsftn" data-audio-id="uwsftn">Rode to Church six Miles<a href="#fn16" class="footnote-ref" id="fnref16" role="doc-noteref"><sup>16</sup></a>—Heard Mr Gibbern<a href="#fn17" class="footnote-ref" id="fnref17" role="doc-noteref"><sup>17</sup></a> preach on Felixes trembling at Pauls Sermon.</p>
+<p><img src="https://www.gutenberg.org/files/40044/40044-h/images/illus-050.jpg" title="Preacher expounding" width="400" height="294" alt="Preacher expounding"></p>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>John McCalla, Jr., was a friend of Fithian who lived in Philadelphia.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Joel Fithian was the cousin of Philip Fithian, who married Elizabeth Beatty Fithian after the latter's death. Cf. Williams, ed., <em>Fithian</em>, p. xv.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>Patapsco River.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>Bladensburg, Maryland.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>Georgetown, then a small town in Maryland, was later incorporated in the District of Columbia.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p>Alexandria, Virginia.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn7"><p>Colchester was a thriving shipping center on the Occoquan River, now called Occoquan Creek, in Fairfax County, Virginia, near where this creek empties into the Potomac. The town had been incorporated by an act of the Assembly in 1753 to promote "trade and navigation."<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn8"><p>Dumfries, a town on Quantico Creek, had been settled by a group of Scotch merchants, who traded in the colony. Quantico Creek empties into the Potomac. Dumfries had been incorporated by Act of Assembly in 1749. The town had prospered owing to its advantageous position as a center of trade in the western section of the Northern Neck.<a href="#fnref8" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn9"><p>Aquia had originated as a Catholic settlement on Aquia Creek about the middle of the eighteenth century. A short distance from the town were located the celebrated Aquia stone quarries which had been opened as early as 1683.<a href="#fnref9" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn10"><p>Stafford Court House, the seat of government of Stafford County.<a href="#fnref10" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn11"><p>Thomas Ludwell Lee (1730-1778) of "Bellevue" in Stafford County was the fourth son of Thomas Lee of "Stratford" in Westmoreland County, who had served as president of the Council of Virginia.<a href="#fnref11" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn12"><p>The Chilton family owned plantations in Westmoreland and Fauquier Counties. Cf. <em>William and Mary College Quarterly</em>, second series, Vol. 10 (January 1930), pp. 56-63.<a href="#fnref12" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn13"><p>Benjamin Tasker Carter.<a href="#fnref13" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn14"><p>The Fauntleroy family owned extensive holdings and occupied a high social position in Richmond County and other sections of the Tidewater. "Mars Hill" and "Crandall" were two seats of the family on the Rappahannock River in Richmond County, and in the vicinity of the modern towns of Warsaw and Tappahannock. A third manor plantation of the Fauntleroys' was "The Cliffs," also on the Rappahannock, some miles north of the other two. The name of the family was pronounced variously as "Fantleroy," "Fantilroy" and "Fauntleroy." Aphia, Samuel and Henry or "Harry" Fauntleroy were the daughter and sons of Moore Fauntleroy (1716-1791) of "The Cliffs." Information supplied by Miss Juliet Fauntleroy of Altavista, Virginia.<a href="#fnref14" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn15"><p>Francis Christian held his dancing classes in rotation in a number of the manor houses of the Northern Neck at this period. After the pupils had been instructed an informal dance was usually enjoyed on such occasions.<a href="#fnref15" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn16"><p>Nomini Church, one of the two Anglican houses of worship in Cople Parish, stood on the bank of the Nomini River some five miles from Carter's home.<a href="#fnref16" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn17"><p>Isaac William Giberne, an English clergyman, thought to have been a nephew of the Bishop of Durham, was licensed to preach in Virginia in 1758. The following year he had arrived in the colony and was serving as the minister in Hanover Parish in King George County. Possessing a high tempered and somewhat contentious nature, Giberne was involved in numerous sharp controversies. An exceptionally sociable and convivial man, he spent much of his time in visiting and gambling and tippling. Admitted by his enemies at that time to be the most popular and admired preacher in the colony, he had been invited shortly after his arrival in Virginia to preach a sermon before the Burgesses. This sermon was later printed at their request. In 1760 Giberne married a wealthy widow, Mary Fauntleroy Beale of Richmond County, a daughter of Moore Fauntleroy of "Crandall." She had previously been the wife of Charles Beale. Removing to her plantation, "Belle Ville," he was two years later chosen as minister of Lunenburg Parish, and served in that capacity until 1795. He is mentioned in numerous diaries and letters of the period. Cf. Goodwin, Edward Lewis, <em>The Colonial Church in Virginia</em>, pp. 271-272; Jonathan Boucher, <em>Reminiscences of an American Loyalist</em>, <em>passim</em>; letter of Miss Juliet Fauntleroy of November 21, 1941 in Department of Research and Record, Colonial Williamsburg, Inc.<a href="#fnref17" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+<script type="application/json" id="audio-manifest">[{"id":"f4fbmc","src":"/audio/fithian/f4fbmc.mp3"},{"id":"87qjed","src":"/audio/fithian/87qjed.mp3"},{"id":"qgpr8n","src":"/audio/fithian/qgpr8n.mp3"},{"id":"05tf9s","src":"/audio/fithian/05tf9s.mp3"},{"id":"d274lt","src":"/audio/fithian/d274lt.mp3"},{"id":"8tjhaz","src":"/audio/fithian/8tjhaz.mp3"},{"id":"rze8ux","src":"/audio/fithian/rze8ux.mp3"},{"id":"rcev0q","src":"/audio/fithian/rcev0q.mp3"},{"id":"kohqf5","src":"/audio/fithian/kohqf5.mp3"},{"id":"9h8ijy","src":"/audio/fithian/9h8ijy.mp3"},{"id":"vgqia7","src":"/audio/fithian/vgqia7.mp3"},{"id":"se79df","src":"/audio/fithian/se79df.mp3"},{"id":"3t981m","src":"/audio/fithian/3t981m.mp3"},{"id":"oaidw9","src":"/audio/fithian/oaidw9.mp3"},{"id":"a2tl7v","src":"/audio/fithian/a2tl7v.mp3"},{"id":"ubh9ri","src":"/audio/fithian/ubh9ri.mp3"},{"id":"hsspmq","src":"/audio/fithian/hsspmq.mp3"},{"id":"2e20bl","src":"/audio/fithian/2e20bl.mp3"},{"id":"wlkbjt","src":"/audio/fithian/wlkbjt.mp3"},{"id":"l7xsdn","src":"/audio/fithian/l7xsdn.mp3"},{"id":"8rv1n2","src":"/audio/fithian/8rv1n2.mp3"},{"id":"p7pqfo","src":"/audio/fithian/p7pqfo.mp3"},{"id":"amj1hv","src":"/audio/fithian/amj1hv.mp3"},{"id":"906smr","src":"/audio/fithian/906smr.mp3"},{"id":"lbk9op","src":"/audio/fithian/lbk9op.mp3"},{"id":"yx6c7l","src":"/audio/fithian/yx6c7l.mp3"},{"id":"8hyic8","src":"/audio/fithian/8hyic8.mp3"},{"id":"pvr4vq","src":"/audio/fithian/pvr4vq.mp3"},{"id":"71lmuc","src":"/audio/fithian/71lmuc.mp3"},{"id":"thp4it","src":"/audio/fithian/thp4it.mp3"},{"id":"sr0th2","src":"/audio/fithian/sr0th2.mp3"},{"id":"walowa","src":"/audio/fithian/walowa.mp3"},{"id":"br7cla","src":"/audio/fithian/br7cla.mp3"},{"id":"1vflly","src":"/audio/fithian/1vflly.mp3"},{"id":"l9af0g","src":"/audio/fithian/l9af0g.mp3"},{"id":"nyij3k","src":"/audio/fithian/nyij3k.mp3"},{"id":"1mh3bb","src":"/audio/fithian/1mh3bb.mp3"},{"id":"c23l2z","src":"/audio/fithian/c23l2z.mp3"},{"id":"vqc91r","src":"/audio/fithian/vqc91r.mp3"},{"id":"xgpjwa","src":"/audio/fithian/xgpjwa.mp3"},{"id":"elcfef","src":"/audio/fithian/elcfef.mp3"},{"id":"bld4p6","src":"/audio/fithian/bld4p6.mp3"},{"id":"xj92ly","src":"/audio/fithian/xj92ly.mp3"},{"id":"almrv1","src":"/audio/fithian/almrv1.mp3"},{"id":"ldmwk6","src":"/audio/fithian/ldmwk6.mp3"},{"id":"oobnva","src":"/audio/fithian/oobnva.mp3"},{"id":"snn4p7","src":"/audio/fithian/snn4p7.mp3"},{"id":"1f2sru","src":"/audio/fithian/1f2sru.mp3"},{"id":"lh32h9","src":"/audio/fithian/lh32h9.mp3"},{"id":"hne8ec","src":"/audio/fithian/hne8ec.mp3"},{"id":"luieqw","src":"/audio/fithian/luieqw.mp3"},{"id":"unz3a6","src":"/audio/fithian/unz3a6.mp3"},{"id":"lz5g49","src":"/audio/fithian/lz5g49.mp3"},{"id":"2f67a9","src":"/audio/fithian/2f67a9.mp3"},{"id":"stxim4","src":"/audio/fithian/stxim4.mp3"},{"id":"uwsftn","src":"/audio/fithian/uwsftn.mp3"}]</script></div>
+</div>
+</body>
+</html>

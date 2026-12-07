@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Journal & Letters of Philip Vickers Fithian</title>
+<!-- external libraries -->
+<script src="https://unpkg.com/turndown/dist/turndown.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/vanjs-org/van/public/van-1.6.1.nomodule.min.js" type="text/javascript"></script>
+<!-- font links -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet"/>
+<!-- button icon -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link rel="stylesheet" href="https://availabooks.org/dev/css.css"/>
+<script src="https://availabooks.org/dev/reader-store.js" defer></script>
+<script src="https://availabooks.org/dev/synced-storage.js" defer></script>
+<script src="https://availabooks.org/dev/notes-store.js" defer></script>
+<script src="https://availabooks.org/dev/save-status.js" defer></script>
+<script src="https://availabooks.org/dev/page-volume.js" defer></script>
+<script src="https://availabooks.org/dev/system.js" defer></script>
+<script src="https://availabooks.org/dev/audio-player.js" defer></script>
+<script src="https://availabooks.org/dev/feedback.js" defer></script>
+<script src="https://availabooks.org/dev/annotations-anchor.js" defer></script>
+<script src="https://availabooks.org/dev/annotations.js" defer></script>
+<script type="text/javascript">
+	// `|| location.origin` matters even though https://availabooks.org is
+	// usually "" (root-relative, see the <head> comment above): several
+	// frozen tools/system-files modules (assessment.js, sql.js) branch on
+	// `window.SYSTEM_FILES_BASE` being *truthy* to decide "are we
+	// Cloudflare-hosted at all" before building their own lazy-load URLs —
+	// an empty string would read as false and misroute them into decommissioned
+	// Blogger-JSONP code. This keeps the static tags above root-relative
+	// (fast, no extra hop) while still giving those modules a real,
+	// always-truthy origin to build their own dev-relative
+	// URLs from.
+	const SYSTEM_FILES_BASE = "https://availabooks.org" || location.origin
+	const SYSTEM_VERSION = "dev"
+	// Mirrored onto window so other system modules (sql.js, assessment.js,
+	// etc.) can still build SYSTEM_FILES_BASE/SYSTEM_VERSION-relative URLs
+	// for scripts they only decide to lazily load once the page is already
+	// running (e.g. sql-grader.js).
+	window.SYSTEM_FILES_BASE = SYSTEM_FILES_BASE
+	window.SYSTEM_VERSION = SYSTEM_VERSION
+
+    function loadCrossOrigin(src){
+        const script = document.createElement("script");
+        script.src = src
+        document.head.appendChild(script);
+    }
+
+    // Still needed: other frozen system modules (sql.js, websql.js,
+    // assessment.js) make their own independent Blogger JSONP calls with
+    // &callback=loadCode — this isn't dead code just because our own
+    // system.js/css.css loading stopped using it.
+    function loadCode(x){
+      injectJs(x.feed.entry[0].content.$t)
+    }
+
+    function injectJs(code){
+      const s = document.createElement(`script`)
+      s.replaceChildren(code)
+      document.head.appendChild(s)
+    }
+
+    function loadBook() {
+      // Unlike Blogger, this page's own origin serves book.json as a plain
+      // static JSON asset (see staticSite.js's buildBookJson) — no feed
+      // shape to unwrap, just fetch and hand it to initialize(). Relative
+      // (not root-relative) so it still resolves correctly when served
+      // under a path prefix (e.g. availabooks.org/js/).
+      fetch('book.json')
+        .then((response) => response.json())
+        .then((bookInfo) => initialize(bookInfo));
+    }
+  </script>
+</head>
+<body>
+<div id="msg-galley"></div>
+<div class="index-boxnbt">
+<header class="entry-header" style="display:flex;align-items:center;justify-content:space-between;">
+<button type="button" class="material-symbols-outlined menu-button open-menu-button" onclick="showMenu()" aria-label="Contents and tools" aria-controls="menu" aria-expanded="false">menu</button>
+<h1 class="post-title entry-title" itemprop="headline"><span id='title'>Title Page & Preface</span></h1>
+<button type="button" class="material-symbols-outlined menu-button login-button" onclick="handleLogin()" title="Log in" aria-label="Log in" aria-expanded="false">person</button>
+</header>
+<div id="menu" role="dialog" aria-label="Contents and tools" hidden></div>
+<div class="post-body entry-content" data-pagefind-body><h1 data-pagefind-meta="title" data-block-id="39azf0" data-audio-id="39azf0">Chapter 1: Title Page &amp; Preface</h1><p data-block-id="f0wypj" data-audio-id="f0wypj"><em>Journal &amp; Letters of</em><br>
+<br>
+Philip Vickers Fithian<br>
+1773-1774:<br>
+<em>A Plantation Tutor of the<br>
+Old Dominion</em> ---------------------------</p>
+<p><img src="https://www.gutenberg.org/files/40044/40044-h/images/illus-003.jpg" title="logo" width="150" height="171" alt="logo"></p>
+<p data-block-id="evkzd5" data-audio-id="evkzd5">EDITED, WITH AN INTRODUCTION, BY<br>
+HUNTER DICKINSON FARISH;<br>
+ILLUSTRATED BY FRITZ KREDEL<br>
+<br>
+The University Press of Virginia<br>
+Charlottesville</p>
+<hr>
+<p data-block-id="lh6slb" data-audio-id="lh6slb">COPYRIGHT 1957 BY COLONIAL WILLIAMSBURG, INCORPORATED<br>
+<em>Previous editions copyright 1943, 1945<br>
+by Colonial Williamsburg, Incorporated</em><br>
+ALL RIGHTS RESERVED<br>
+<br>
+Library of Congress Catalogue Card Number 57-13498<br>
+<br>
+The University Press of Virginia<br>
+First printing for Dominion Books<br>
+October 1968<br>
+<br>
+Fourth printing 1990<br>
+<br>
+Printed in the United States of America</p>
+<hr>
+<h2 data-number="1.1" id="preface" data-block-id="p7fttb" data-audio-id="p7fttb"><span class="header-section-number">1.1</span> <em>Preface</em></h2>
+<p data-block-id="1xprjv" data-audio-id="1xprjv">Once in a great while historians find a firsthand account that provides striking insight into a past era. Only rarely is such a document written with the perception and charm that make its readers feel as if they had participated in the incidents described and shared the experiences related. The journal and relevant correspondence of Philip Fithian constitute this kind of source.</p>
+<p data-block-id="syd4bz"><span class="audio-chunk" data-audio-id="q9u0mi">Fithian was reared in New Jersey and attended the College of New Jersey in Princeton, receiving his degree in 1772. Before entering the Presbyterian ministry, he followed the advice of President Witherspoon of Princeton and became a tutor in the family of Robert Carter at "Nomini Hall" plantation on the Northern Neck of Virginia. The reactions of the somewhat austere young man to the rich, warm life of a Virginia plantation are always instructive and often amusing. The Carters and their seven children were a fascinating family, liberal in their sentiments and deeply interested in books and music. </span><span class="audio-chunk" data-audio-id="bfayt8">Fithian sets forth truthfully, yet with lively touches, the family's assessments of the society in which it moved, the institution of slavery, and the dispute developing with the mother country. Throughout his experiences Fithian remained true to his "fair Laura"—Elizabeth Beatty in far off New Jersey.</span></p>
+<p data-block-id="ie35rn" data-audio-id="ie35rn">The journal, with certain of the letters, was first published in 1900, in somewhat abbreviated form, by the Princeton Historical Association. Dr. Hunter Dickinson Farish, in his edition of <em>The Journal and Letters of Philip Vickers Fithian</em> (Williamsburg Restoration Historical Studies, III; Williamsburg, Va., 1943), included the complete journal, added other relevant letters as well as Fithian's catalogue of Carter's library, and supplied a thoughtful Introduction.</p>
+<p data-block-id="jlb1j7" data-audio-id="jlb1j7">Dr. Farish was Director of Research at Colonial Williamsburg from 1937 until ill health forced him to retire in 1944. He broadened the program there by bringing young research associates to the staff, making grants-in-aid to scholars in the field of early American history, and establishing and editing the Williamsburg Restoration Historical Series. He also taught at the College of William and Mary and helped to work out the organizational plans for the Institute of Early American History and Culture, which since 1943 has been jointly sponsored by Colonial Williamsburg and the College of William and Mary.</p>
+<p data-block-id="8g8grn" data-audio-id="8g8grn">Dr. Farish's edition of the <em>Journal</em> had been out of print for a few years when, in 1957, Colonial Williamsburg reissued it, with pen and ink illustrations by Fritz Kredel designed to interest new readers. The present edition by the University Press of Virginia reproduces the 1957 one, but in convenient paperback form. Young Fithian's revealing picture of Virginia plantation life will always be a key source for the historian and an absorbing human document for the general reader.</p>
+<p data-block-id="u5edmj" data-audio-id="u5edmj">Edward P. Alexander<br>
+Director of Interpretation</p>
+<p data-block-id="27ouug" data-audio-id="27ouug"><em>Colonial Williamsburg<br>
+September 1967</em></p>
+<hr>
+<p data-block-id="p03q4n" data-audio-id="p03q4n"><strong>A note on this edition.</strong> The text presented here follows the University Press of Virginia edition of Hunter Dickinson Farish's <em>Journal &amp; Letters of Philip Vickers Fithian</em>, digitized by Project Gutenberg (ebook #40044, gutenberg.org) and now in the public domain. It has been reformatted for the web and divided into monthly chapters for easier navigation; the back-of-book index, keyed to the print edition's page numbers, has been omitted since it no longer applies. Fithian's own spelling, capitalization, and punctuation are preserved throughout, as are Farish's editorial footnotes.</p>
+<script type="application/json" id="audio-manifest">[{"id":"39azf0","src":"/audio/fithian/39azf0.mp3"},{"id":"f0wypj","src":"/audio/fithian/f0wypj.mp3"},{"id":"evkzd5","src":"/audio/fithian/evkzd5.mp3"},{"id":"lh6slb","src":"/audio/fithian/lh6slb.mp3"},{"id":"p7fttb","src":"/audio/fithian/p7fttb.mp3"},{"id":"1xprjv","src":"/audio/fithian/1xprjv.mp3"},{"id":"q9u0mi","src":"/audio/fithian/q9u0mi.mp3"},{"id":"bfayt8","src":"/audio/fithian/bfayt8.mp3"},{"id":"ie35rn","src":"/audio/fithian/ie35rn.mp3"},{"id":"jlb1j7","src":"/audio/fithian/jlb1j7.mp3"},{"id":"8g8grn","src":"/audio/fithian/8g8grn.mp3"},{"id":"u5edmj","src":"/audio/fithian/u5edmj.mp3"},{"id":"27ouug","src":"/audio/fithian/27ouug.mp3"},{"id":"p03q4n","src":"/audio/fithian/p03q4n.mp3"}]</script></div>
+</div>
+</body>
+</html>

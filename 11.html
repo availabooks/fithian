@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Journal & Letters of Philip Vickers Fithian</title>
+<!-- external libraries -->
+<script src="https://unpkg.com/turndown/dist/turndown.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/vanjs-org/van/public/van-1.6.1.nomodule.min.js" type="text/javascript"></script>
+<!-- font links -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet"/>
+<!-- button icon -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link rel="stylesheet" href="https://availabooks.org/dev/css.css"/>
+<script src="https://availabooks.org/dev/reader-store.js" defer></script>
+<script src="https://availabooks.org/dev/synced-storage.js" defer></script>
+<script src="https://availabooks.org/dev/notes-store.js" defer></script>
+<script src="https://availabooks.org/dev/save-status.js" defer></script>
+<script src="https://availabooks.org/dev/page-volume.js" defer></script>
+<script src="https://availabooks.org/dev/system.js" defer></script>
+<script src="https://availabooks.org/dev/audio-player.js" defer></script>
+<script src="https://availabooks.org/dev/feedback.js" defer></script>
+<script src="https://availabooks.org/dev/annotations-anchor.js" defer></script>
+<script src="https://availabooks.org/dev/annotations.js" defer></script>
+<script type="text/javascript">
+	// `|| location.origin` matters even though https://availabooks.org is
+	// usually "" (root-relative, see the <head> comment above): several
+	// frozen tools/system-files modules (assessment.js, sql.js) branch on
+	// `window.SYSTEM_FILES_BASE` being *truthy* to decide "are we
+	// Cloudflare-hosted at all" before building their own lazy-load URLs —
+	// an empty string would read as false and misroute them into decommissioned
+	// Blogger-JSONP code. This keeps the static tags above root-relative
+	// (fast, no extra hop) while still giving those modules a real,
+	// always-truthy origin to build their own dev-relative
+	// URLs from.
+	const SYSTEM_FILES_BASE = "https://availabooks.org" || location.origin
+	const SYSTEM_VERSION = "dev"
+	// Mirrored onto window so other system modules (sql.js, assessment.js,
+	// etc.) can still build SYSTEM_FILES_BASE/SYSTEM_VERSION-relative URLs
+	// for scripts they only decide to lazily load once the page is already
+	// running (e.g. sql-grader.js).
+	window.SYSTEM_FILES_BASE = SYSTEM_FILES_BASE
+	window.SYSTEM_VERSION = SYSTEM_VERSION
+
+    function loadCrossOrigin(src){
+        const script = document.createElement("script");
+        script.src = src
+        document.head.appendChild(script);
+    }
+
+    // Still needed: other frozen system modules (sql.js, websql.js,
+    // assessment.js) make their own independent Blogger JSONP calls with
+    // &callback=loadCode — this isn't dead code just because our own
+    // system.js/css.css loading stopped using it.
+    function loadCode(x){
+      injectJs(x.feed.entry[0].content.$t)
+    }
+
+    function injectJs(code){
+      const s = document.createElement(`script`)
+      s.replaceChildren(code)
+      document.head.appendChild(s)
+    }
+
+    function loadBook() {
+      // Unlike Blogger, this page's own origin serves book.json as a plain
+      // static JSON asset (see staticSite.js's buildBookJson) — no feed
+      // shape to unwrap, just fetch and hand it to initialize(). Relative
+      // (not root-relative) so it still resolves correctly when served
+      // under a path prefix (e.g. availabooks.org/js/).
+      fetch('book.json')
+        .then((response) => response.json())
+        .then((bookInfo) => initialize(bookInfo));
+    }
+  </script>
+</head>
+<body>
+<div id="msg-galley"></div>
+<div class="index-boxnbt">
+<header class="entry-header" style="display:flex;align-items:center;justify-content:space-between;">
+<button type="button" class="material-symbols-outlined menu-button open-menu-button" onclick="showMenu()" aria-label="Contents and tools" aria-controls="menu" aria-expanded="false">menu</button>
+<h1 class="post-title entry-title" itemprop="headline"><span id='title'>February 1774</span></h1>
+<button type="button" class="material-symbols-outlined menu-button login-button" onclick="handleLogin()" title="Log in" aria-label="Log in" aria-expanded="false">person</button>
+</header>
+<div id="menu" role="dialog" aria-label="Contents and tools" hidden></div>
+<div class="post-body entry-content" data-pagefind-body><h1 data-pagefind-meta="title" data-block-id="v6auod" data-audio-id="v6auod">Chapter 11: February 1774</h1><h2 data-number="11.1" id="wednesday-2" data-block-id="21zva7" data-audio-id="21zva7"><span class="header-section-number">11.1</span> Wednesday 2</h2>
+<p data-block-id="m3h0u4" data-audio-id="m3h0u4">The weather vastly fine. At twelve o-Clock the Colonel &amp; Miss <em>Prissy</em> rode out for an airing—<em>Prissy</em> This day began Multiplication. We had also a large elegant Writing Table brought to us, so high that the Writers must stand.</p>
+<h2 data-number="11.2" id="thursday-3" data-block-id="snpbbq" data-audio-id="snpbbq"><span class="header-section-number">11.2</span> Thursday 3</h2>
+<p data-block-id="s1qmit" data-audio-id="s1qmit">Prissy, &amp; Nancy practising music—We had last night Thunder, Lightning, &amp; a very great shower.</p>
+<h2 data-number="11.3" id="fryday-4" data-block-id="z67kqn" data-audio-id="z67kqn"><span class="header-section-number">11.3</span> Fryday 4</h2>
+<p data-block-id="8g1vcm" data-audio-id="8g1vcm">I put Ben this day into virgil—We had our Room mended &amp; came into it—at twelve I rode out to Mr Taylors about two Miles, in again by Dinner-Time—Dined with us one Mrs Hut—This Evening, in the School-Room, which is below my Chamber, several Negroes &amp; <em>Ben,</em> &amp; <em>Harry</em> are playing on a <em>Banjo</em> &amp; dancing!—</p>
+<h2 data-number="11.4" id="saturday-5" data-block-id="rqu4k8" data-audio-id="rqu4k8"><span class="header-section-number">11.4</span> Saturday 5:</h2>
+<p data-block-id="xuo9bn" data-audio-id="xuo9bn">I spent the morning in my Room, <em>Ben</em>, &amp; <em>Bob</em> are gone out. About twelve came on a visit Mr <em>Goodlett</em>, &amp; <em>Saml Fantleroy</em>;<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> I spent the remainder of the day with them.—At Dinner when call'd upon for a Toast I gave Miss <em>Sally Hollinshead</em>. Mr Goodlett told me he has had an Invitation, to accept a School in <em>Leeds</em>,<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> a town on the River Rapahannock, about 25 Miles from this up &amp; across the Country.</p>
+<h2 data-number="11.5" id="sunday-6" data-block-id="tb6rdi" data-audio-id="tb6rdi"><span class="header-section-number">11.5</span> Sunday 6</h2>
+<p data-block-id="f59h4b" data-audio-id="f59h4b">I rode to Church; Mrs Carter &amp; Miss Prissy &amp; Nancy were out—Mr Smith gave us a Sermon 14 Minutes long on Charite—But poor Fellow he seem'd Cold as his Subject! Mr Fantleroy; &amp; Mr Goodlett dined with us and set off for Home as soon as we rose from Dinner—This day two Negro Fellows the Gardiner &amp; cooper, wrangled; &amp; at last fought; It happened hard however for the Cooper, who is likely to lose one of his Eyes by that Diabolical Custom of gouging which is in common practise among those who fight here—Evening Ben returned; he has been into Northumland to see one Mr <em>Jones</em>. Mr Goodlett, to Day, shewed me a piece of his own performance, a paraphrase on part of the Book of Job, done in Lattin-Verse.</p>
+<h2 data-number="11.6" id="monday-7" data-block-id="ehhfzs" data-audio-id="ehhfzs"><span class="header-section-number">11.6</span> Monday 7</h2>
+<p data-block-id="vh7pkx" data-audio-id="vh7pkx">The Day pleasant, &amp; seems to have some appearance of Spring—Mr Blain call'd this Affternoon, &amp; told us that by a Letter he hears Lady <em>Dunmore</em> is arrived from New-York<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a>—and that many good &amp; wealthy Families arrived in the same Ship—It is indeed amazing, &amp; it will soon astonish the whole World, to consider the Rapidity of the growth of these Colonies—</p>
+<p data-block-id="rzoc7r" data-audio-id="rzoc7r">At Supper, Mr Carter informed me it is his purpose to manifacture 30.000 Bushels of wheat in his New-Mill which is yet scarcely finished.</p>
+<h2 data-number="11.7" id="teusday-8" data-block-id="hq8jc1" data-audio-id="hq8jc1"><span class="header-section-number">11.7</span> Teusday 8</h2>
+<p data-block-id="kp2qrf" data-audio-id="kp2qrf">Before Breakfast <em>Nancy</em> &amp; <em>Fanny</em> had a Fight about a Shoe Brush which they both wanted—Fanny pull'd off her Shoe &amp; threw at Nancy, which missed her and broke a pane of glass of our School Room. they then enter'd upon close scratching &amp;c. which methods seem instinctive in Women. Harry happen'd to be present &amp; affraid lest he should be brought in, ran and informed me—I made peace, but with many threats—</p>
+<p data-block-id="r20v8e" data-audio-id="r20v8e">Mrs Carter has ordered the Gardener to sew Lettice, &amp; plant Peas this Day in the Garden.—</p>
+<h2 data-number="11.8" id="wednesday-9" data-block-id="0j95vn" data-audio-id="0j95vn"><span class="header-section-number">11.8</span> Wednesday 9</h2>
+<p data-block-id="x8kf6w" data-audio-id="x8kf6w">This day very blustry &amp; cold—I gave Prissy a Coppy of Secretary-Hand, at her particular Request—</p>
+<h2 data-number="11.9" id="thursday-10" data-block-id="vq31sp" data-audio-id="vq31sp"><span class="header-section-number">11.9</span> Thursday 10</h2>
+<p data-block-id="xh6wey" data-audio-id="xh6wey">We had the Virginia Gazette<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> to day in which the accounts concerning the destroying the Tea at Boston are confirm'd—&amp; also an account of the Burning of the House of Governor Tryon. Dined with us Colonel <em>Frank Lee</em>; his Wife &amp; Captain <em>John Lee</em>. Toasts after Dinner, the <em>King</em>. <em>Queen</em>. Absent Friends, Governor of Virginia, &amp; his Lady just arrived, &amp; Success to American Trade &amp; Commerce</p>
+<h2 data-number="11.10" id="fryday-11" data-block-id="6q0345" data-audio-id="6q0345"><span class="header-section-number">11.10</span> Fryday 11</h2>
+<p data-block-id="zeps8v" data-audio-id="zeps8v">The Company staid all Night—at Breakfast the conversation was on a terrible Distemper which is in this County at present; &amp; which in Maryland last year about this time carried off hundreds, and is call'd the "<em>putrid Quinsy</em>." Mr Carter has a Man lying now dangerously ill of it!</p>
+<p data-block-id="158xwm" data-audio-id="158xwm">What they do in the Disorder is, when the Inflamation is first observ'd, bleeding; then give the <em>Bark</em> &amp; <em>Salt-petre</em>, or <em>Nitre</em>, and <em>Gargles</em> to cleanse the mouth—</p>
+<p data-block-id="otveiy" data-audio-id="otveiy">Our company left us before dinner—Last night I took Bob to my Room, after having in the course of the Day corrected him thrice, &amp; reasoned with him concerning the impropriety of his Behaviour; at the same time I acquainted him with my final resolution to send him over for correction every Day to his Papa's Study, which had so strong an Effect on him (as all the Children are in remarkable Subjection to their Parents) that he firmly pomised to attend to my advice, &amp; thro' this Day has been punctual to his word.</p>
+<p data-block-id="ph146g" data-audio-id="ph146g">I spent the evening with the Family to hear the music. For every evening Prissy &amp; Nancy play the whole Evening for practice &amp; besides every Week half of Teusday, Thursday, &amp; Saturday. We were informed that the <em>Carter</em> who goes with the Team is ill of the sore Throat!—</p>
+<h2 data-number="11.11" id="saturday-12" data-block-id="rvn5dq" data-audio-id="rvn5dq"><span class="header-section-number">11.11</span> Saturday 12</h2>
+<p data-block-id="clk10i" data-audio-id="clk10i">After having dismised the School I went over to Mr Carters Study—We conversed on many things, &amp; at length on the College of William &amp; Mary at <em>Williamsburg</em>. He informed me that it is in such confusion at present, &amp; so badly directed, that he cannot send his Children with propriety there for Improvement &amp; useful Education—That he has known the Professors to play all Night at Cards in publick Houses in the City, and has often seen them drunken in the Street!—That the Charter of the College is vastly Extensive, &amp; the yearly income sufficient to support a University being about 4.000£. Sterling.—That the Necessary Expence for each Scholar yearly is only 15£ Currency.</p>
+<p data-block-id="sr9fw9" data-audio-id="sr9fw9">Two of the officers of the Institution, Mr Bracker, &amp; Mr Henly<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> Clergymen are at present engaged in a paper War published weekly in the Williamsburg Gazette's.</p>
+<p data-block-id="cqarxf" data-audio-id="cqarxf">Miss Fanny quite unwell of a Cold with a pain in her Breast. Evening Mrs Carter complain'd of a sore throat; and <em>Ben</em> also, complains that his Throat is quite troublesome—Mr Randolph too is confin'd in his Room all day! We seem to be all sickning!—</p>
+<h2 data-number="11.12" id="sunday-13" data-block-id="epj0s0" data-audio-id="epj0s0"><span class="header-section-number">11.12</span> Sunday 13</h2>
+<p data-block-id="4mawta" data-audio-id="4mawta">Things look better this morning Mrs Carter, &amp; <em>Ben</em> seem relieved, Mr Randolph, &amp; Fanny are better. The morning very blustry with wind &amp; Snow—None go to Church from here to day—In my Room I read <em>Pictete</em>.</p>
+<h2 data-number="11.13" id="monday-14" data-block-id="j47u5e" data-audio-id="j47u5e"><span class="header-section-number">11.13</span> Monday 14</h2>
+<p data-block-id="rb7495" data-audio-id="rb7495">Mr <em>Randolph</em> this Morning happens to be Miss <em>Nancy's Valentine</em>; &amp; Miss <em>Prissy</em> mine,—The morning sharp &amp; very cold—</p>
+<h2 data-number="11.14" id="teusday-15" data-block-id="0i0ax2" data-audio-id="0i0ax2"><span class="header-section-number">11.14</span> Teusday 15</h2>
+<p data-block-id="cd4b7l" data-audio-id="cd4b7l">I have a call this morning from <em>Bob</em> &amp; <em>Harry</em> for a Holiday, for Shrove Teusday; I shall dismiss them at twelve o-Clock. I gave Miss Carter my Verses for her Valentine, Dined with us Mrs <em>Ford</em>. I finished reading the first, &amp; began the Second Volume of <em>Pictete</em>.</p>
+<h2 data-number="11.15" id="wednesday-16" data-block-id="89eyd8" data-audio-id="89eyd8"><span class="header-section-number">11.15</span> Wednesday 16</h2>
+<p data-block-id="ul9wxc" data-audio-id="ul9wxc">I happened last monday to offend <em>Prissy</em>, She retains her anger &amp; seems peculiarly resentful!—<em>Ben</em> agreed for half a Bit a Week to play the Flute every Night, or read, for me, twenty Minutes after I am in Bed.</p>
+<p><img src="https://www.gutenberg.org/files/40044/40044-h/images/illus-096.jpg" title="teacher and students" width="400" height="337" alt="teacher and students"></p>
+<h2 data-number="11.16" id="thursday-17" data-block-id="1djkk5" data-audio-id="1djkk5"><span class="header-section-number">11.16</span> Thursday 17</h2>
+<p data-block-id="zbgpg4" data-audio-id="zbgpg4">Prissy seems much affronted; The Cause was as follows Monday afternoon, by Chance I tapp'd her on the Head, &amp; wholly in Jest; She seem'd vex'd, but Teusday morning which is her day for practice on the Forte-Piano, after Breakfast, I desir'd her to walk over to the School, she refused, &amp; gave for an Excuse that She must begin to play—Both these things laid together were the cause of her resentment.</p>
+<h2 data-number="11.17" id="fryday-18" data-block-id="fgxami" data-audio-id="fgxami"><span class="header-section-number">11.17</span> Fryday 18</h2>
+<p data-block-id="x1xxwi" data-audio-id="x1xxwi">The Weather pleasant and moderate—<em>Bob</em>, <em>Nancy</em>, &amp; <em>Prissy</em>, are setting off this morning to the Dance, which is at Mr <em>Washingtons</em><a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a>—</p>
+<h2 data-number="11.18" id="saturday-19" data-block-id="lxwkij" data-audio-id="lxwkij"><span class="header-section-number">11.18</span> Saturday 19</h2>
+<p data-block-id="l3ojml" data-audio-id="l3ojml">at Dinner we were conversing on Reading, among many remarks the Colonel observed that, He would bet a Guinea that Mrs Carter reads more than the Parson of the parish! No panegyrick on the Gentleman? Mr Christian the Dancing Master, Came home with the young Ladies.</p>
+<h2 data-number="11.19" id="sunday-20" data-block-id="891hth" data-audio-id="891hth"><span class="header-section-number">11.19</span> Sunday 20</h2>
+<p data-block-id="wvrdxa" data-audio-id="wvrdxa">Last Evening the virginia News-papers came; but nothing from the Northward.</p>
+<p data-block-id="cbaocr"><span class="audio-chunk" data-audio-id="gk170b">Rode to Nomini Church; Parson Smith read Prayers, but it was too Cold a Day to give us a Sermon; After Service <em>Mr &amp; Mrs Carter</em>, the Parson, his wife &amp; Sister; Mr <em>Camel</em> the Comptroler; <em>Ben</em>, <em>Bob</em>, Miss <em>Pierce</em>, Miss <em>Sanford</em>, and My self were invited to Colonel Washingtons to Dinner. </span><span class="audio-chunk" data-audio-id="hqmnt9">His House has the most agreeable Situation, of any I have yet seen in Maryland or Virginia; the broad Potowmack, which they account between 7 and 8 Miles over, washes his Garden on the North. the River Nomini is within a stones throw on the West, a levil open Country on the East; a Lane of a mile &amp; three quarters accurately measur'd. lies from the House South-East it has from the House the whole distance a uniform Descent, &amp; at the Gate at the End of this Lane the Situation is just six feet lower than at the House—There are no Marshes near, which altogether make the place exceeding Description. The Roads are now miry &amp; disagreeable.</span></p>
+<h2 data-number="11.20" id="monday-21" data-block-id="lfzauq" data-audio-id="lfzauq"><span class="header-section-number">11.20</span> Monday 21</h2>
+<p data-block-id="2js6l7" data-audio-id="2js6l7">Prissy seems again reconciled—Miss <em>Stanhope</em> the Housekeeper is ill of a Rheumatism—They are begining to work in the Garden with vigor. Dined with us Docter <em>Franks</em>.</p>
+<h2 data-number="11.21" id="teusday-22" data-block-id="qbjb7f" data-audio-id="qbjb7f"><span class="header-section-number">11.21</span> Teusday 22</h2>
+<p data-block-id="6ky4jh" data-audio-id="6ky4jh">Mr <em>Carter</em> rode to the County-Court. I read to day several chapters in the Greek testament. Mr <em>Carter</em> has given orders to his Hands to rigg, &amp; fit his Schooner a Vessel of about 40 Tons for Business. Docter Franks with us yet. Mrs <em>Carter</em> was taken ill last Evening &amp; has not been out of her chamber to Day. Miss <em>Stanhope</em> the Housekeeper is also confin'd to her Room with Rheumatic Pains.</p>
+<h2 data-number="11.22" id="wednesday.-23" data-block-id="iiob37" data-audio-id="iiob37"><span class="header-section-number">11.22</span> Wednesday. 23</h2>
+<p data-block-id="zzooyd" data-audio-id="zzooyd">Mr <em>Carter</em> has an invitation to dine at Lee-Hall to Day, which he accepts—before Dinner came in Miss <em>Corbin,</em> &amp; Miss <em>Booth</em>; two young Ladies pretty well gone in what we call the Bloom of Life; Mr Carter was out, Mrs Carter is ill, &amp; Ben was not Drest; Bob &amp; I therefore at Dinner must be Directors of the ceremonies at Table! But happily for me I have them at last all by heart—At five Bob &amp; I had the Pleasure to walk home with them, (for they were on foot) to Assist them in Crossing the River Nomini which lies between us &amp; Mr Turburville's. Evening Mrs Carter seems no better—Miss Sally came out of her Room—</p>
+<h2 data-number="11.23" id="thursday-24" data-block-id="t0y4ih" data-audio-id="t0y4ih"><span class="header-section-number">11.23</span> Thursday 24</h2>
+<p data-block-id="t9chn1" data-audio-id="t9chn1">Frogs croaked last Evening. This morning the Birds of several kinds are singing; and some presages of Spring seem visible. Mrs Carter continues no better, A messenger is sent for Docter <em>Jones</em>, with orders, that if he is from Home to pursue him.—</p>
+<p data-block-id="ixkmtu" data-audio-id="ixkmtu">Mr <em>Gregory</em>,<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a> the Colonels Gardiner came this morning &amp; began with Mr <em>Carters</em> two Fellows who have been in the Garden all winter—They planted this day the common garden Peas.</p>
+<p data-block-id="9ae5za" data-audio-id="9ae5za">The Colonel at Dinner gave Ben &amp; I a Piece of Music to prepare on our Flutes, in which he is to perform the thorough Bass—Evening Mrs Carter Some Better.</p>
+<h2 data-number="11.24" id="fryday-25" data-block-id="o96osm" data-audio-id="o96osm"><span class="header-section-number">11.24</span> Fryday 25</h2>
+<p data-block-id="6vfgql" data-audio-id="6vfgql">Mrs Carter better—The Day pleasant—There is a report that the Jail-Fever, or Yellow or putrid Fever, is at one Mr Atwel's on potowmack, in this County; that it was brought in a Ship which came lately with convict Servants; that two have already died, one this morning: &amp; that many of Mr Atwells Slaves are infected!—</p>
+<p data-block-id="owj639" data-audio-id="owj639">Docter Jones spent the Evening with us; He complimented <em>Ben</em> <em>Bob</em>, &amp; myself with an invitation to dine with him next Sunday.</p>
+<h2 data-number="11.25" id="saturday-26" data-block-id="la8ijv" data-audio-id="la8ijv"><span class="header-section-number">11.25</span> Saturday 26</h2>
+<p data-block-id="inoh24" data-audio-id="inoh24">Mr <em>Carter's</em> Merchant Mill begins to run to-day—She is calculated to manufacture 25.000 Bushels of Wheat a Year—I walked at twelve with the Colonel to view her; it is amazing to consider the work and Ingenuity—He told me his Bill for the materials and work was 1450£.!—</p>
+<p data-block-id="5mr45t" data-audio-id="5mr45t"><em>Ben</em> to day Rode to Mr <em>Fantleroys</em>. Evening the Colonel &amp; I performed the <em>Sonata</em>. I had the Pleasure to hear the Colonel say that I have my part perfect.</p>
+<h2 data-number="11.26" id="sunday-27" data-block-id="l8zazq" data-audio-id="l8zazq"><span class="header-section-number">11.26</span> Sunday 27</h2>
+<p data-block-id="x6vdaw" data-audio-id="x6vdaw">I rode to day to Richmond Church, Parson Gibbern preached about 20 Minutes on the Text "he that walketh uprightly walketh wisely"—this seems to be a polite part of the parish.—After Sermon Ben &amp; I rode to Docter <em>Jones's</em>; he was from home. Mrs Jones a young, Handsome, polite Lady, received &amp; entertained us exceeding civilly.—On our return home, we called to see Mr Hamilton, who by a accident was thrown from a Horse, &amp; received a sad cut in his Face! he lies at Mr Lanes.</p>
+<h2 data-number="11.27" id="monday-28" data-block-id="ra6515" data-audio-id="ra6515"><span class="header-section-number">11.27</span> Monday 28</h2>
+<p data-block-id="31uvs1" data-audio-id="31uvs1">Mrs Carter confined yet to her Room, but much better—Prissy &amp; I on good terms once more—Breakfasted with us Mr <em>Taylor</em>.<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a> Ben determines to ask his Papa to-morrow for Liberty to go home with me in April. Evening we performed the Sonata I the first; Ben the second; &amp; Mr Carter the thorough Bass on the <em>Forte Piano</em>.</p>
+<h2 data-number="11.28" id="teusday-march-1st-1774" data-block-id="akh1dy" data-audio-id="akh1dy"><span class="header-section-number">11.28</span> Teusday March 1st 1774</h2>
+<p data-block-id="65l8g4" data-audio-id="65l8g4">By one of Mr Carters Sailors we heard this morning that the Fever mentioned some Days ago continues. Afternoon Mr Lane<a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a> a young Gentleman, formerly my acquaintance at Princeton came to see me; with one Mr Harison—He stays all night.</p>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>Samuel Griffin Fauntleroy (1759-1826) was the son of Moore Fauntleroy of "The Cliffs" in Richmond County.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Leedstown was a thriving center of trade and shipping. It had been incorporated in 1742.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>John Murray, Earl of Dunmore, served as Governor of the colony from 1771 to 1775. Lady Dunmore did not arrive in Virginia to join him until the latter part of February of 1774.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>The <em>Virginia Gazette</em> was founded by William Parks at Williamsburg in 1736. This journal continued to issue until 1778. In 1766 a rival sheet bearing the same name was established and was published in Williamsburg until 1776. In 1775 a third <em>Virginia Gazette</em> had been established which continued to issue until 1780.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>John Bracken served as minister of Bruton Parish Church at Williamsburg from 1773 to 1818. He also served for a period as master of the grammar school at the College of William and Mary, and for two years as president of the college. At this time Bracken had just incurred the bitter enmity of Samuel Henley, professor of divinity and moral philosophy at the college, who had hoped to secure the appointment given his rival. The two men aired their grievances in a long and acrimonious controversy carried on in the columns of the <em>Virginia Gazette</em>. Henley, a Tory, left the colony for England in 1775 and never returned. He later became principal of the East India College at Hertford.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p>At "Bushfield" on the Potomac River.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn7"><p>James Gregory was employed at various seasons to assist and instruct the colored gardeners at "Nomini Hall."<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn8"><p>Probably Colonel John Tayloe of "Mount Airy."<a href="#fnref8" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn9"><p>Joseph F. Lane of Loudoun County, Virginia.<a href="#fnref9" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+<script type="application/json" id="audio-manifest">[{"id":"v6auod","src":"/audio/fithian/v6auod.mp3"},{"id":"21zva7","src":"/audio/fithian/21zva7.mp3"},{"id":"m3h0u4","src":"/audio/fithian/m3h0u4.mp3"},{"id":"snpbbq","src":"/audio/fithian/snpbbq.mp3"},{"id":"s1qmit","src":"/audio/fithian/s1qmit.mp3"},{"id":"z67kqn","src":"/audio/fithian/z67kqn.mp3"},{"id":"8g1vcm","src":"/audio/fithian/8g1vcm.mp3"},{"id":"rqu4k8","src":"/audio/fithian/rqu4k8.mp3"},{"id":"xuo9bn","src":"/audio/fithian/xuo9bn.mp3"},{"id":"tb6rdi","src":"/audio/fithian/tb6rdi.mp3"},{"id":"f59h4b","src":"/audio/fithian/f59h4b.mp3"},{"id":"ehhfzs","src":"/audio/fithian/ehhfzs.mp3"},{"id":"vh7pkx","src":"/audio/fithian/vh7pkx.mp3"},{"id":"rzoc7r","src":"/audio/fithian/rzoc7r.mp3"},{"id":"hq8jc1","src":"/audio/fithian/hq8jc1.mp3"},{"id":"kp2qrf","src":"/audio/fithian/kp2qrf.mp3"},{"id":"r20v8e","src":"/audio/fithian/r20v8e.mp3"},{"id":"0j95vn","src":"/audio/fithian/0j95vn.mp3"},{"id":"x8kf6w","src":"/audio/fithian/x8kf6w.mp3"},{"id":"vq31sp","src":"/audio/fithian/vq31sp.mp3"},{"id":"xh6wey","src":"/audio/fithian/xh6wey.mp3"},{"id":"6q0345","src":"/audio/fithian/6q0345.mp3"},{"id":"zeps8v","src":"/audio/fithian/zeps8v.mp3"},{"id":"158xwm","src":"/audio/fithian/158xwm.mp3"},{"id":"otveiy","src":"/audio/fithian/otveiy.mp3"},{"id":"ph146g","src":"/audio/fithian/ph146g.mp3"},{"id":"rvn5dq","src":"/audio/fithian/rvn5dq.mp3"},{"id":"clk10i","src":"/audio/fithian/clk10i.mp3"},{"id":"sr9fw9","src":"/audio/fithian/sr9fw9.mp3"},{"id":"cqarxf","src":"/audio/fithian/cqarxf.mp3"},{"id":"epj0s0","src":"/audio/fithian/epj0s0.mp3"},{"id":"4mawta","src":"/audio/fithian/4mawta.mp3"},{"id":"j47u5e","src":"/audio/fithian/j47u5e.mp3"},{"id":"rb7495","src":"/audio/fithian/rb7495.mp3"},{"id":"0i0ax2","src":"/audio/fithian/0i0ax2.mp3"},{"id":"cd4b7l","src":"/audio/fithian/cd4b7l.mp3"},{"id":"89eyd8","src":"/audio/fithian/89eyd8.mp3"},{"id":"ul9wxc","src":"/audio/fithian/ul9wxc.mp3"},{"id":"1djkk5","src":"/audio/fithian/1djkk5.mp3"},{"id":"zbgpg4","src":"/audio/fithian/zbgpg4.mp3"},{"id":"fgxami","src":"/audio/fithian/fgxami.mp3"},{"id":"x1xxwi","src":"/audio/fithian/x1xxwi.mp3"},{"id":"lxwkij","src":"/audio/fithian/lxwkij.mp3"},{"id":"l3ojml","src":"/audio/fithian/l3ojml.mp3"},{"id":"891hth","src":"/audio/fithian/891hth.mp3"},{"id":"wvrdxa","src":"/audio/fithian/wvrdxa.mp3"},{"id":"gk170b","src":"/audio/fithian/gk170b.mp3"},{"id":"hqmnt9","src":"/audio/fithian/hqmnt9.mp3"},{"id":"lfzauq","src":"/audio/fithian/lfzauq.mp3"},{"id":"2js6l7","src":"/audio/fithian/2js6l7.mp3"},{"id":"qbjb7f","src":"/audio/fithian/qbjb7f.mp3"},{"id":"6ky4jh","src":"/audio/fithian/6ky4jh.mp3"},{"id":"iiob37","src":"/audio/fithian/iiob37.mp3"},{"id":"zzooyd","src":"/audio/fithian/zzooyd.mp3"},{"id":"t0y4ih","src":"/audio/fithian/t0y4ih.mp3"},{"id":"t9chn1","src":"/audio/fithian/t9chn1.mp3"},{"id":"ixkmtu","src":"/audio/fithian/ixkmtu.mp3"},{"id":"9ae5za","src":"/audio/fithian/9ae5za.mp3"},{"id":"o96osm","src":"/audio/fithian/o96osm.mp3"},{"id":"6vfgql","src":"/audio/fithian/6vfgql.mp3"},{"id":"owj639","src":"/audio/fithian/owj639.mp3"},{"id":"la8ijv","src":"/audio/fithian/la8ijv.mp3"},{"id":"inoh24","src":"/audio/fithian/inoh24.mp3"},{"id":"5mr45t","src":"/audio/fithian/5mr45t.mp3"},{"id":"l8zazq","src":"/audio/fithian/l8zazq.mp3"},{"id":"x6vdaw","src":"/audio/fithian/x6vdaw.mp3"},{"id":"ra6515","src":"/audio/fithian/ra6515.mp3"},{"id":"31uvs1","src":"/audio/fithian/31uvs1.mp3"},{"id":"akh1dy","src":"/audio/fithian/akh1dy.mp3"},{"id":"65l8g4","src":"/audio/fithian/65l8g4.mp3"}]</script></div>
+</div>
+</body>
+</html>

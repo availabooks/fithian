@@ -1,0 +1,2038 @@
+{
+  "title": "Journal & Letters of Philip Vickers Fithian",
+  "subject": "Primary sources",
+  "description": "The 1773–74 journal and letters of a young tutor living with the Carter family at Nomini Hall, with introductions on colonial Virginia.",
+  "authors": [
+    "Philip Vickers Fithian"
+  ],
+  "appSlug": "fithian",
+  "pagesProjectName": "book-fithian",
+  "cloudflareAccountId": "0bfdb544606ce71a8c67be03fabd48ee",
+  "versions": {
+    "default": {
+      "chapters": [
+        {
+          "id": "title-and-preface",
+          "title": "Title Page & Preface",
+          "filename": "1.html"
+        },
+        {
+          "id": "virginia-golden-age",
+          "title": "Introduction I: Virginia During the Golden Age",
+          "filename": "2.html"
+        },
+        {
+          "id": "fithian-and-carters",
+          "title": "Introduction II: Philip Fithian and the Carter Family",
+          "filename": "3.html"
+        },
+        {
+          "id": "july-1773",
+          "title": "July 1773",
+          "filename": "4.html"
+        },
+        {
+          "id": "august-1773",
+          "title": "August 1773",
+          "filename": "5.html"
+        },
+        {
+          "id": "september-1773",
+          "title": "September 1773",
+          "filename": "6.html"
+        },
+        {
+          "id": "october-1773",
+          "title": "October 1773",
+          "filename": "7.html"
+        },
+        {
+          "id": "november-1773",
+          "title": "November 1773",
+          "filename": "8.html"
+        },
+        {
+          "id": "december-1773",
+          "title": "December 1773",
+          "filename": "9.html"
+        },
+        {
+          "id": "january-1774",
+          "title": "January 1774",
+          "filename": "10.html"
+        },
+        {
+          "id": "february-1774",
+          "title": "February 1774",
+          "filename": "11.html"
+        },
+        {
+          "id": "march-1774",
+          "title": "March 1774",
+          "filename": "12.html"
+        },
+        {
+          "id": "april-1774",
+          "title": "April 1774",
+          "filename": "13.html"
+        },
+        {
+          "id": "may-1774",
+          "title": "May 1774",
+          "filename": "14.html"
+        },
+        {
+          "id": "june-1774",
+          "title": "June 1774",
+          "filename": "15.html"
+        },
+        {
+          "id": "july-1774",
+          "title": "July 1774",
+          "filename": "16.html"
+        },
+        {
+          "id": "august-1774",
+          "title": "August 1774",
+          "filename": "17.html"
+        },
+        {
+          "id": "september-1774",
+          "title": "September 1774",
+          "filename": "18.html"
+        },
+        {
+          "id": "october-1774",
+          "title": "October 1774",
+          "filename": "19.html"
+        },
+        {
+          "id": "appendix-library-catalogue",
+          "title": "Appendix: Catalogue of Robert Carter's Library",
+          "filename": "20.html"
+        }
+      ]
+    }
+  },
+  "system": "dev",
+  "chapterLabel": "Chapter",
+  "audioEnabled": true,
+  "chapters": [
+    {
+      "label": "Chapter 1",
+      "id": "title-and-preface",
+      "href": "1.html",
+      "text": "Title Page & Preface",
+      "sections": [
+        {
+          "text": "1.1 Preface",
+          "id": "preface"
+        }
+      ],
+      "contentHash": "8accf0654a72"
+    },
+    {
+      "label": "Chapter 2",
+      "id": "virginia-golden-age",
+      "href": "2.html",
+      "text": "Introduction I: Virginia During the Golden Age",
+      "sections": [
+        {
+          "text": "2.1 CHAPTER ONE",
+          "id": "chapter-one"
+        }
+      ],
+      "contentHash": "a0dd5c61abab"
+    },
+    {
+      "label": "Chapter 3",
+      "id": "fithian-and-carters",
+      "href": "3.html",
+      "text": "Introduction II: Philip Fithian and the Carter Family",
+      "sections": [
+        {
+          "text": "3.1 CHAPTER TWO",
+          "id": "chapter-two"
+        }
+      ],
+      "contentHash": "1f94548feefc"
+    },
+    {
+      "label": "Chapter 4",
+      "id": "july-1773",
+      "href": "4.html",
+      "text": "July 1773",
+      "sections": [
+        {
+          "text": "4.1 Andrew Hunter,1 Jr., to Philip Vickers Fithian",
+          "id": "andrew-hunter1-jr.-to-philip-vickers-fithian"
+        },
+        {
+          "text": "4.2 July 1 [1773]",
+          "id": "july-1-1773"
+        },
+        {
+          "text": "4.3 Philip V. Fithian To Andrew Hunter, Jr.",
+          "id": "philip-v.-fithian-to-andrew-hunter-jr."
+        },
+        {
+          "text": "4.4 Fryday july 30",
+          "id": "fryday-july-30"
+        },
+        {
+          "text": "4.5 Saturday july 31",
+          "id": "saturday-july-31"
+        }
+      ],
+      "contentHash": "e0dc3b162f50"
+    },
+    {
+      "label": "Chapter 5",
+      "id": "august-1773",
+      "href": "5.html",
+      "text": "August 1773",
+      "sections": [
+        {
+          "text": "5.1 Sunday. August 1:",
+          "id": "sunday.-august-1"
+        },
+        {
+          "text": "5.2 Monday August 2",
+          "id": "monday-august-2"
+        },
+        {
+          "text": "5.3 Monday August 9",
+          "id": "monday-august-9"
+        },
+        {
+          "text": "5.4 Teusday August 17",
+          "id": "teusday-august-17"
+        },
+        {
+          "text": "5.5 Letter of Philip V. Fithian To Elizabeth Beatty",
+          "id": "letter-of-philip-v.-fithian-to-elizabeth-beatty"
+        },
+        {
+          "text": "5.6 Monday August 30",
+          "id": "monday-august-30"
+        },
+        {
+          "text": "5.7 Letter of Philip V. Fithian To Dr. Witherspoon",
+          "id": "letter-of-philip-v.-fithian-to-dr.-witherspoon"
+        },
+        {
+          "text": "5.8 Philip V. Fithian To Elizabeth Beatty",
+          "id": "philip-v.-fithian-to-elizabeth-beatty"
+        },
+        {
+          "text": "5.9 Andrew Hunter To Philip Fithian",
+          "id": "andrew-hunter-to-philip-fithian"
+        }
+      ],
+      "contentHash": "640df94b7a20"
+    },
+    {
+      "label": "Chapter 6",
+      "id": "september-1773",
+      "href": "6.html",
+      "text": "September 1773",
+      "sections": [
+        {
+          "text": "6.1 Wednesday Sept: 8",
+          "id": "wednesday-sept-8"
+        },
+        {
+          "text": "6.2 Letter of Philip V. Fithian To Elizabeth Beatty",
+          "id": "letter-of-philip-v.-fithian-to-elizabeth-beatty"
+        },
+        {
+          "text": "6.3 Wednesday. Sept: 15",
+          "id": "wednesday.-sept-15"
+        },
+        {
+          "text": "6.4 Sunday. Sept: 19",
+          "id": "sunday.-sept-19"
+        },
+        {
+          "text": "6.5 William R. Smith To Philip Fithian",
+          "id": "william-r.-smith-to-philip-fithian"
+        }
+      ],
+      "contentHash": "46b13e6bd87d"
+    },
+    {
+      "label": "Chapter 7",
+      "id": "october-1773",
+      "href": "7.html",
+      "text": "October 1773",
+      "sections": [
+        {
+          "text": "7.1 Wednesday. Octob. 6",
+          "id": "wednesday.-octob.-6"
+        },
+        {
+          "text": "7.2 Thursday Octob: 7",
+          "id": "thursday-octob-7"
+        },
+        {
+          "text": "7.3 Fryday Octob: 8",
+          "id": "fryday-octob-8"
+        },
+        {
+          "text": "7.4 Saturday October 9",
+          "id": "saturday-october-9"
+        },
+        {
+          "text": "7.5 Monday Octob: 11",
+          "id": "monday-octob-11"
+        },
+        {
+          "text": "7.6 Teusday October 12",
+          "id": "teusday-october-12"
+        },
+        {
+          "text": "7.7 Wednesday Octob: 13",
+          "id": "wednesday-octob-13"
+        },
+        {
+          "text": "7.8 Thursday Octob: 14",
+          "id": "thursday-octob-14"
+        },
+        {
+          "text": "7.9 Friday Octob: 15",
+          "id": "friday-octob-15"
+        },
+        {
+          "text": "7.10 Saturday. Octob: 16",
+          "id": "saturday.-octob-16"
+        },
+        {
+          "text": "7.11 Sunday Octob: 17",
+          "id": "sunday-octob-17"
+        },
+        {
+          "text": "7.12 Monday Octob: 18",
+          "id": "monday-octob-18"
+        },
+        {
+          "text": "7.13 Teusday Octob: 19",
+          "id": "teusday-octob-19"
+        },
+        {
+          "text": "7.14 Wednesday October 20th 1773",
+          "id": "wednesday-october-20th-1773"
+        },
+        {
+          "text": "7.15 Fryday 22d",
+          "id": "fryday-22d"
+        },
+        {
+          "text": "7.16 Saturday 23d",
+          "id": "saturday-23d"
+        },
+        {
+          "text": "7.17 Sunday 24",
+          "id": "sunday-24"
+        },
+        {
+          "text": "7.18 Monday 25",
+          "id": "monday-25"
+        },
+        {
+          "text": "7.19 Teusday 26",
+          "id": "teusday-26"
+        },
+        {
+          "text": "7.20 Wednesday 27",
+          "id": "wednesday-27"
+        },
+        {
+          "text": "7.21 Thursday 28",
+          "id": "thursday-28"
+        },
+        {
+          "text": "7.22 Fryday 29",
+          "id": "fryday-29"
+        },
+        {
+          "text": "7.23 Saturday 30",
+          "id": "saturday-30"
+        },
+        {
+          "text": "7.24 Sunday 31",
+          "id": "sunday-31"
+        }
+      ],
+      "contentHash": "b4039aeeb3bf"
+    },
+    {
+      "label": "Chapter 8",
+      "id": "november-1773",
+      "href": "8.html",
+      "text": "November 1773",
+      "sections": [
+        {
+          "text": "8.1 Monday Novemr 1st",
+          "id": "monday-novemr-1st"
+        },
+        {
+          "text": "8.2 Teusday 2",
+          "id": "teusday-2"
+        },
+        {
+          "text": "8.3 Letter of Philip V. Fithian To the Reverend Enoch Green",
+          "id": "letter-of-philip-v.-fithian-to-the-reverend-enoch-green"
+        },
+        {
+          "text": "8.4 Wednesday 3",
+          "id": "wednesday-3"
+        },
+        {
+          "text": "8.5 Thursday 4",
+          "id": "thursday-4"
+        },
+        {
+          "text": "8.6 Fryday 5",
+          "id": "fryday-5"
+        },
+        {
+          "text": "8.7 Saturday 6",
+          "id": "saturday-6"
+        },
+        {
+          "text": "8.8 Sunday 7",
+          "id": "sunday-7"
+        },
+        {
+          "text": "8.9 Monday 8",
+          "id": "monday-8"
+        },
+        {
+          "text": "8.10 Teusday 9",
+          "id": "teusday-9"
+        },
+        {
+          "text": "8.11 Wednesday 10",
+          "id": "wednesday-10"
+        },
+        {
+          "text": "8.12 Thursday 11",
+          "id": "thursday-11"
+        },
+        {
+          "text": "8.13 Fryday 12",
+          "id": "fryday-12"
+        },
+        {
+          "text": "8.14 Saturday 13",
+          "id": "saturday-13"
+        },
+        {
+          "text": "8.15 Sunday 14",
+          "id": "sunday-14"
+        },
+        {
+          "text": "8.16 Monday 15",
+          "id": "monday-15"
+        },
+        {
+          "text": "8.17 Teusday 16",
+          "id": "teusday-16"
+        },
+        {
+          "text": "8.18 Wednesday 17",
+          "id": "wednesday-17"
+        },
+        {
+          "text": "8.19 Thursday 18",
+          "id": "thursday-18"
+        },
+        {
+          "text": "8.20 Fryday 19",
+          "id": "fryday-19"
+        },
+        {
+          "text": "8.21 Saturday 20",
+          "id": "saturday-20"
+        },
+        {
+          "text": "8.22 Sunday 21",
+          "id": "sunday-21"
+        },
+        {
+          "text": "8.23 Monday 22",
+          "id": "monday-22"
+        },
+        {
+          "text": "8.24 Teusday 23",
+          "id": "teusday-23"
+        },
+        {
+          "text": "8.25 Poem Inserted in Journal",
+          "id": "poem-inserted-in-journal"
+        },
+        {
+          "text": "8.26 Wednesday 24",
+          "id": "wednesday-24"
+        },
+        {
+          "text": "8.27 Thursday 25",
+          "id": "thursday-25"
+        },
+        {
+          "text": "8.28 Fryday 26",
+          "id": "fryday-26"
+        },
+        {
+          "text": "8.29 Saturday 27",
+          "id": "saturday-27"
+        },
+        {
+          "text": "8.30 Sunday 28",
+          "id": "sunday-28"
+        },
+        {
+          "text": "8.31 Monday 29",
+          "id": "monday-29"
+        },
+        {
+          "text": "8.32 Teusday 30",
+          "id": "teusday-30"
+        },
+        {
+          "text": "8.33 Wednesday Decemr 1st 1773",
+          "id": "wednesday-decemr-1st-1773"
+        },
+        {
+          "text": "8.34 Letter of Philip V. Fithian to the Reverend Enoch Green",
+          "id": "letter-of-philip-v.-fithian-to-the-reverend-enoch-green-1"
+        }
+      ],
+      "contentHash": "7ac9a5c1e4ae"
+    },
+    {
+      "label": "Chapter 9",
+      "id": "december-1773",
+      "href": "9.html",
+      "text": "December 1773",
+      "sections": [
+        {
+          "text": "9.1 Thursday 2",
+          "id": "thursday-2"
+        },
+        {
+          "text": "9.2 Fryday 3",
+          "id": "fryday-3"
+        },
+        {
+          "text": "9.3 Saturday 4",
+          "id": "saturday-4"
+        },
+        {
+          "text": "9.4 Sunday 5",
+          "id": "sunday-5"
+        },
+        {
+          "text": "9.5 Monday 6",
+          "id": "monday-6"
+        },
+        {
+          "text": "9.6 Teusday 7",
+          "id": "teusday-7"
+        },
+        {
+          "text": "9.7 Wednesday 8",
+          "id": "wednesday-8"
+        },
+        {
+          "text": "9.8 Thursday 9",
+          "id": "thursday-9"
+        },
+        {
+          "text": "9.9 Fryday 10",
+          "id": "fryday-10"
+        },
+        {
+          "text": "9.10 Saturday 11",
+          "id": "saturday-11"
+        },
+        {
+          "text": "9.11 Sunday 12",
+          "id": "sunday-12"
+        },
+        {
+          "text": "9.12 Monday 13",
+          "id": "monday-13"
+        },
+        {
+          "text": "9.13 Teusday 14",
+          "id": "teusday-14"
+        },
+        {
+          "text": "9.14 Wednesday 15",
+          "id": "wednesday-15"
+        },
+        {
+          "text": "9.15 Thursday 16",
+          "id": "thursday-16"
+        },
+        {
+          "text": "9.16 Fryday 17",
+          "id": "fryday-17"
+        },
+        {
+          "text": "9.17 Saturday 18",
+          "id": "saturday-18"
+        },
+        {
+          "text": "9.18 Sunday 19",
+          "id": "sunday-19"
+        },
+        {
+          "text": "9.19 Monday 20",
+          "id": "monday-20"
+        },
+        {
+          "text": "9.20 Teusday 21",
+          "id": "teusday-21"
+        },
+        {
+          "text": "9.21 Philip V. Fithian To Elizabeth Beatty",
+          "id": "philip-v.-fithian-to-elizabeth-beatty"
+        },
+        {
+          "text": "9.22 Wednesday 22",
+          "id": "wednesday-22"
+        },
+        {
+          "text": "9.23 Thursday 23",
+          "id": "thursday-23"
+        },
+        {
+          "text": "9.24 Fryday 24",
+          "id": "fryday-24"
+        },
+        {
+          "text": "9.25 Saturday 25",
+          "id": "saturday-25"
+        },
+        {
+          "text": "9.26 Sunday 26",
+          "id": "sunday-26"
+        },
+        {
+          "text": "9.27 Monday 27",
+          "id": "monday-27"
+        },
+        {
+          "text": "9.28 Teusday 28",
+          "id": "teusday-28"
+        },
+        {
+          "text": "9.29 Wednesday 29",
+          "id": "wednesday-29"
+        },
+        {
+          "text": "9.30 Thursday 30",
+          "id": "thursday-30"
+        },
+        {
+          "text": "9.31 Fryday 31",
+          "id": "fryday-31"
+        },
+        {
+          "text": "9.32 Saturday January 1. 1774",
+          "id": "saturday-january-1.-1774"
+        }
+      ],
+      "contentHash": "5515ce4401ed"
+    },
+    {
+      "label": "Chapter 10",
+      "id": "january-1774",
+      "href": "10.html",
+      "text": "January 1774",
+      "sections": [
+        {
+          "text": "10.1 Sunday 2",
+          "id": "sunday-2"
+        },
+        {
+          "text": "10.2 Monday 3d",
+          "id": "monday-3d"
+        },
+        {
+          "text": "10.3 Teusday 4",
+          "id": "teusday-4"
+        },
+        {
+          "text": "10.4 Wednesday 5",
+          "id": "wednesday-5"
+        },
+        {
+          "text": "10.5 Thursday 6",
+          "id": "thursday-6"
+        },
+        {
+          "text": "10.6 Fryday 7",
+          "id": "fryday-7"
+        },
+        {
+          "text": "10.7 Saturday 8",
+          "id": "saturday-8"
+        },
+        {
+          "text": "10.8 Sunday 9",
+          "id": "sunday-9"
+        },
+        {
+          "text": "10.9 Letter of Philip V. Fithian To Elizabeth Beatty",
+          "id": "letter-of-philip-v.-fithian-to-elizabeth-beatty"
+        },
+        {
+          "text": "10.10 Monday 10th",
+          "id": "monday-10th"
+        },
+        {
+          "text": "10.11 Teusday 11",
+          "id": "teusday-11"
+        },
+        {
+          "text": "10.12 Wednesday 12",
+          "id": "wednesday-12"
+        },
+        {
+          "text": "10.13 Thursday 13",
+          "id": "thursday-13"
+        },
+        {
+          "text": "10.14 Fryday 14",
+          "id": "fryday-14"
+        },
+        {
+          "text": "10.15 Saturday 15",
+          "id": "saturday-15"
+        },
+        {
+          "text": "10.16 Sunday 16",
+          "id": "sunday-16"
+        },
+        {
+          "text": "10.17 Monday 17",
+          "id": "monday-17"
+        },
+        {
+          "text": "10.18 Teusday 18",
+          "id": "teusday-18"
+        },
+        {
+          "text": "10.19 Wednesday 19",
+          "id": "wednesday-19"
+        },
+        {
+          "text": "10.20 Thursday 20",
+          "id": "thursday-20"
+        },
+        {
+          "text": "10.21 Fryday 21",
+          "id": "fryday-21"
+        },
+        {
+          "text": "10.22 Saturday 22",
+          "id": "saturday-22"
+        },
+        {
+          "text": "10.23 Sunday 23",
+          "id": "sunday-23"
+        },
+        {
+          "text": "10.24 Monday 24",
+          "id": "monday-24"
+        },
+        {
+          "text": "10.25 Teusday 25",
+          "id": "teusday-25"
+        },
+        {
+          "text": "10.26 Wednesday 26",
+          "id": "wednesday-26"
+        },
+        {
+          "text": "10.27 Thursday 27",
+          "id": "thursday-27"
+        },
+        {
+          "text": "10.28 Fryday 28",
+          "id": "fryday-28"
+        },
+        {
+          "text": "10.29 Saturday 29",
+          "id": "saturday-29"
+        },
+        {
+          "text": "10.30 Sunday 30",
+          "id": "sunday-30"
+        },
+        {
+          "text": "10.31 Monday 31",
+          "id": "monday-31"
+        },
+        {
+          "text": "10.32 Teusday February 1st 1774",
+          "id": "teusday-february-1st-1774"
+        }
+      ],
+      "contentHash": "36aa2574afab"
+    },
+    {
+      "label": "Chapter 11",
+      "id": "february-1774",
+      "href": "11.html",
+      "text": "February 1774",
+      "sections": [
+        {
+          "text": "11.1 Wednesday 2",
+          "id": "wednesday-2"
+        },
+        {
+          "text": "11.2 Thursday 3",
+          "id": "thursday-3"
+        },
+        {
+          "text": "11.3 Fryday 4",
+          "id": "fryday-4"
+        },
+        {
+          "text": "11.4 Saturday 5:",
+          "id": "saturday-5"
+        },
+        {
+          "text": "11.5 Sunday 6",
+          "id": "sunday-6"
+        },
+        {
+          "text": "11.6 Monday 7",
+          "id": "monday-7"
+        },
+        {
+          "text": "11.7 Teusday 8",
+          "id": "teusday-8"
+        },
+        {
+          "text": "11.8 Wednesday 9",
+          "id": "wednesday-9"
+        },
+        {
+          "text": "11.9 Thursday 10",
+          "id": "thursday-10"
+        },
+        {
+          "text": "11.10 Fryday 11",
+          "id": "fryday-11"
+        },
+        {
+          "text": "11.11 Saturday 12",
+          "id": "saturday-12"
+        },
+        {
+          "text": "11.12 Sunday 13",
+          "id": "sunday-13"
+        },
+        {
+          "text": "11.13 Monday 14",
+          "id": "monday-14"
+        },
+        {
+          "text": "11.14 Teusday 15",
+          "id": "teusday-15"
+        },
+        {
+          "text": "11.15 Wednesday 16",
+          "id": "wednesday-16"
+        },
+        {
+          "text": "11.16 Thursday 17",
+          "id": "thursday-17"
+        },
+        {
+          "text": "11.17 Fryday 18",
+          "id": "fryday-18"
+        },
+        {
+          "text": "11.18 Saturday 19",
+          "id": "saturday-19"
+        },
+        {
+          "text": "11.19 Sunday 20",
+          "id": "sunday-20"
+        },
+        {
+          "text": "11.20 Monday 21",
+          "id": "monday-21"
+        },
+        {
+          "text": "11.21 Teusday 22",
+          "id": "teusday-22"
+        },
+        {
+          "text": "11.22 Wednesday. 23",
+          "id": "wednesday.-23"
+        },
+        {
+          "text": "11.23 Thursday 24",
+          "id": "thursday-24"
+        },
+        {
+          "text": "11.24 Fryday 25",
+          "id": "fryday-25"
+        },
+        {
+          "text": "11.25 Saturday 26",
+          "id": "saturday-26"
+        },
+        {
+          "text": "11.26 Sunday 27",
+          "id": "sunday-27"
+        },
+        {
+          "text": "11.27 Monday 28",
+          "id": "monday-28"
+        },
+        {
+          "text": "11.28 Teusday March 1st 1774",
+          "id": "teusday-march-1st-1774"
+        }
+      ],
+      "contentHash": "54673bf8cab3"
+    },
+    {
+      "label": "Chapter 12",
+      "id": "march-1774",
+      "href": "12.html",
+      "text": "March 1774",
+      "sections": [
+        {
+          "text": "12.1 Wednesday 2",
+          "id": "wednesday-2"
+        },
+        {
+          "text": "12.2 Thursday 3",
+          "id": "thursday-3"
+        },
+        {
+          "text": "12.3 Fryday 4",
+          "id": "fryday-4"
+        },
+        {
+          "text": "12.4 Saturday 5",
+          "id": "saturday-5"
+        },
+        {
+          "text": "12.5 Sunday 6",
+          "id": "sunday-6"
+        },
+        {
+          "text": "12.6 Monday 7",
+          "id": "monday-7"
+        },
+        {
+          "text": "12.7 Teusday 8",
+          "id": "teusday-8"
+        },
+        {
+          "text": "12.8 Wednesday 9",
+          "id": "wednesday-9"
+        },
+        {
+          "text": "12.9 Thursday 10",
+          "id": "thursday-10"
+        },
+        {
+          "text": "12.10 Fryday 11",
+          "id": "fryday-11"
+        },
+        {
+          "text": "12.11 Saturday 12",
+          "id": "saturday-12"
+        },
+        {
+          "text": "12.12 Sunday 13",
+          "id": "sunday-13"
+        },
+        {
+          "text": "12.13 Monday 14",
+          "id": "monday-14"
+        },
+        {
+          "text": "12.14 Teusday 15",
+          "id": "teusday-15"
+        },
+        {
+          "text": "12.15 Wednesday 16",
+          "id": "wednesday-16"
+        },
+        {
+          "text": "12.16 Thursday 17",
+          "id": "thursday-17"
+        },
+        {
+          "text": "12.17 Fryday 18",
+          "id": "fryday-18"
+        },
+        {
+          "text": "12.18 Saturday 19",
+          "id": "saturday-19"
+        },
+        {
+          "text": "12.19 Sunday 20",
+          "id": "sunday-20"
+        },
+        {
+          "text": "12.20 Monday 21",
+          "id": "monday-21"
+        },
+        {
+          "text": "12.21 Teusday 22",
+          "id": "teusday-22"
+        },
+        {
+          "text": "12.22 Wednesday 23",
+          "id": "wednesday-23"
+        },
+        {
+          "text": "12.23 Thursday 24",
+          "id": "thursday-24"
+        },
+        {
+          "text": "12.24 Fryday 25",
+          "id": "fryday-25"
+        },
+        {
+          "text": "12.25 Saturday 26",
+          "id": "saturday-26"
+        },
+        {
+          "text": "12.26 Sunday 27",
+          "id": "sunday-27"
+        },
+        {
+          "text": "12.27 Teusday 29",
+          "id": "teusday-29"
+        },
+        {
+          "text": "12.28 Wednesday 30",
+          "id": "wednesday-30"
+        },
+        {
+          "text": "12.29 Thursday 31",
+          "id": "thursday-31"
+        },
+        {
+          "text": "12.30 Fryday April 1st 1774",
+          "id": "fryday-april-1st-1774"
+        }
+      ],
+      "contentHash": "22c4a3c50589"
+    },
+    {
+      "label": "Chapter 13",
+      "id": "april-1774",
+      "href": "13.html",
+      "text": "April 1774",
+      "sections": [
+        {
+          "text": "13.1 Saturday 2",
+          "id": "saturday-2"
+        },
+        {
+          "text": "13.2 Sunday 3",
+          "id": "sunday-3"
+        },
+        {
+          "text": "13.3 Monday 4",
+          "id": "monday-4"
+        },
+        {
+          "text": "13.4 Teusday 5",
+          "id": "teusday-5"
+        },
+        {
+          "text": "13.5 Wednesday 6",
+          "id": "wednesday-6"
+        },
+        {
+          "text": "13.6 Thursday 7",
+          "id": "thursday-7"
+        },
+        {
+          "text": "13.7 Fryday 8",
+          "id": "fryday-8"
+        },
+        {
+          "text": "13.8 Saturday 9",
+          "id": "saturday-9"
+        },
+        {
+          "text": "13.9 Sunday 10",
+          "id": "sunday-10"
+        },
+        {
+          "text": "13.10 Monday 11",
+          "id": "monday-11"
+        },
+        {
+          "text": "13.11 Teusday 12",
+          "id": "teusday-12"
+        },
+        {
+          "text": "13.12 Wednesday 13",
+          "id": "wednesday-13"
+        },
+        {
+          "text": "13.13 Thursday 14",
+          "id": "thursday-14"
+        },
+        {
+          "text": "13.14 Fryday 15",
+          "id": "fryday-15"
+        },
+        {
+          "text": "13.15 Saturday 16",
+          "id": "saturday-16"
+        },
+        {
+          "text": "13.16 Sunday 17",
+          "id": "sunday-17"
+        },
+        {
+          "text": "13.17 Monday 18",
+          "id": "monday-18"
+        },
+        {
+          "text": "13.18 Teusday 19",
+          "id": "teusday-19"
+        },
+        {
+          "text": "13.19 Wednesday 20",
+          "id": "wednesday-20"
+        },
+        {
+          "text": "13.20 Thursday 21",
+          "id": "thursday-21"
+        },
+        {
+          "text": "13.21 Fryday 22",
+          "id": "fryday-22"
+        },
+        {
+          "text": "13.22 Saturday 23",
+          "id": "saturday-23"
+        },
+        {
+          "text": "13.23 Sunday 24",
+          "id": "sunday-24"
+        },
+        {
+          "text": "13.24 Monday 25",
+          "id": "monday-25"
+        },
+        {
+          "text": "13.25 Teusday 26",
+          "id": "teusday-26"
+        },
+        {
+          "text": "13.26 Wednesday 27",
+          "id": "wednesday-27"
+        },
+        {
+          "text": "13.27 Thursday 28",
+          "id": "thursday-28"
+        },
+        {
+          "text": "13.28 Fryday 29",
+          "id": "fryday-29"
+        },
+        {
+          "text": "13.29 Saturday 30",
+          "id": "saturday-30"
+        },
+        {
+          "text": "13.30 Sunday May 1st 1774",
+          "id": "sunday-may-1st-1774"
+        }
+      ],
+      "contentHash": "d0cb1c3227c9"
+    },
+    {
+      "label": "Chapter 14",
+      "id": "may-1774",
+      "href": "14.html",
+      "text": "May 1774",
+      "sections": [
+        {
+          "text": "14.1 Monday 2",
+          "id": "monday-2"
+        },
+        {
+          "text": "14.2 Teusday 3",
+          "id": "teusday-3"
+        },
+        {
+          "text": "14.3 Wednesday 4",
+          "id": "wednesday-4"
+        },
+        {
+          "text": "14.4 Thursday 5",
+          "id": "thursday-5"
+        },
+        {
+          "text": "14.5 Fryday 6",
+          "id": "fryday-6"
+        },
+        {
+          "text": "14.6 Saturday 7",
+          "id": "saturday-7"
+        },
+        {
+          "text": "14.7 Sunday 8",
+          "id": "sunday-8"
+        },
+        {
+          "text": "14.8 Monday 9",
+          "id": "monday-9"
+        },
+        {
+          "text": "14.9 Teusday 10",
+          "id": "teusday-10"
+        },
+        {
+          "text": "14.10 Wednesday 11",
+          "id": "wednesday-11"
+        },
+        {
+          "text": "14.11 Thursday 12",
+          "id": "thursday-12"
+        },
+        {
+          "text": "14.12 Fryday 13",
+          "id": "fryday-13"
+        },
+        {
+          "text": "14.13 Saturday 14",
+          "id": "saturday-14"
+        },
+        {
+          "text": "14.14 Sunday 15",
+          "id": "sunday-15"
+        },
+        {
+          "text": "14.15 Monday 16",
+          "id": "monday-16"
+        },
+        {
+          "text": "14.16 Teusday 17",
+          "id": "teusday-17"
+        },
+        {
+          "text": "14.17 Wednesday 18",
+          "id": "wednesday-18"
+        },
+        {
+          "text": "14.18 Thursday 19",
+          "id": "thursday-19"
+        },
+        {
+          "text": "14.19 Fryday 20",
+          "id": "fryday-20"
+        },
+        {
+          "text": "14.20 Saturday 21",
+          "id": "saturday-21"
+        },
+        {
+          "text": "14.21 Sunday 22",
+          "id": "sunday-22"
+        },
+        {
+          "text": "14.22 Monday 23",
+          "id": "monday-23"
+        },
+        {
+          "text": "14.23 Teusday 24",
+          "id": "teusday-24"
+        },
+        {
+          "text": "14.24 Wednesday 25",
+          "id": "wednesday-25"
+        },
+        {
+          "text": "14.25 Thursday 26",
+          "id": "thursday-26"
+        },
+        {
+          "text": "14.26 Fryday 27",
+          "id": "fryday-27"
+        },
+        {
+          "text": "14.27 Saturday 28",
+          "id": "saturday-28"
+        },
+        {
+          "text": "14.28 Sunday 29",
+          "id": "sunday-29"
+        },
+        {
+          "text": "14.29 Monday 30",
+          "id": "monday-30"
+        },
+        {
+          "text": "14.30 Teusday 31",
+          "id": "teusday-31"
+        },
+        {
+          "text": "14.31 Wednesday June 1st 1774",
+          "id": "wednesday-june-1st-1774"
+        }
+      ],
+      "contentHash": "969dc1336f5c"
+    },
+    {
+      "label": "Chapter 15",
+      "id": "june-1774",
+      "href": "15.html",
+      "text": "June 1774",
+      "sections": [
+        {
+          "text": "15.1 Thursday 2",
+          "id": "thursday-2"
+        },
+        {
+          "text": "15.2 Fryday 3",
+          "id": "fryday-3"
+        },
+        {
+          "text": "15.3 Letter of Philip V. Fithian To John Peck",
+          "id": "letter-of-philip-v.-fithian-to-john-peck"
+        },
+        {
+          "text": "15.4 Letter of Philip V. Fithian to the Reverend Andrew Hunter",
+          "id": "letter-of-philip-v.-fithian-to-the-reverend-andrew-hunter"
+        },
+        {
+          "text": "15.5 Saturday 4",
+          "id": "saturday-4"
+        },
+        {
+          "text": "15.6 Sunday 5",
+          "id": "sunday-5"
+        },
+        {
+          "text": "15.7 Letter of Philip V. Fithian to Elizabeth Beatty",
+          "id": "letter-of-philip-v.-fithian-to-elizabeth-beatty"
+        },
+        {
+          "text": "15.8 Monday 6",
+          "id": "monday-6"
+        },
+        {
+          "text": "15.9 Teusday 7",
+          "id": "teusday-7"
+        },
+        {
+          "text": "15.10 Wednesday 8",
+          "id": "wednesday-8"
+        },
+        {
+          "text": "15.11 Letter of Philip V. Fithian to Samuel Fithian",
+          "id": "letter-of-philip-v.-fithian-to-samuel-fithian"
+        },
+        {
+          "text": "15.12 Thursday 9",
+          "id": "thursday-9"
+        },
+        {
+          "text": "15.13 Fryday 10",
+          "id": "fryday-10"
+        },
+        {
+          "text": "15.14 Saturday 11",
+          "id": "saturday-11"
+        },
+        {
+          "text": "15.15 Sunday 12",
+          "id": "sunday-12"
+        },
+        {
+          "text": "15.16 Teusday 14",
+          "id": "teusday-14"
+        },
+        {
+          "text": "15.17 Wednesday 15",
+          "id": "wednesday-15"
+        },
+        {
+          "text": "15.18 Thursday 16",
+          "id": "thursday-16"
+        },
+        {
+          "text": "15.19 Fryday 17",
+          "id": "fryday-17"
+        },
+        {
+          "text": "15.20 Saturday 18",
+          "id": "saturday-18"
+        },
+        {
+          "text": "15.21 Sunday 19",
+          "id": "sunday-19"
+        },
+        {
+          "text": "15.22 Monday 20",
+          "id": "monday-20"
+        },
+        {
+          "text": "15.23 Teusday 21",
+          "id": "teusday-21"
+        },
+        {
+          "text": "15.24 Wednesday 22",
+          "id": "wednesday-22"
+        },
+        {
+          "text": "15.25 Thursday 23",
+          "id": "thursday-23"
+        },
+        {
+          "text": "15.26 Fryday 24",
+          "id": "fryday-24"
+        },
+        {
+          "text": "15.27 Saturday 25",
+          "id": "saturday-25"
+        },
+        {
+          "text": "15.28 Letter of Philip V. Fithian to John Lowe",
+          "id": "letter-of-philip-v.-fithian-to-john-lowe"
+        },
+        {
+          "text": "15.29 Sunday 26",
+          "id": "sunday-26"
+        },
+        {
+          "text": "15.30 Monday 27",
+          "id": "monday-27"
+        },
+        {
+          "text": "15.31 Teusday 28",
+          "id": "teusday-28"
+        },
+        {
+          "text": "15.32 Wednesday 29",
+          "id": "wednesday-29"
+        },
+        {
+          "text": "15.33 Thursday 30",
+          "id": "thursday-30"
+        },
+        {
+          "text": "15.34 Fryday July 1. 1774",
+          "id": "fryday-july-1.-1774"
+        }
+      ],
+      "contentHash": "2eb677733fc4"
+    },
+    {
+      "label": "Chapter 16",
+      "id": "july-1774",
+      "href": "16.html",
+      "text": "July 1774",
+      "sections": [
+        {
+          "text": "16.1 Saturday 2",
+          "id": "saturday-2"
+        },
+        {
+          "text": "16.2 Sunday 3",
+          "id": "sunday-3"
+        },
+        {
+          "text": "16.3 Monday 4",
+          "id": "monday-4"
+        },
+        {
+          "text": "16.4 Teusday 5",
+          "id": "teusday-5"
+        },
+        {
+          "text": "16.5 Wednesday 6",
+          "id": "wednesday-6"
+        },
+        {
+          "text": "16.6 Thursday 7",
+          "id": "thursday-7"
+        },
+        {
+          "text": "16.7 Fryday 8",
+          "id": "fryday-8"
+        },
+        {
+          "text": "16.8 Saturday 9",
+          "id": "saturday-9"
+        },
+        {
+          "text": "16.9 Sunday 10",
+          "id": "sunday-10"
+        },
+        {
+          "text": "16.10 Monday 11",
+          "id": "monday-11"
+        },
+        {
+          "text": "16.11 Teusday 12",
+          "id": "teusday-12"
+        },
+        {
+          "text": "16.12 Letter of Philip V. Fithian To Elizabeth Beatty",
+          "id": "letter-of-philip-v.-fithian-to-elizabeth-beatty"
+        },
+        {
+          "text": "16.13 Wednesday 13",
+          "id": "wednesday-13"
+        },
+        {
+          "text": "16.14 Thursday 14",
+          "id": "thursday-14"
+        },
+        {
+          "text": "16.15 Fryday 15",
+          "id": "fryday-15"
+        },
+        {
+          "text": "16.16 Letter of Philip V. Fithian to John Peck",
+          "id": "letter-of-philip-v.-fithian-to-john-peck"
+        },
+        {
+          "text": "16.17 Saturday 16",
+          "id": "saturday-16"
+        },
+        {
+          "text": "16.18 Sunday 17",
+          "id": "sunday-17"
+        },
+        {
+          "text": "16.19 Monday 18",
+          "id": "monday-18"
+        },
+        {
+          "text": "16.20 Teusday 19",
+          "id": "teusday-19"
+        },
+        {
+          "text": "16.21 Wednesday 20",
+          "id": "wednesday-20"
+        },
+        {
+          "text": "16.22 Thursday 21",
+          "id": "thursday-21"
+        },
+        {
+          "text": "16.23 Fryday 22",
+          "id": "fryday-22"
+        },
+        {
+          "text": "16.24 Saturday 23",
+          "id": "saturday-23"
+        },
+        {
+          "text": "16.25 Sunday 24",
+          "id": "sunday-24"
+        },
+        {
+          "text": "16.26 Monday 25",
+          "id": "monday-25"
+        },
+        {
+          "text": "16.27 Teusday 26",
+          "id": "teusday-26"
+        },
+        {
+          "text": "16.28 Wednesday 27",
+          "id": "wednesday-27"
+        },
+        {
+          "text": "16.29 Thursday 28",
+          "id": "thursday-28"
+        },
+        {
+          "text": "16.30 Fryday 29",
+          "id": "fryday-29"
+        },
+        {
+          "text": "16.31 Saturday 30",
+          "id": "saturday-30"
+        },
+        {
+          "text": "16.32 Letter of Philip V. Fithian to George Lee",
+          "id": "letter-of-philip-v.-fithian-to-george-lee"
+        },
+        {
+          "text": "16.33 Sunday 31",
+          "id": "sunday-31"
+        },
+        {
+          "text": "16.34 Monday August 1st 1774",
+          "id": "monday-august-1st-1774"
+        }
+      ],
+      "contentHash": "867dcaf6fe26"
+    },
+    {
+      "label": "Chapter 17",
+      "id": "august-1774",
+      "href": "17.html",
+      "text": "August 1774",
+      "sections": [
+        {
+          "text": "17.1 Teusday 2",
+          "id": "teusday-2"
+        },
+        {
+          "text": "17.2 Wednesday 3",
+          "id": "wednesday-3"
+        },
+        {
+          "text": "17.3 Thursday 4",
+          "id": "thursday-4"
+        },
+        {
+          "text": "17.4 Fryday 5",
+          "id": "fryday-5"
+        },
+        {
+          "text": "17.5 Saturday 6",
+          "id": "saturday-6"
+        },
+        {
+          "text": "17.6 Sunday 7",
+          "id": "sunday-7"
+        },
+        {
+          "text": "17.7 Monday 8",
+          "id": "monday-8"
+        },
+        {
+          "text": "17.8 Teusday 9",
+          "id": "teusday-9"
+        },
+        {
+          "text": "17.9 Wednesday 10",
+          "id": "wednesday-10"
+        },
+        {
+          "text": "17.10 Thursday 11",
+          "id": "thursday-11"
+        },
+        {
+          "text": "17.11 Fryday 12",
+          "id": "fryday-12"
+        },
+        {
+          "text": "17.12 Letter of Philip V. Fithian to John Peck",
+          "id": "letter-of-philip-v.-fithian-to-john-peck"
+        },
+        {
+          "text": "17.13 Saturday 13",
+          "id": "saturday-13"
+        },
+        {
+          "text": "17.14 Sunday 14",
+          "id": "sunday-14"
+        },
+        {
+          "text": "17.15 Monday 15",
+          "id": "monday-15"
+        },
+        {
+          "text": "17.16 Teusday 16",
+          "id": "teusday-16"
+        },
+        {
+          "text": "17.17 Wednesday 17",
+          "id": "wednesday-17"
+        },
+        {
+          "text": "17.18 Thursday 18",
+          "id": "thursday-18"
+        },
+        {
+          "text": "17.19 Fryday 19",
+          "id": "fryday-19"
+        },
+        {
+          "text": "17.20 Saturday 20",
+          "id": "saturday-20"
+        },
+        {
+          "text": "17.21 Sunday 21",
+          "id": "sunday-21"
+        },
+        {
+          "text": "17.22 Letter of Philip V. Fithian To Palatiah Webster",
+          "id": "letter-of-philip-v.-fithian-to-palatiah-webster"
+        },
+        {
+          "text": "17.23 Letter of Philip V. Fithian To Nathaniel Donnald, Jr.",
+          "id": "letter-of-philip-v.-fithian-to-nathaniel-donnald-jr."
+        },
+        {
+          "text": "17.24 Letter of Philip V. Fithian To Miss Ruth Webster",
+          "id": "letter-of-philip-v.-fithian-to-miss-ruth-webster"
+        },
+        {
+          "text": "17.25 Monday 22",
+          "id": "monday-22"
+        },
+        {
+          "text": "17.26 Letter of Philip V. Fithian To John Mccalla, Jr.",
+          "id": "letter-of-philip-v.-fithian-to-john-mccalla-jr."
+        },
+        {
+          "text": "17.27 Teusday 23",
+          "id": "teusday-23"
+        },
+        {
+          "text": "17.28 Wednesday 24",
+          "id": "wednesday-24"
+        },
+        {
+          "text": "17.29 Thursday 25",
+          "id": "thursday-25"
+        },
+        {
+          "text": "17.30 Fryday 26",
+          "id": "fryday-26"
+        },
+        {
+          "text": "17.31 Saturday 27",
+          "id": "saturday-27"
+        },
+        {
+          "text": "17.32 Sunday 28",
+          "id": "sunday-28"
+        },
+        {
+          "text": "17.33 Letter of Philip V. Fithian to Elizabeth Beatty",
+          "id": "letter-of-philip-v.-fithian-to-elizabeth-beatty"
+        },
+        {
+          "text": "17.34 Monday 29",
+          "id": "monday-29"
+        },
+        {
+          "text": "17.35 Teusday 30",
+          "id": "teusday-30"
+        },
+        {
+          "text": "17.36 Wednesday 31",
+          "id": "wednesday-31"
+        },
+        {
+          "text": "17.37 Thursday Septemr: 1st: 1774",
+          "id": "thursday-septemr-1st-1774"
+        }
+      ],
+      "contentHash": "144e06ba019d"
+    },
+    {
+      "label": "Chapter 18",
+      "id": "september-1774",
+      "href": "18.html",
+      "text": "September 1774",
+      "sections": [
+        {
+          "text": "18.1 Fryday 2",
+          "id": "fryday-2"
+        },
+        {
+          "text": "18.2 Saturday 3",
+          "id": "saturday-3"
+        },
+        {
+          "text": "18.3 Sunday 4",
+          "id": "sunday-4"
+        },
+        {
+          "text": "18.4 Monday 5",
+          "id": "monday-5"
+        },
+        {
+          "text": "18.5 Teusday 6",
+          "id": "teusday-6"
+        },
+        {
+          "text": "18.6 Wednesday 7",
+          "id": "wednesday-7"
+        },
+        {
+          "text": "18.7 Thursday 8",
+          "id": "thursday-8"
+        },
+        {
+          "text": "18.8 Fryday 9",
+          "id": "fryday-9"
+        },
+        {
+          "text": "18.9 Saturday 10",
+          "id": "saturday-10"
+        },
+        {
+          "text": "18.10 Sunday 11",
+          "id": "sunday-11"
+        },
+        {
+          "text": "18.11 Monday 12",
+          "id": "monday-12"
+        },
+        {
+          "text": "18.12 Teusday 13",
+          "id": "teusday-13"
+        },
+        {
+          "text": "18.13 Wednesday 14",
+          "id": "wednesday-14"
+        },
+        {
+          "text": "18.14 Thursday 15",
+          "id": "thursday-15"
+        },
+        {
+          "text": "18.15 Fryday 16",
+          "id": "fryday-16"
+        },
+        {
+          "text": "18.16 Saturday 17",
+          "id": "saturday-17"
+        },
+        {
+          "text": "18.17 Sunday 18",
+          "id": "sunday-18"
+        },
+        {
+          "text": "18.18 Monday 19",
+          "id": "monday-19"
+        },
+        {
+          "text": "18.19 Teusday 20",
+          "id": "teusday-20"
+        },
+        {
+          "text": "18.20 Wednesday 21",
+          "id": "wednesday-21"
+        },
+        {
+          "text": "18.21 Thursday 22",
+          "id": "thursday-22"
+        },
+        {
+          "text": "18.22 Fryday 23",
+          "id": "fryday-23"
+        },
+        {
+          "text": "18.23 Saturday 24",
+          "id": "saturday-24"
+        },
+        {
+          "text": "18.24 Sunday 25",
+          "id": "sunday-25"
+        },
+        {
+          "text": "18.25 Monday 26",
+          "id": "monday-26"
+        },
+        {
+          "text": "18.26 Teusday 27",
+          "id": "teusday-27"
+        },
+        {
+          "text": "18.27 Wednesday 28",
+          "id": "wednesday-28"
+        },
+        {
+          "text": "18.28 Letter of Philip V. Fithian to Mr. Larkin Randall",
+          "id": "letter-of-philip-v.-fithian-to-mr.-larkin-randall"
+        },
+        {
+          "text": "18.29 Thursday 29",
+          "id": "thursday-29"
+        },
+        {
+          "text": "18.30 Letter of Philip V. Fithian to Benjamin Carter",
+          "id": "letter-of-philip-v.-fithian-to-benjamin-carter"
+        },
+        {
+          "text": "18.31 Fryday 30",
+          "id": "fryday-30"
+        },
+        {
+          "text": "18.32 Saturday October 1st. 1774",
+          "id": "saturday-october-1st.-1774"
+        },
+        {
+          "text": "18.33 Sunday 2",
+          "id": "sunday-2"
+        }
+      ],
+      "contentHash": "990ed663a624"
+    },
+    {
+      "label": "Chapter 19",
+      "id": "october-1774",
+      "href": "19.html",
+      "text": "October 1774",
+      "sections": [
+        {
+          "text": "19.1 Monday 3",
+          "id": "monday-3"
+        },
+        {
+          "text": "19.2 Teusday 4",
+          "id": "teusday-4"
+        },
+        {
+          "text": "19.3 Wednesday 5",
+          "id": "wednesday-5"
+        },
+        {
+          "text": "19.4 Letter of Philip V. Fithian to Mrs Charlotte Thornton",
+          "id": "letter-of-philip-v.-fithian-to-mrs-charlotte-thornton"
+        },
+        {
+          "text": "19.5 Thursday 6",
+          "id": "thursday-6"
+        },
+        {
+          "text": "19.6 Philip V. Fithian to Harry Willis and Robert Bladen Carter",
+          "id": "philip-v.-fithian-to-harry-willis-and-robert-bladen-carter"
+        },
+        {
+          "text": "19.7 Fryday 7",
+          "id": "fryday-7"
+        },
+        {
+          "text": "19.8 Saturday 8",
+          "id": "saturday-8"
+        },
+        {
+          "text": "19.9 Sunday 9",
+          "id": "sunday-9"
+        },
+        {
+          "text": "19.10 Monday 10",
+          "id": "monday-10"
+        },
+        {
+          "text": "19.11 Teusday 11",
+          "id": "teusday-11"
+        },
+        {
+          "text": "19.12 Wednesday 12",
+          "id": "wednesday-12"
+        },
+        {
+          "text": "19.13 Thursday 13",
+          "id": "thursday-13"
+        },
+        {
+          "text": "19.14 Fryday 14",
+          "id": "fryday-14"
+        },
+        {
+          "text": "19.15 Saturday 15",
+          "id": "saturday-15"
+        },
+        {
+          "text": "19.16 Sunday 16",
+          "id": "sunday-16"
+        },
+        {
+          "text": "19.17 Monday 17",
+          "id": "monday-17"
+        },
+        {
+          "text": "19.18 Teusday 18",
+          "id": "teusday-18"
+        },
+        {
+          "text": "19.19 Letter of Philip V. Fithian To John Lowe",
+          "id": "letter-of-philip-v.-fithian-to-john-lowe"
+        },
+        {
+          "text": "19.20 Wednesday 19",
+          "id": "wednesday-19"
+        },
+        {
+          "text": "19.21 Thursday 20",
+          "id": "thursday-20"
+        },
+        {
+          "text": "19.22 Fryday 21",
+          "id": "fryday-21"
+        },
+        {
+          "text": "19.23 Saturday 22",
+          "id": "saturday-22"
+        },
+        {
+          "text": "19.24 Sunday 23",
+          "id": "sunday-23"
+        },
+        {
+          "text": "19.25 Monday 24",
+          "id": "monday-24"
+        },
+        {
+          "text": "19.26 Teusday 25",
+          "id": "teusday-25"
+        },
+        {
+          "text": "19.27 Letter of Philip V. Fithian to Elizabeth Beatty",
+          "id": "letter-of-philip-v.-fithian-to-elizabeth-beatty"
+        },
+        {
+          "text": "19.28 Letter of Philip V. Fithian to Elizabeth Beatty",
+          "id": "letter-of-philip-v.-fithian-to-elizabeth-beatty-1"
+        },
+        {
+          "text": "19.29 Letter of Philip V. Fithian to Priscilla Carter",
+          "id": "letter-of-philip-v.-fithian-to-priscilla-carter"
+        },
+        {
+          "text": "19.30 Letter of Philip V. Fithian to Ann Tasker Carter",
+          "id": "letter-of-philip-v.-fithian-to-ann-tasker-carter"
+        },
+        {
+          "text": "19.31 Letter of Philip V. Fithian to Robert Bladen Carter",
+          "id": "letter-of-philip-v.-fithian-to-robert-bladen-carter"
+        },
+        {
+          "text": "19.32 Letter of Philip V. Fithian to Councillor Robert Carter",
+          "id": "letter-of-philip-v.-fithian-to-councillor-robert-carter"
+        }
+      ],
+      "contentHash": "54692e8a0c06"
+    },
+    {
+      "label": "Chapter 20",
+      "id": "appendix-library-catalogue",
+      "href": "20.html",
+      "text": "Appendix: Catalogue of Robert Carter's Library",
+      "sections": [
+        {
+          "text": "20.1 APPENDIX",
+          "id": "appendix"
+        }
+      ],
+      "contentHash": "3a694c5be505"
+    }
+  ]
+}

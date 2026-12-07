@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Journal & Letters of Philip Vickers Fithian</title>
+<!-- external libraries -->
+<script src="https://unpkg.com/turndown/dist/turndown.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/vanjs-org/van/public/van-1.6.1.nomodule.min.js" type="text/javascript"></script>
+<!-- font links -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet"/>
+<!-- button icon -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link rel="stylesheet" href="https://availabooks.org/dev/css.css"/>
+<script src="https://availabooks.org/dev/reader-store.js" defer></script>
+<script src="https://availabooks.org/dev/synced-storage.js" defer></script>
+<script src="https://availabooks.org/dev/notes-store.js" defer></script>
+<script src="https://availabooks.org/dev/save-status.js" defer></script>
+<script src="https://availabooks.org/dev/page-volume.js" defer></script>
+<script src="https://availabooks.org/dev/system.js" defer></script>
+<script src="https://availabooks.org/dev/audio-player.js" defer></script>
+<script src="https://availabooks.org/dev/feedback.js" defer></script>
+<script src="https://availabooks.org/dev/annotations-anchor.js" defer></script>
+<script src="https://availabooks.org/dev/annotations.js" defer></script>
+<script type="text/javascript">
+	// `|| location.origin` matters even though https://availabooks.org is
+	// usually "" (root-relative, see the <head> comment above): several
+	// frozen tools/system-files modules (assessment.js, sql.js) branch on
+	// `window.SYSTEM_FILES_BASE` being *truthy* to decide "are we
+	// Cloudflare-hosted at all" before building their own lazy-load URLs —
+	// an empty string would read as false and misroute them into decommissioned
+	// Blogger-JSONP code. This keeps the static tags above root-relative
+	// (fast, no extra hop) while still giving those modules a real,
+	// always-truthy origin to build their own dev-relative
+	// URLs from.
+	const SYSTEM_FILES_BASE = "https://availabooks.org" || location.origin
+	const SYSTEM_VERSION = "dev"
+	// Mirrored onto window so other system modules (sql.js, assessment.js,
+	// etc.) can still build SYSTEM_FILES_BASE/SYSTEM_VERSION-relative URLs
+	// for scripts they only decide to lazily load once the page is already
+	// running (e.g. sql-grader.js).
+	window.SYSTEM_FILES_BASE = SYSTEM_FILES_BASE
+	window.SYSTEM_VERSION = SYSTEM_VERSION
+
+    function loadCrossOrigin(src){
+        const script = document.createElement("script");
+        script.src = src
+        document.head.appendChild(script);
+    }
+
+    // Still needed: other frozen system modules (sql.js, websql.js,
+    // assessment.js) make their own independent Blogger JSONP calls with
+    // &callback=loadCode — this isn't dead code just because our own
+    // system.js/css.css loading stopped using it.
+    function loadCode(x){
+      injectJs(x.feed.entry[0].content.$t)
+    }
+
+    function injectJs(code){
+      const s = document.createElement(`script`)
+      s.replaceChildren(code)
+      document.head.appendChild(s)
+    }
+
+    function loadBook() {
+      // Unlike Blogger, this page's own origin serves book.json as a plain
+      // static JSON asset (see staticSite.js's buildBookJson) — no feed
+      // shape to unwrap, just fetch and hand it to initialize(). Relative
+      // (not root-relative) so it still resolves correctly when served
+      // under a path prefix (e.g. availabooks.org/js/).
+      fetch('book.json')
+        .then((response) => response.json())
+        .then((bookInfo) => initialize(bookInfo));
+    }
+  </script>
+</head>
+<body>
+<div id="msg-galley"></div>
+<div class="index-boxnbt">
+<header class="entry-header" style="display:flex;align-items:center;justify-content:space-between;">
+<button type="button" class="material-symbols-outlined menu-button open-menu-button" onclick="showMenu()" aria-label="Contents and tools" aria-controls="menu" aria-expanded="false">menu</button>
+<h1 class="post-title entry-title" itemprop="headline"><span id='title'>September 1773</span></h1>
+<button type="button" class="material-symbols-outlined menu-button login-button" onclick="handleLogin()" title="Log in" aria-label="Log in" aria-expanded="false">person</button>
+</header>
+<div id="menu" role="dialog" aria-label="Contents and tools" hidden></div>
+<div class="post-body entry-content" data-pagefind-body><h1 data-pagefind-meta="title" data-block-id="qzi535" data-audio-id="qzi535">Chapter 6: September 1773</h1><h2 data-number="6.1" id="wednesday-sept-8" data-block-id="s2apnt" data-audio-id="s2apnt"><span class="header-section-number">6.1</span> Wednesday Sept: 8</h2>
+<p data-block-id="61jkba" data-audio-id="61jkba">Received a Letter from Mr Hunter—No News from Princeton—Nor Virginia—Evening Mr Paterson came home with Uncle.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
+<hr>
+<h2 data-number="6.2" id="letter-of-philip-v.-fithian-to-elizabeth-beatty" data-block-id="bd6sux" data-audio-id="bd6sux"><span class="header-section-number">6.2</span> Letter of Philip V. Fithian To Elizabeth Beatty</h2>
+<p data-block-id="e3srka" data-audio-id="e3srka">Greenwich. Sept: 10th: 1773.</p>
+<p data-block-id="2pm617-3" data-audio-id="2pm617-3">To Laura.<br>
+</p>
+<p data-block-id="njgshx" data-audio-id="njgshx">I hope the World is using you very well, &amp; that you enjoy yourself in Contentment; &amp; the Society of your Friends with Pleasure. The Reason of my saying this, is, because many People here are often enquiring about you; Where you live? How you do? When you will return? The Cause of your Absence?—And forty other things that none knows, or ought to speak of, but yourself.</p>
+<p data-block-id="n9ec93" data-audio-id="n9ec93">You inform me that you propose to be at the approaching Commencement: It will not be in my Power, with any Convenience, to go—I can, however, give you a Caution; Let not Pity so much affect you, nor Fear so much alarm you, as again, (you remember last Fall) to excite Tears in your Eyes, or one sorrowful Ake in your Breast, if any of Nassau's bold Sons shall attempt once more, to support their Right by suppressing Impertinence &amp; Violence.</p>
+<p data-block-id="x7f1we" data-audio-id="x7f1we">There are many going from Philada &amp;, I am told, some Ladies of Note &amp; Eminence—There are many expected from the Southern Colonies—And, because of the Connexions, many from York, &amp; the New-England Goverments. The Assembly, no Doubt, will be large, &amp; splendid—And I hope the Exercises may be worthy their Attention &amp; Approbation. Nothing hinders my being there but only my Purpose of going soon to the Southward.</p>
+<p data-block-id="glkw8l" data-audio-id="glkw8l">I may not omitt telling you that—Smith as we were returning Home, pitied you from his Heart; An agreeable, &amp; sensible young Lady, separated from genteel Society, &amp; prisoned in a Room in the Woods, in the Midst of an unpleasant Country, like a penitent Virgin conscious of her Sins, voluntarily retiring to a lonely Monastary!—But he forgot, Laura, that infelt Peace, makes us always happy, even tho' our Circumstances be apparently distressful.</p>
+<p data-block-id="o97e4s" data-audio-id="o97e4s">I am, Eliza,<br>
+yours</p>
+<p data-block-id="h1h12e-2" data-audio-id="h1h12e-2">Philip. V. Fithian.<br>
+</p>
+<h2 data-number="6.3" id="wednesday.-sept-15" data-block-id="6zfmga" data-audio-id="6zfmga"><span class="header-section-number">6.3</span> Wednesday. Sept: 15</h2>
+<p data-block-id="ysfddz"><span class="audio-chunk" data-audio-id="468f4o">Rose at seven; slept but little for I was affraid—Breakfasted on Oysters, at the Ferry-Mans, with John Holmes, Esq:—Had an Hours Conversation with him, on Lotteries—Whether they are just &amp; lawful—He thinks not—At ten we came up to his Brother Benjamin Holmes's Esq:—They mentioned to me an Intention they have to erect, &amp; establish a School, among them, that their Children may be taught, Latin, Greek, &amp; the Practical Branches in Mathematicks—They desired to know if it would be convenient, &amp; agreeable for me to undertake with them, to prosecute their Plan. </span><span class="audio-chunk" data-audio-id="dtwa1v">But I must, with Doubt, away to <em>Virginia</em>—It would be a laudable undertaking if such a School could be founded in this Part of our Province; &amp; I think ought to be duely encouraged—</span></p>
+<p data-block-id="17xh77" data-audio-id="17xh77">I left Mr Holmes's about twelve, &amp; came to Mr Hunters about four, seventeen Miles—Evening walked Home. Expence 2s/0.</p>
+<h2 data-number="6.4" id="sunday.-sept-19" data-block-id="b6satv" data-audio-id="b6satv"><span class="header-section-number">6.4</span> Sunday. Sept: 19</h2>
+<p data-block-id="cmkjwu" data-audio-id="cmkjwu">Rose half after six—Read some in Pictete—Walked to Sermon by ten; Smith Rode in order to go home with Mr Hunter after Sermon—Dr Ward seems very low, confined commonly to his Bed; the Disorder it is to be feared is a Consumption, &amp; increases in malignity almost daily—How much will Cohansie feel his Death if by this Illness he is soon taken of, or by the Violence of it wholly disabled to practice among us, who has been so long successful in his Work! Received a Letter late last Night from Mr Hunter at College, and He informs me that the Dr insists on my Going to Virginia—</p>
+<hr>
+<h2 data-number="6.5" id="william-r.-smith-to-philip-fithian" data-block-id="m2ec6s" data-audio-id="m2ec6s"><span class="header-section-number">6.5</span> William R. Smith To Philip Fithian</h2>
+<p data-block-id="paakj5" data-audio-id="paakj5">Philadelphia Octr 3d 1773.</p>
+<p data-block-id="g6x4b2" data-audio-id="g6x4b2">Futurus Pedegog'issimus.<br>
+</p>
+<p data-block-id="k6kr6h" data-audio-id="k6kr6h">Fe-O-whiraw, whiraw, hi, fal, lal fal, lal de lal dal a fine song—commencement is over whiraw I say again whiraw, whiraw.</p>
+<p data-block-id="7jwuf0" data-audio-id="7jwuf0">And what is more never was there such a commencement at princeton before and most likely never will be again. The galeries were cracking every now and then all day—every mouse hole in the church was cram'd full—The stage covered with Gentlemen and ladies amongst whom was the Governor and his lady; and that he might not appear singular Lee<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> was stiff with lace, gold-lace—</p>
+<p data-block-id="824l0c"><span class="audio-chunk" data-audio-id="m8xnqx">A band of music from Philadelphia assisted to make all agreeable and to crown the whole the eloquence of Demosthenes was heared in almost every mans mouth, so that the person who spoke last was always the hero of the tale—O murder! what shall I do I want to say a great deal to you but cannot for the girls who are almost distracting my heart—O murder! murder, murder I say what will become of me, murder, murder—I shall go distracted—I saw Dr Beaty<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> and Betsy—I gave your love to them—and indeed to tell you the truth I could not for my life help leaving my own heart, and love, and all with Besy—she is realy a sweet soul. </span><span class="audio-chunk" data-audio-id="h9vaqf">I wish ten millions and she were mine, I should be a happy creature, happy indeed to the last degree—. I got cleverly up from cohansie early in the evening—My love ten thousand times and ten thousand kisses to all the girls of my acquaintance.</span></p>
+<p data-block-id="5xx0ge" data-audio-id="5xx0ge">I cannot quit but must</p>
+<p data-block-id="z2zqcv" data-audio-id="z2zqcv">Willm R. Smith.<br>
+</p>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>Probably Samuel Fithian, the brother of Philip's father. Philip refers to him as "Uncle Fithian" on other occasions.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Henry Lee (1729-1787) of "Leesylvania," in Prince William County, Virginia (known later as "Light Horse Harry" Lee) was a student at Princeton at this time. He was a brother of "Squire" Richard Lee of "Lee Hall" in Westmoreland County. Henry Lee later became the father of Robert E. Lee.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>Dr. John Beatty had been graduated at the College of New Jersey in 1769. Cf. Williams, ed., <em>Fithian</em>, p. 90, fn. 1.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+<script type="application/json" id="audio-manifest">[{"id":"qzi535","src":"/audio/fithian/qzi535.mp3"},{"id":"s2apnt","src":"/audio/fithian/s2apnt.mp3"},{"id":"61jkba","src":"/audio/fithian/61jkba.mp3"},{"id":"bd6sux","src":"/audio/fithian/bd6sux.mp3"},{"id":"e3srka","src":"/audio/fithian/e3srka.mp3"},{"id":"2pm617-3","src":"/audio/fithian/2pm617-3.mp3"},{"id":"njgshx","src":"/audio/fithian/njgshx.mp3"},{"id":"n9ec93","src":"/audio/fithian/n9ec93.mp3"},{"id":"x7f1we","src":"/audio/fithian/x7f1we.mp3"},{"id":"glkw8l","src":"/audio/fithian/glkw8l.mp3"},{"id":"o97e4s","src":"/audio/fithian/o97e4s.mp3"},{"id":"h1h12e-2","src":"/audio/fithian/h1h12e-2.mp3"},{"id":"6zfmga","src":"/audio/fithian/6zfmga.mp3"},{"id":"468f4o","src":"/audio/fithian/468f4o.mp3"},{"id":"dtwa1v","src":"/audio/fithian/dtwa1v.mp3"},{"id":"17xh77","src":"/audio/fithian/17xh77.mp3"},{"id":"b6satv","src":"/audio/fithian/b6satv.mp3"},{"id":"cmkjwu","src":"/audio/fithian/cmkjwu.mp3"},{"id":"m2ec6s","src":"/audio/fithian/m2ec6s.mp3"},{"id":"paakj5","src":"/audio/fithian/paakj5.mp3"},{"id":"g6x4b2","src":"/audio/fithian/g6x4b2.mp3"},{"id":"k6kr6h","src":"/audio/fithian/k6kr6h.mp3"},{"id":"7jwuf0","src":"/audio/fithian/7jwuf0.mp3"},{"id":"m8xnqx","src":"/audio/fithian/m8xnqx.mp3"},{"id":"h9vaqf","src":"/audio/fithian/h9vaqf.mp3"},{"id":"5xx0ge","src":"/audio/fithian/5xx0ge.mp3"},{"id":"z2zqcv","src":"/audio/fithian/z2zqcv.mp3"}]</script></div>
+</div>
+</body>
+</html>

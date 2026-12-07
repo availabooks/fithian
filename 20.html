@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Journal & Letters of Philip Vickers Fithian</title>
+<!-- external libraries -->
+<script src="https://unpkg.com/turndown/dist/turndown.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/vanjs-org/van/public/van-1.6.1.nomodule.min.js" type="text/javascript"></script>
+<!-- font links -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet"/>
+<!-- button icon -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link rel="stylesheet" href="https://availabooks.org/dev/css.css"/>
+<script src="https://availabooks.org/dev/reader-store.js" defer></script>
+<script src="https://availabooks.org/dev/synced-storage.js" defer></script>
+<script src="https://availabooks.org/dev/notes-store.js" defer></script>
+<script src="https://availabooks.org/dev/save-status.js" defer></script>
+<script src="https://availabooks.org/dev/page-volume.js" defer></script>
+<script src="https://availabooks.org/dev/system.js" defer></script>
+<script src="https://availabooks.org/dev/audio-player.js" defer></script>
+<script src="https://availabooks.org/dev/feedback.js" defer></script>
+<script src="https://availabooks.org/dev/annotations-anchor.js" defer></script>
+<script src="https://availabooks.org/dev/annotations.js" defer></script>
+<script type="text/javascript">
+	// `|| location.origin` matters even though https://availabooks.org is
+	// usually "" (root-relative, see the <head> comment above): several
+	// frozen tools/system-files modules (assessment.js, sql.js) branch on
+	// `window.SYSTEM_FILES_BASE` being *truthy* to decide "are we
+	// Cloudflare-hosted at all" before building their own lazy-load URLs —
+	// an empty string would read as false and misroute them into decommissioned
+	// Blogger-JSONP code. This keeps the static tags above root-relative
+	// (fast, no extra hop) while still giving those modules a real,
+	// always-truthy origin to build their own dev-relative
+	// URLs from.
+	const SYSTEM_FILES_BASE = "https://availabooks.org" || location.origin
+	const SYSTEM_VERSION = "dev"
+	// Mirrored onto window so other system modules (sql.js, assessment.js,
+	// etc.) can still build SYSTEM_FILES_BASE/SYSTEM_VERSION-relative URLs
+	// for scripts they only decide to lazily load once the page is already
+	// running (e.g. sql-grader.js).
+	window.SYSTEM_FILES_BASE = SYSTEM_FILES_BASE
+	window.SYSTEM_VERSION = SYSTEM_VERSION
+
+    function loadCrossOrigin(src){
+        const script = document.createElement("script");
+        script.src = src
+        document.head.appendChild(script);
+    }
+
+    // Still needed: other frozen system modules (sql.js, websql.js,
+    // assessment.js) make their own independent Blogger JSONP calls with
+    // &callback=loadCode — this isn't dead code just because our own
+    // system.js/css.css loading stopped using it.
+    function loadCode(x){
+      injectJs(x.feed.entry[0].content.$t)
+    }
+
+    function injectJs(code){
+      const s = document.createElement(`script`)
+      s.replaceChildren(code)
+      document.head.appendChild(s)
+    }
+
+    function loadBook() {
+      // Unlike Blogger, this page's own origin serves book.json as a plain
+      // static JSON asset (see staticSite.js's buildBookJson) — no feed
+      // shape to unwrap, just fetch and hand it to initialize(). Relative
+      // (not root-relative) so it still resolves correctly when served
+      // under a path prefix (e.g. availabooks.org/js/).
+      fetch('book.json')
+        .then((response) => response.json())
+        .then((bookInfo) => initialize(bookInfo));
+    }
+  </script>
+</head>
+<body>
+<div id="msg-galley"></div>
+<div class="index-boxnbt">
+<header class="entry-header" style="display:flex;align-items:center;justify-content:space-between;">
+<button type="button" class="material-symbols-outlined menu-button open-menu-button" onclick="showMenu()" aria-label="Contents and tools" aria-controls="menu" aria-expanded="false">menu</button>
+<h1 class="post-title entry-title" itemprop="headline"><span id='title'>Appendix: Catalogue of Robert Carter's Library</span></h1>
+<button type="button" class="material-symbols-outlined menu-button login-button" onclick="handleLogin()" title="Log in" aria-label="Log in" aria-expanded="false">person</button>
+</header>
+<div id="menu" role="dialog" aria-label="Contents and tools" hidden></div>
+<div class="post-body entry-content" data-pagefind-body><h1 data-pagefind-meta="title" data-block-id="d0dkos" data-audio-id="d0dkos">Chapter 20: Appendix: Catalogue of Robert Carter's Library</h1><h2 data-number="20.1" id="appendix" data-block-id="b2309i" data-audio-id="b2309i"><span class="header-section-number">20.1</span> APPENDIX</h2>
+<h3 data-number="20.1.1" id="catalogue-of-library-of-robert-carter-compiled-by-philip-fithian." data-block-id="7rfis3" data-audio-id="7rfis3"><span class="header-section-number">20.1.1</span> [Catalogue of Library of Robert Carter Compiled by Philip Fithian.]</h3>
+<p data-block-id="qltcx8" data-audio-id="qltcx8"><br>
+FOLIO'S</p>
+<p data-block-id="v5oebu"><span class="audio-chunk" data-audio-id="e83mga">Molls large correct map of the whole world.<br>
+Chamber's Dictionary of the Arts &amp; Sciences 2 Vols<br>
+Suplement to Ditto 2. Vol.<br>
+Millers Gardeners Dictionary.<br>
+Postlethwayts Do. of Trade &amp; Commerce 2. Vol.<br>
+Bayley's Etymological Ditto.<br>
+Laws of Maryland.<br>
+Puffendorf's Law of Nature &amp; Nations<br>
+Salmons universal Traveller 2. Vol.<br>
+Grotius on War &amp; Peace.<br>
+Lockes Works 3 Vols.<br>
+Wilkin's real Character.<br>
+Principle of Equity.<br>
+Homes Decisions of the Court of Sessions.<br>
+Treatise &amp; Maxims of Equity or Chancery.<br>
+Stackhouse History of the Bible 2 Vols.<br>
+17 Volumes of Music, by various Authors.<br>
+Temples Works 2 Volumes.<br>
+Cases in Equity Abridged 2 Volumes.<br>
+Ackerleys Britanick Constitution.<br>
+Spelmans Works.<br>
+Swinburne of Wills.<br>
+Vavassoris omnia Opera.<br>
+Hughes's natural History of Barbadoes.<br>
+</span><span class="audio-chunk" data-audio-id="tt1gcc">Salmons Abridgment of state Trials.<br>
+Vossii Epistolae.<br>
+Observations on Caesars Comment.<br>
+Clarendons Tracts.<br>
+Scripta Senecae Philosophi.<br>
+Books of Common Prayer.<br>
+The Surveyor in four Books.<br>
+Hortensii Enarrationes in Virgilium.<br>
+Advices from Parnassus.<br>
+Blounts Censura Authorum.<br>
+Bacons Government.<br>
+Dictionaire universel de toates les Sciences, &amp; des Arts 3 Volumes.<br>
+Biblia Sacra.<br>
+Stephani Thesaurus 4 Volumes.<br>
+Le grand Dictionaire History 4 Volumes.<br>
+Acta Regia.<br>
+Raleighs History of the World.<br>
+Calmets historical, critical, geographical, chronological and Etymological Dictionary of the Holy Bible in 3 Volumes.<br>
+Bundys Roman History 3 Volumes.<br>
+Works of Virgil 2 Volumes.<br>
+A View of universal History.<br>
+Cooke [Coke] on Littleton.<br>
+Sidney on Government.<br>
+Cornu Copia of Terence Varra.<br>
+Calmets Prints.<br>
+Alexanders Feasts, or the Power of Music, an Ode in Honour of St. Celaelia [Cecilia] by Dryden set to Music by Handel.<br>
+Hammond on the New Testament.<br>
+</span></p>
+<p data-block-id="toklvd" data-audio-id="toklvd"><br>
+<em>QUARTO.</em></p>
+<p data-block-id="g07as9"><span class="audio-chunk" data-audio-id="kcl3dv">Bates Hebrew &amp; English Dictionary.<br>
+Christianity as old as the Creation.<br>
+North's Examen.<br>
+Blackstones Comment. 4 Volumes.<br>
+Harris's Justinian, in Latin.<br>
+Shaws Boerhave. 2 Volumes.<br>
+Simpsons Justice.<br>
+Builders Treasure of Designs.<br>
+Palladio Londenensis.<br>
+Marine Dictionary.<br>
+Newtons observations on Daniel.<br>
+Guidonis de Rebus memorabilibus.<br>
+Piscarnii Dissertationes medicae.<br>
+Carmina quadrigessimalia.<br>
+History of the London Royal Society.<br>
+Erasmus de optimo Rei Statue.<br>
+The Courtier by Castligio.<br>
+Puffendorf de la Nature, et des Gens.<br>
+Hedorici Lexicon.<br>
+Morhosii Polyhistor 2 Volumes.<br>
+Helvicus Chronology.<br>
+Hierenymi Syphilis.<br>
+Pearoes Longinus.<br>
+Boyers Dictionary.<br>
+Aurelii de Levitate Dei.<br>
+Phisica, a manuscript.<br>
+Monthly Review 24 Volumes.<br>
+Quinctiliani de Institutione Oratoris.<br>
+Barcleys Argenis.<br>
+Apology of the Church of England.<br>
+Newton's Milton 3 Vols. neatly gilt.<br>
+Horatius Bentleii.<br>
+Cowleys Works.<br>
+Chubbs Tracts.<br>
+</span><span class="audio-chunk" data-audio-id="f8rik3">Robertsons Charles 5. 5 Vols. Gilt.<br>
+Desaguliers Experiment. Philos. 2 Vols.<br>
+Gravesande Elements of Philosophy 2 Vols.<br>
+Sheridan on Elocution.<br>
+Grotius de la Guerre &amp; de la Paix.<br>
+Fingal; an Epic Poem.<br>
+</span></p>
+<p data-block-id="t0vixw" data-audio-id="t0vixw"><br>
+OCTAVO'S.</p>
+<p data-block-id="y63j8r"><span class="audio-chunk" data-audio-id="p0ush1">Universal History 21 Vols.<br>
+Supplement to Ditto.<br>
+Smiths Moral Sentiments.<br>
+Wingates Arithmetic.<br>
+Newtons Arithmetic.<br>
+Middltons Life of Cicero.<br>
+Dissertation upon Parties.<br>
+Free-thinking with remarks.<br>
+Middletons Letter from Rome.<br>
+Watts's Logic.<br>
+Buchanans History 2 Vol's.<br>
+Atterbury's Sermons 2 Vol's.<br>
+Familiar Letters.<br>
+Chaucers Tales 2 Vol's.<br>
+Loves Surveying.<br>
+Mc.Laurin's Algebra.<br>
+Erasmus's Colloquies.<br>
+Jacob's Law-Dictionary.<br>
+Quincy's Dispensatory.<br>
+Elements of the Art of Assaying Metals.<br>
+Mairs Book-Keeping.<br>
+Oxford Grammar.<br>
+Preceptor 2 Volumes.<br>
+Harris's Hermes.<br>
+Sheridan on Education.<br>
+Athenean Oracle 4 Vol's.<br>
+Echard's Roman History 6 Vol's.<br>
+Patricks Terence 2 Vol's.<br>
+Watson's Horace 2 Vol's.<br>
+Johnstons Dictionary 2 Vol's.<br>
+Greys Ecclesiastical History.<br>
+Hales History of the Law.<br>
+Virginia Justice.<br>
+Elements of Criticism 2 Vol's.<br>
+Gilbert of Wills.<br>
+Terms of Law.<br>
+Trials Per Pais.<br>
+</span><span class="audio-chunk" data-audio-id="poqggf">Law of Estates.<br>
+Hawkins's Crown Law.<br>
+Duty of Executors.<br>
+Law of Uses &amp; Trusts.<br>
+Molloy's de Jure Maritimo.<br>
+Kaim's Law Tracts.<br>
+Montesque's Spirit of Laws 2 Vol's.<br>
+Laws of ordinance 2 Vol's.<br>
+Attorney's Practice of Kings-Bench.<br>
+Harrison's accomplished practiser 2 Vol's.<br>
+Burns Justice 4 Vol's.<br>
+Ladies Compleat letter Writer.<br>
+Compleat Guide to London Trader.<br>
+Letter to Serena.<br>
+Poetical Works of the Earl of Halifax.<br>
+A Voyage to Cacklogallinia.<br>
+Kennets Roman Antiquities.<br>
+Fresnays Art of Painting.<br>
+Heridiani History Libri 8.<br>
+Zenophon in Latin.<br>
+Stillingfleet, &amp; Burnet Conf: of Rel:<br>
+Discovery of celestial Worlds.<br>
+Minucii Felicis Octavianus.<br>
+Wards Mathematics.<br>
+Demetrii Phalerii de Elicutione.<br>
+Submission to the civil Magistrate.<br>
+Sacerdotism display'd.<br>
+Platonis Dialogi selecti.<br>
+Lexicon Plautinium.<br>
+The compleat Gentleman.<br>
+Ovid de Tristibus.<br>
+</span><span class="audio-chunk" data-audio-id="r9m8pm">Valerius Maximus.<br>
+Wyckerleys Works.<br>
+Salmons History of England.<br>
+Hist poeticae Scripteres antiqui.<br>
+Bowdens Poetical Essays.<br>
+Noetica &amp; Ethica.<br>
+Van Sweetens Comment 8 Vols.<br>
+Ausonii Opera.<br>
+Ovids Metamorphosis.<br>
+Wells Geography of New Testament 4 Vols.<br>
+Uptons observ: on Shakespear.<br>
+Spinoza reviv'd.<br>
+Hi[s]tory of the Belles Lettres.<br>
+Montaignes Essays 2 Vols.<br>
+Salmons Chronology 2 Vol's.<br>
+Lactantii Opera.<br>
+Present state of Great Britain.<br>
+Gays Fables 2 Vol's.<br>
+The Chace by Somerville.<br>
+Mitchels Poems 2 Vol's.<br>
+Cobdens Poems.<br>
+Seneca Tragediae.<br>
+Livii Historia 3 Vol's.<br>
+Rays Wisdom of God.<br>
+Terentii Delphini.<br>
+Law of Executors.<br>
+Tyndals Rights of the Church.<br>
+Youngs Poetical Works.<br>
+Gordons Geography.<br>
+Roseommons Poems.<br>
+Lynch's Guide to Health.<br>
+Bladens Caesar.<br>
+Variorum Auctorum Consilia.<br>
+Poems on State Affairs.<br>
+Essays on Trade.<br>
+Nardius's Noctes Geniales.<br>
+</span><span class="audio-chunk" data-audio-id="tsojgg">Caesaris Comment Vossii.<br>
+Account of Denmark.<br>
+Friend on Fevers &amp; Small Pox.<br>
+Broaches General Gazatere.<br>
+Virgils Works.<br>
+Bailies Dictionary.<br>
+Ovidii Opera 3 Vol's.<br>
+Malcolm on Music.<br>
+Woodwards nat. Hist. of the Earth.<br>
+Smith's Sermons.<br>
+Guthries Essay on English Tragedy.<br>
+Bishop of Bangors Reply.<br>
+Flavii Aviani Fabulae.<br>
+Exposition of Roman Antiquities.<br>
+Oxford Latin Grammer.<br>
+Present State of Great Britain.<br>
+Alexandri ab Alexandro Libri sex.<br>
+Thompsons Poems.<br>
+Needlers Works.<br>
+Denhams Poems.<br>
+Ovids Metamorphosis.<br>
+Dictionary of the Holy Bible.<br>
+Spelmans Expedition of Cyrus.<br>
+Virginia Laws.<br>
+Smollets History of England 10 Vol's.<br>
+Series of political Maxims.<br>
+Donnes Letters.<br>
+De Juramenti Obligatione.<br>
+Voltaires select Pieces.<br>
+Rapin on Gardens. (A poem)<br>
+Life &amp; Opinions of Tristram Shandy.<br>
+State of Great Britain &amp; Ireland.<br>
+</span><span class="audio-chunk" data-audio-id="9cffye">Juvenals &amp; Perseus's Satires.<br>
+Wards Mathematicks.<br>
+Littletons History of Henry Seventh 3 Vol's.<br>
+Locke on human understanding.<br>
+Aprol's Nepos.<br>
+Cradocks Version of the Psalms.<br>
+Terrentiae Comediae.<br>
+Discours politiques sur Tacite.<br>
+Villa Burghesia.<br>
+Every Man his own Lawyer.<br>
+Chamberlanes religious Phil: 3 Vol's.<br>
+Observations on the Resurrection.<br>
+Manwarring on the Classicks.<br>
+Fontaines Fables.<br>
+Sheridans British Education.<br>
+Oldcastles Remarks on History of England.<br>
+Davidsons Ovids Epistles.<br>
+Potters Greek Antiquities 2 Vol's.<br>
+Chaucers Tales 3 Vol's.<br>
+Robertsons History of Scotland. 2 Vol's.<br>
+Thoyras's History of England.<br>
+Dennis's Miscellanies.<br>
+Dialogues of the Dead.<br>
+Of the Rupture with Spain, France &amp; Eng.<br>
+Addissons Dissertation on the Roman Poets.<br>
+Augustini de Deitate Dei Libra 22.<br>
+Essay on the first Book of Lucretius.<br>
+The School of Man.<br>
+</span><span class="audio-chunk" data-audio-id="49eaz2">Book of Italian Music.<br>
+Poetices Libri septem.<br>
+Handels Operas for Flute 2 Vol's.<br>
+Enquiry concerning Virtue.<br>
+Montaignes Essays. 3 Vol's.<br>
+Epicteti Enchiridion.<br>
+Remarks on Prince Arthur.<br>
+Seneca Grutui.<br>
+The Religious Philosopher.<br>
+Tolands Works.<br>
+Memoirs of the Duke of Sully 3 Vol's.<br>
+Virgilii Opera.<br>
+Charon of Wisdom. 3 Vol's.<br>
+Arithmetica universalis.<br>
+Le Livre des Priores communes.<br>
+Life of Mahomet.<br>
+The moral Philosopher.<br>
+Gordons Tacitus. 4 Vol's.<br>
+Wagstaffes Works.<br>
+Art of Reading.<br>
+Colliers Amendments.<br>
+Life of Sethos 2 Vol's.<br>
+Kennets Roman Antiquities.<br>
+Of Conformity to religious Ceremonies.<br>
+Ovids Metamorphosis.<br>
+Musee Sacrae Poetarum.<br>
+History of Charles twelfth of Sweden 3 Vol's.<br>
+Broomes Poems.<br>
+Davidsons Virgil 2 Vol's.<br>
+Parliamentary Debates 12 Vol's.<br>
+Wells Geography of old Test 3 Vol's.<br>
+Davidsons Horace 2 Vol's.<br>
+</span><span class="audio-chunk" data-audio-id="ih3jjk">Bakers Medulla Poet: Rom. 2 Vol's.<br>
+Fontaines Cupid, &amp; Pisyche.<br>
+Davidsons Ovid.<br>
+Defence of Christian Revelation.<br>
+Philosophical Letters.<br>
+Strades Prolusions.<br>
+Whaleys Poems.<br>
+Nature &amp; consequences of Enthusiasm.<br>
+Quintiliani Declamtiones.<br>
+Barcleys Apology. French.<br>
+Mitchels Poems 2 Vol's.<br>
+History of the Council of Trent.<br>
+Kerr, de Latina Ling. loquenda.<br>
+Homer, Greek &amp; Latin.<br>
+Potters Greek Antiquities.<br>
+Tulls Husbandry.<br>
+Religious Philosopher.<br>
+Holy Bible, Longinus.<br>
+Tertullian.<br>
+View of the Court of Exchequer.<br>
+Porneys Elements of Heraldry.<br>
+Enchiridion Metaphysian.<br>
+Lactantius.<br>
+Treatise on Ventilators.<br>
+Virgil, Turners Syphilis.<br>
+Cicero's Orations. 3 Vol's.<br>
+Book of Rates.<br>
+Amyntor.<br>
+Agnyppus's Vanity of Arts.<br>
+Livii Historia 6 Vol's.<br>
+Humes Essays 2 Vol's.<br>
+Humes History of England. 8 Vol's.<br>
+(Both these Setts neatly gilt)<br>
+Vertets Revolutions of Sweden.<br>
+Ansons Voyage.<br>
+Cicero's Epistles.<br>
+</span><span class="audio-chunk" data-audio-id="98cey6">Daran on the Urethra.<br>
+Virgil 2 Vol's.<br>
+Littletons Life of Henry Second 2 Vol's.<br>
+Dictionary of plants 2 Vol's.<br>
+Salmons chronological Historian 2 Vol's.<br>
+Smollets History of England 8 Vol's.<br>
+Smollets Continuation 4 Vol's.<br>
+Life of prince Eugene.<br>
+Life of Duke of Marlborough.<br>
+</span></p>
+<p data-block-id="efjetq" data-audio-id="efjetq"><br>
+DUODECIMO'S.</p>
+<p data-block-id="fajw2z"><span class="audio-chunk" data-audio-id="cpg2cr">Compleat French Master.<br>
+Buchanans English Grammar.<br>
+Steeles English Grammar.<br>
+Historical Companion.<br>
+Boyers Telemachus 2 Vol's.<br>
+Eulia a Novel<br>
+Burnets History of England 6 Vol's.<br>
+Holme's Lattin Grammer.<br>
+Rdimans Ditto.<br>
+Tennants Law.<br>
+Harvey's Meditations 2 Vol's.<br>
+Academy of Play.<br>
+Tristram Shandy, 2 Setts 4 Vol's. Each<br>
+Salmons Gazateer.<br>
+Rudimans Institutons Latin.<br>
+British Grammar.<br>
+Clarks Essay on Education.<br>
+Westleys History of the New Testament.<br>
+Oconomy of human Life.<br>
+Cunninghams Horace.<br>
+Considerations concerning Money.<br>
+Bibliotheca Legum.<br>
+Clarks Latn Grammar.<br>
+Geography for Children.<br>
+Complete parish Officer.<br>
+Tyro's Dictionary.<br>
+Yoricks sentimental Journal.<br>
+Buchanans Spelling Dictionary.<br>
+Farriers compleat Guide.<br>
+Margaretta, a Sent[i]mental Novel 2 Vol's.<br>
+Theologie portative French.<br>
+Kimbers Scotch Peerage.<br>
+Kimbers English Ditto.<br>
+McLung on Bile<br>
+Milatary Register for the years 1770. 1771. 1772.<br>
+</span><span class="audio-chunk" data-audio-id="g99xtk">Westleys History of the Bible 2 Vol's.<br>
+Joannis Barcley Argenis.<br>
+Idiotismi Verborum.<br>
+Persuis's Satires.<br>
+Cookes Hesiod.<br>
+L Apuleii de Assino Libri.<br>
+Ovids Tristia.<br>
+English Expositor.<br>
+Velleii Paterculi Historia.<br>
+Historical Companion.<br>
+Donnes Poems.<br>
+Voitures Works 2 Vol's.<br>
+Rowes Lucan 2 Vol's.<br>
+Derricks Voyage to the Moon.<br>
+Molieres Works French &amp; English 10 Vol's.<br>
+Hughes Works 2 Vol's.<br>
+Patersons Notes on Milton.<br>
+Miscellanous Poems 2 Vol's.<br>
+Porta Linguarum.<br>
+Histoire D. Abe-lard, at D Eloise.<br>
+Puffendorf de Officiis Hominis &amp; livis.<br>
+Wallers Works.<br>
+Fontenelle des Morts.<br>
+Famiani Stradae Prolusiones.<br>
+Anicii Manlii Opuscula sacra.<br>
+Grammatica Institu. Rudi.<br>
+Drydens Fables.<br>
+Steeles Miscellanies.<br>
+Miscellany Poems.<br>
+Mallets Works 3 Vol's.<br>
+Farquihars Works.<br>
+Shaftsburys Charactericstics.<br>
+Rapin on Aristotles Poesy.<br>
+Musae Anglicanae 2 Vol's.<br>
+King on the Heathen Gods.<br>
+</span><span class="audio-chunk" data-audio-id="puhs03">Adventures of a Guinea 2 Vol's.<br>
+Manners, from the French.<br>
+Collection of Poems. 3 Vol's.<br>
+Massons Life of Horace.<br>
+The School of Woman.<br>
+Wesleys Poems.<br>
+A Lady's Religion.<br>
+Ovids Art of Love.<br>
+Whears Relectiones Hyemales.<br>
+Traps Relectiones poeticae 2 Vol's.<br>
+Compendium Historia universalis.<br>
+Menahenii Declamationes.<br>
+Blackwells Introduction to the Classics.<br>
+Present State of Polite Learning.<br>
+Zenophons Cyropedia in Greek.<br>
+Dodsleys Poems 4 Vol's.<br>
+Guide to London Trader.<br>
+Horus's Epitome of Hist. Rom.<br>
+Plurality of Words<br>
+Grotius De Veritate.<br>
+Ponds Kalender.<br>
+Memoirs de la Pompadour.<br>
+Favel of the Heavens. 2 Vol's.<br>
+Letters in Verse from an old Man to youth 2 Vol's.<br>
+Grecae Sententiae.<br>
+Browns Religio Medici.<br>
+Priors Poems 3 Vol's.<br>
+Laurentii Vallae de Lingua Latinae Elegantia.<br>
+Sherlocks Sermons 3 Vol's.<br>
+</span><span class="audio-chunk" data-audio-id="4sjxe9">Peace of King William.<br>
+Dissertatio de Atheismo.<br>
+Watts's Horae Lyricae.<br>
+A Gentlemans Religion.<br>
+Lavie de Cristofle Colombo.<br>
+Epistolae Laii Plinii.<br>
+Ladies Drawing Room.<br>
+Franciscii Sancti Minerva.<br>
+Pomfrets Poems.<br>
+Eutropii Historiae Romanae.<br>
+Considerations sur le's lauses.<br>
+Les Avantures de Telamaque.<br>
+La Mechanique des Langues.<br>
+Clarks Essay on study.<br>
+Drydens Juvenal.<br>
+Cicero de Officiis.<br>
+Hist de Theadosa le Grand.<br>
+More's Utopia.<br>
+Nicols de Literis invertis.<br>
+Travels of Cyrus.<br>
+Cooks Plautus's Comedies.<br>
+Wilkies Epigoniad.<br>
+Trapps Virgil.<br>
+Free thoughts on Religion.<br>
+Wycherleys Plays.<br>
+Esops Fables Greek &amp; Latin.<br>
+Shakespears Works 8 Vol's.<br>
+Plutarch's Lives 9 Vol's.<br>
+Gil Blas 4 Vol's.<br>
+Lettres Persanes 2 Vol's.<br>
+Devil upon Crutches 2 Vol's.<br>
+Theocriti Poetae Selectae.<br>
+Prayr Book in Short Hand.<br>
+Epicteti Enchiridion 2 Vol's.<br>
+</span><span class="audio-chunk" data-audio-id="z3njgm">Vosii Rhetoris Libri quinque.<br>
+Poems of Sophocles Greek &amp; Latin.<br>
+Pincieri Enigmata.<br>
+Virgilii Opera.<br>
+Polydorus de Rerum invent:<br>
+The Medley &amp; Whig Examiner<br>
+Dominici Bavidi Epistolae.<br>
+Bonefacii Carmina.<br>
+Antoni Mureti Epistolae et Carmina.<br>
+Testament politiqe de Richlieu.<br>
+Velerii Flacii Angonautica.<br>
+Stratagems of War.<br>
+Carmina Jounnis Bonefonii.<br>
+Traduction des Eegies D Ovide.<br>
+Famiani Stradae Decas.<br>
+Persius's Satires.<br>
+Eutropii Historiae Romanae.<br>
+Ovidii Opera 3 Vol's.<br>
+Salust Horace Hudibras.<br>
+Cicero Paterculi Historiae.<br>
+Erasmi Dialogus Ciceronianus.<br>
+Cornelius Nepos.<br>
+Plin et Caecil Panegyricus.<br>
+Castalio de Christo imitando.<br>
+Elegantiarum centum Regulae.<br>
+Erasmi Declamatio.<br>
+Annaei Senecae Tragaediae.<br>
+Account of the Death of the Persecutors.<br>
+Delitiae Poetarrum Gallorum 3 Vol's.<br>
+Corn: Tacit Annalium Libri.<br>
+Plauti Comediae.<br>
+Apologia Celesiae Anglicanae.<br>
+Monseigeneur le Marquis.<br>
+Tullii Ciceronis Epistolae.<br>
+Politiani Epistolae.<br>
+</span><span class="audio-chunk" data-audio-id="7hosen">Censura Philosophia cartesiana.<br>
+Historia universalis.<br>
+Egidii Chronologia.<br>
+Atacrobius.<br>
+Blackmore's Prince Arthur.<br>
+Walkers Rhetoric.<br>
+Senecae Epistolae.<br>
+V. Paterculi Historia.<br>
+Heinsii Orationes.<br>
+Les Oevres de M. Scarron.<br>
+Quintus Curtius. Juvenal &amp; Perseus.<br>
+Gardineri Epistolae.<br>
+Renotii Rapini Hortorum Libri.<br>
+Blackmore's Creation.<br>
+Riders British Merlin.<br>
+Millars Universal Register.<br>
+Gentlemans Kalendar 4 Vol's.<br>
+Barclaii Satiricon<br>
+Sleidani de quatuor summis Imp:<br>
+De Arte bene moriendi.<br>
+Boethii de Consolatione Philosophiae.<br>
+Medetationes Augustini.<br>
+De Sapientia Veterum.<br>
+Lucretii Claudiani Carminae.<br>
+Pia Desideria. (A Poem)<br>
+Cororna Virtutum.<br>
+Ausonius.<br>
+De conservanda Valetudine.<br>
+Hexameron Rustique.<br>
+Hobbs de Cive.<br>
+Crucii Mercurius.<br>
+Vossius de Studiorum Ratione.<br>
+Plautus's Comedies.<br>
+Terence's Comedies.<br>
+Erasmi Colloquia.<br>
+Lucani Pharsalia.<br>
+Phaedri Fabulae.<br>
+Ovids Metamorphosis 2 Vol's.<br>
+Justini Hist: Libri.<br>
+Castaings Interest Book.<br>
+Dowel on Heresy.<br>
+</span><span class="audio-chunk" data-audio-id="73f9r4">Morgans Book of Roads 2 Vol's.<br>
+Anacreontis et Saphonis Carmina.<br>
+Ovidii Opera.<br>
+Buchanani Poemata.<br>
+Le Berger Fidele.<br>
+Horace, Virgil., Lucian.<br>
+Grammatica Greca, a Stevenson.<br>
+Letters between Ninon &amp; Evremond 2 Vol's.<br>
+Webb on Painting.<br>
+Almoran &amp; Hamet 2 Vol's.<br>
+Crito 2 Vol's.<br>
+Francis's Horace 4 Vol's.<br>
+Oldhams Works 2 Vol's.<br>
+Jewish Spy 5 Vol's.<br>
+Turkish Spy 8 Vol's.<br>
+La belle Assemble 4 Vol's.<br>
+Letters from an old Man to a young Prince 3 Vol.<br>
+Molieres Works 7 Vol's.<br>
+Prince of Abyssinia 2 Vol's.<br>
+Devil turn'd Hermit. 2 Vol's.<br>
+Addisons Works 3 Vol's.<br>
+Spectator 8 Vol's.<br>
+Tatler 4 Vol's.<br>
+Guardian 4 Vol's.<br>
+Broomes Homer 5 Vol's.<br>
+Popes Iliad 6 Vol's.<br>
+Norris's Miscellanies.<br>
+Nelsons Laws of England.<br>
+Hales Descents.<br>
+</span><span class="audio-chunk" data-audio-id="wc3vtp">Popes Odyssea 5 Vol's.<br>
+Delitiae Poetarum 2 Vol's.<br>
+Puffendorf de officio.<br>
+Janua Linguarum.<br>
+Whigs Supplication.<br>
+Cicero de officiis<br>
+Hoyles ——<br>
+Feltons Dissertations.<br>
+Petronii Satyricon:<br>
+Isocrates.<br>
+Fabulae variorum Auctorum.<br>
+French Spelling Dictionary.<br>
+Montaignes Essays.<br>
+Songe de Scipioni.<br>
+Poesies de Chaulieu.<br>
+Elements of Geometry.<br>
+Collins's Poems.<br>
+Martials Epigrams.<br>
+Rerum Scoticarum Libri.<br>
+L Maitre Italien.<br>
+Persees des Peres.<br>
+Ninii Epistolae.<br>
+Liste generale des Postes de France, neat in Copper-Plate.<br>
+Amusment of the Spa 2 Vol's.<br>
+The Actor.<br>
+Cockmans Tully.<br>
+King on the Heathen Gods.<br>
+Eloisa original Letters. 5 Vol's.<br>
+Hervey's Meditations 2 Vol's.<br>
+Mallets Works 3 Vol's.<br>
+Congreves Works 3 Vols.<br>
+Deism reveal'd 2 Vol's.<br>
+Dodds Beauties of Shakespear.<br>
+Collection of Poems 8 Vol's.<br>
+Rays Wisdom of God.<br>
+Vanbrughs Plays 2 Vol's.<br>
+</span><span class="audio-chunk" data-audio-id="04ory5">Clark on Education.<br>
+Brachers Farriery 2 Vol's.<br>
+Trapps Virgil 3 Vol's.<br>
+Tom Jones 4 Vol's.<br>
+Connoiseur 4 Vol's.<br>
+Swifts Works 13 Vol's.<br>
+Prelectiones Poeticae 2 Vol's.<br>
+Guardian.<br>
+Newtons Ladies Phil: 2 Vol's.<br>
+Henry &amp; Frances 4 Vol's.<br>
+Gay's Poems 2 Vol's.<br>
+School of Man.<br>
+Thompsons Works 4 Vol's.<br>
+Discourse on Toleration.<br>
+Letters from a Persian in England to his Friend at Home.<br>
+Shaftsburys Characteristics.<br>
+Impartial Philosopher 2 Vol's.<br>
+Paradise Lost.<br>
+Schikards Horologium Ebraium.<br>
+Trenchards Tracts 2 Vol's.<br>
+Reflections on Tar-Water.<br>
+Memoria-Tacknica.<br>
+English Grammar.<br>
+Juvenal French Translations<br>
+Observations on United Provinces.<br>
+Chronicon Carionis.<br>
+Latin Idioms.<br>
+Leonora 2 Vol's.<br>
+Cicero French Translation.<br>
+Hierionii Poemata 2 Vol's.<br>
+Janua trilinguis.<br>
+Intreciens sur les Sciences.<br>
+Tractatus, theologico Politicus.<br>
+De Obligatione Consientia.<br>
+Erasmus's Praise of Folly.<br>
+De Linguarum Artificio.<br>
+</span></p>
+<p data-block-id="6j5kic" data-audio-id="6j5kic"><br>
+[Valentine Made by Fithian for Priscilla Carter]<br>
+To Miss <em>Priscilla Carter</em>.<br>
+Presented as a Valentine.</p>
+<p data-block-id="zdc1bl"><span class="audio-chunk" data-audio-id="ilz6k7">When <em>Custom</em> calls I must away,<br>
+She calls me now, &amp; chides my Stay;<br>
+She asks my usual annual care,<br>
+To compliment some worthy Fair;<br>
+To hasten to <em>Apollo's</em> Shrine,<br>
+For Aid to form a <em>Valentine</em>.<br>
+But if <em>Apollo</em> I invoke,<br>
+Gay <em>Fancy</em> I shall sure provoke<br>
+Who swears these yearly Rhimes should be,<br>
+From Order, Sense, &amp; Learning free;<br>
+That if each line be fill'd with Stuff,<br>
+Twill please a Lady well enough<br>
+That Fancy only can inspire<br>
+A Youthful Heart with frantic Fire,<br>
+To write such inconsistent Lines,<br>
+As always please in Valentines;<br>
+That if Apollo lends his Aid,<br>
+And I address a well-bred Maid;<br>
+With Verses plain yet fill'd with sense,<br>
+The Girl would curse my Impudence;<br>
+</span><span class="audio-chunk" data-audio-id="ibla5j">Pedantic, earth-born Fellow! he,<br>
+A hobbling Tutor write to me!<br>
+Let him go teach his Scholars Greek,<br>
+Or learn, himself, to dance, to speak;<br>
+And learn to please, or never dare,<br>
+Disturb the Quiet of the Fair.<br>
+She spoke; but why should I obey,<br>
+What unsubstantial Phantoms say?<br>
+Yet <em>Fancy</em> urg'd her case so well,<br>
+No human Mind could guess or tell,<br>
+What hidden Scheme she had in View,<br>
+Nor what the <em>Baggage</em> meant to do:<br>
+'Till <em>Pallas</em> Queen of wisdom came,<br>
+And told the mischief of the Dame,<br>
+For Fancy, Madam, early knew,<br>
+Twas my Desire to write to you;<br>
+She therefore whisper'd in my Ear,<br>
+That you would nought but Nonsense hear<br>
+In hopes to baffle my Design,<br>
+</span><span class="audio-chunk" data-audio-id="9wd0hs">Or form a vulgar Valentine.<br>
+But Pallas told me what to do<br>
+If I design'd to write to you,<br>
+Make <em>Humour</em>, Truth, &amp; Sense conspire,<br>
+With genuine poetic-Fire,<br>
+To form a Song in Taste &amp; Ease,<br>
+Such would your Infant-Bosom please.<br>
+Now, Miss, accept in humble Lays,<br>
+My weak attempt to sing your Praise;<br>
+Nor think it rudeness when I try,<br>
+To hold your virtues up on high,<br>
+To shew their bright yet living Blaze<br>
+And make inraptured Numbers gaze;<br>
+<em>Slander</em> herself must disappear,<br>
+Or justify my Conduct here,<br>
+Since <em>Fancy</em>, <em>Wit</em>, &amp; <em>Pallas</em>, too,<br>
+Are all contending, Miss, for you.<br>
+I in the common sportful Way,<br>
+With pleasure now of you might say,<br>
+</span><span class="audio-chunk" data-audio-id="bk1482">That both your Eyes are glowing Darts,<br>
+Which only seen do wound our hearts;<br>
+That Venus' Son by her command<br>
+Waits always at your fair Right-Hand,<br>
+And that the <em>Loves</em> in Beauty drest,<br>
+Are always hov'ring near your Breast;<br>
+But, tho Such words appli'd to you,<br>
+In every sense should all be true;<br>
+And if you hear such pleasant Rhimes,<br>
+Sung in your Ear ten thousand Times:<br>
+Yet always doubt what makes you more,<br>
+Than ever <em>Mortal</em> was before.<br>
+When any Girl; with beauty drest,<br>
+And Innocence above the Rest,<br>
+Tho' <em>Fortune</em> has withheld her Store,<br>
+And left the blushing Maiden poor,<br>
+Yet Ladie's look with envious Eyes,<br>
+And well-born Men the <em>Angel</em> prize.<br>
+</span><span class="audio-chunk" data-audio-id="fjxj7x">Or when the God of Wealth is kind,<br>
+Who does not <em>worth</em> nor <em>Beauty</em> mind,<br>
+And gives some sordid <em>Woman</em> Gold,<br>
+Our foolish Sex is bought &amp; sold;<br>
+We cringe, &amp; court, &amp; sigh, &amp; whine<br>
+And swear the Nymph is quite divine.<br>
+And sometimes, tho' Examples here,<br>
+Exceeding seldom do appear,<br>
+When a good Girl of solid sense,<br>
+Who does not make the least pretence,<br>
+To what our Fancies rate so high,<br>
+A great estate &amp; sparkling Eye;<br>
+Who knows tis only want of these,<br>
+Makes her incapable to please,<br>
+And therefore Studies hard to find,<br>
+And plant such Virtues in her Mind<br>
+As shall the place of Friends supply<br>
+With constant mirthful Company:<br>
+Sometimes these Virtues far outdo,<br>
+</span><span class="audio-chunk" data-audio-id="vhdqu7">The power of <em>wealth</em> &amp; <em>Beauty</em> too,<br>
+And make a low-born Virgin rise,<br>
+To seem a <em>Goddess</em> in our Eyes.<br>
+But when we image in our Mind,<br>
+Beauty, &amp; Wealth, &amp; Genius join'd,<br>
+And see them all to one belong,<br>
+The Colours are so bright so strong;<br>
+None can resist the powerful Blaze<br>
+But all with <em>Love</em>, &amp; <em>Rapture</em> gaze<br>
+If Madam, my Presage be true,<br>
+I may apply all these to you;<br>
+And free from <em>Fear</em>, or <em>Interest</em> say,<br>
+That on some happy Future Day,<br>
+When years shall have the <em>worth</em> exprest,<br>
+Which yet lies prison'd in your Breast;<br>
+And settled more the charming Grace,<br>
+Of grave <em>good Humour</em> in your Face;<br>
+As you have been by <em>Fortune</em> blest,<br>
+</span><span class="audio-chunk" data-audio-id="xgvwb4">And born of <em>Fame</em>, &amp; <em>Wealth</em> possest,<br>
+Those full-blown Charms the world will see,<br>
+And with one common voice agree,<br>
+That such perfection is design'd<br>
+To be a pattern for Mankind.<br>
+Sure then I've cause with Heart sincere,<br>
+To bless the <em>Chance</em> which led me here,<br>
+And plac'd me down by <em>Wisdom's</em> Flow'r,<br>
+Which still grows lovelier every Hour;<br>
+Whose tender Branches bud &amp; shoot<br>
+And promise early useful Fruit;<br>
+Tho' <em>Chance</em> has given me in Care,<br>
+To Nurse this plant &amp; make it fair,<br>
+Yet generous <em>Nature</em> had before,<br>
+Been so unsparing of her Store,<br>
+That unemploy'd, with wondering Eyes,<br>
+I only stand, &amp; see it rise!<br>
+</span></p>
+<p data-block-id="4ekvkk-4" data-audio-id="4ekvkk-4">Philip. V Fithian.</p>
+<table data-block-id="lgwwb0" data-audio-id="lgwwb0">
+<tbody>
+<tr>
+<td style="text-align: left;">Westmorland-County</td>
+<td style="text-align: left;">}</td>
+</tr>
+<tr>
+<td style="text-align: left;">Virginia</td>
+<td style="text-align: left;">}</td>
+</tr>
+<tr>
+<td style="text-align: left;">February 2d: 1774.</td>
+<td style="text-align: left;">}</td>
+</tr>
+</tbody>
+</table>
+<script type="application/json" id="audio-manifest">[{"id":"d0dkos","src":"/audio/fithian/d0dkos.mp3"},{"id":"b2309i","src":"/audio/fithian/b2309i.mp3"},{"id":"7rfis3","src":"/audio/fithian/7rfis3.mp3"},{"id":"qltcx8","src":"/audio/fithian/qltcx8.mp3"},{"id":"e83mga","src":"/audio/fithian/e83mga.mp3"},{"id":"tt1gcc","src":"/audio/fithian/tt1gcc.mp3"},{"id":"toklvd","src":"/audio/fithian/toklvd.mp3"},{"id":"kcl3dv","src":"/audio/fithian/kcl3dv.mp3"},{"id":"f8rik3","src":"/audio/fithian/f8rik3.mp3"},{"id":"t0vixw","src":"/audio/fithian/t0vixw.mp3"},{"id":"p0ush1","src":"/audio/fithian/p0ush1.mp3"},{"id":"poqggf","src":"/audio/fithian/poqggf.mp3"},{"id":"r9m8pm","src":"/audio/fithian/r9m8pm.mp3"},{"id":"tsojgg","src":"/audio/fithian/tsojgg.mp3"},{"id":"9cffye","src":"/audio/fithian/9cffye.mp3"},{"id":"49eaz2","src":"/audio/fithian/49eaz2.mp3"},{"id":"ih3jjk","src":"/audio/fithian/ih3jjk.mp3"},{"id":"98cey6","src":"/audio/fithian/98cey6.mp3"},{"id":"efjetq","src":"/audio/fithian/efjetq.mp3"},{"id":"cpg2cr","src":"/audio/fithian/cpg2cr.mp3"},{"id":"g99xtk","src":"/audio/fithian/g99xtk.mp3"},{"id":"puhs03","src":"/audio/fithian/puhs03.mp3"},{"id":"4sjxe9","src":"/audio/fithian/4sjxe9.mp3"},{"id":"z3njgm","src":"/audio/fithian/z3njgm.mp3"},{"id":"7hosen","src":"/audio/fithian/7hosen.mp3"},{"id":"73f9r4","src":"/audio/fithian/73f9r4.mp3"},{"id":"wc3vtp","src":"/audio/fithian/wc3vtp.mp3"},{"id":"04ory5","src":"/audio/fithian/04ory5.mp3"},{"id":"6j5kic","src":"/audio/fithian/6j5kic.mp3"},{"id":"ilz6k7","src":"/audio/fithian/ilz6k7.mp3"},{"id":"ibla5j","src":"/audio/fithian/ibla5j.mp3"},{"id":"9wd0hs","src":"/audio/fithian/9wd0hs.mp3"},{"id":"bk1482","src":"/audio/fithian/bk1482.mp3"},{"id":"fjxj7x","src":"/audio/fithian/fjxj7x.mp3"},{"id":"vhdqu7","src":"/audio/fithian/vhdqu7.mp3"},{"id":"xgvwb4","src":"/audio/fithian/xgvwb4.mp3"},{"id":"4ekvkk-4","src":"/audio/fithian/4ekvkk-4.mp3"},{"id":"lgwwb0","src":"/audio/fithian/lgwwb0.mp3"}]</script></div>
+</div>
+</body>
+</html>

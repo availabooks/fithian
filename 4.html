@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Journal & Letters of Philip Vickers Fithian</title>
+<!-- external libraries -->
+<script src="https://unpkg.com/turndown/dist/turndown.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/vanjs-org/van/public/van-1.6.1.nomodule.min.js" type="text/javascript"></script>
+<!-- font links -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet"/>
+<!-- button icon -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link rel="stylesheet" href="https://availabooks.org/dev/css.css"/>
+<script src="https://availabooks.org/dev/reader-store.js" defer></script>
+<script src="https://availabooks.org/dev/synced-storage.js" defer></script>
+<script src="https://availabooks.org/dev/notes-store.js" defer></script>
+<script src="https://availabooks.org/dev/save-status.js" defer></script>
+<script src="https://availabooks.org/dev/page-volume.js" defer></script>
+<script src="https://availabooks.org/dev/system.js" defer></script>
+<script src="https://availabooks.org/dev/audio-player.js" defer></script>
+<script src="https://availabooks.org/dev/feedback.js" defer></script>
+<script src="https://availabooks.org/dev/annotations-anchor.js" defer></script>
+<script src="https://availabooks.org/dev/annotations.js" defer></script>
+<script type="text/javascript">
+	// `|| location.origin` matters even though https://availabooks.org is
+	// usually "" (root-relative, see the <head> comment above): several
+	// frozen tools/system-files modules (assessment.js, sql.js) branch on
+	// `window.SYSTEM_FILES_BASE` being *truthy* to decide "are we
+	// Cloudflare-hosted at all" before building their own lazy-load URLs —
+	// an empty string would read as false and misroute them into decommissioned
+	// Blogger-JSONP code. This keeps the static tags above root-relative
+	// (fast, no extra hop) while still giving those modules a real,
+	// always-truthy origin to build their own dev-relative
+	// URLs from.
+	const SYSTEM_FILES_BASE = "https://availabooks.org" || location.origin
+	const SYSTEM_VERSION = "dev"
+	// Mirrored onto window so other system modules (sql.js, assessment.js,
+	// etc.) can still build SYSTEM_FILES_BASE/SYSTEM_VERSION-relative URLs
+	// for scripts they only decide to lazily load once the page is already
+	// running (e.g. sql-grader.js).
+	window.SYSTEM_FILES_BASE = SYSTEM_FILES_BASE
+	window.SYSTEM_VERSION = SYSTEM_VERSION
+
+    function loadCrossOrigin(src){
+        const script = document.createElement("script");
+        script.src = src
+        document.head.appendChild(script);
+    }
+
+    // Still needed: other frozen system modules (sql.js, websql.js,
+    // assessment.js) make their own independent Blogger JSONP calls with
+    // &callback=loadCode — this isn't dead code just because our own
+    // system.js/css.css loading stopped using it.
+    function loadCode(x){
+      injectJs(x.feed.entry[0].content.$t)
+    }
+
+    function injectJs(code){
+      const s = document.createElement(`script`)
+      s.replaceChildren(code)
+      document.head.appendChild(s)
+    }
+
+    function loadBook() {
+      // Unlike Blogger, this page's own origin serves book.json as a plain
+      // static JSON asset (see staticSite.js's buildBookJson) — no feed
+      // shape to unwrap, just fetch and hand it to initialize(). Relative
+      // (not root-relative) so it still resolves correctly when served
+      // under a path prefix (e.g. availabooks.org/js/).
+      fetch('book.json')
+        .then((response) => response.json())
+        .then((bookInfo) => initialize(bookInfo));
+    }
+  </script>
+</head>
+<body>
+<div id="msg-galley"></div>
+<div class="index-boxnbt">
+<header class="entry-header" style="display:flex;align-items:center;justify-content:space-between;">
+<button type="button" class="material-symbols-outlined menu-button open-menu-button" onclick="showMenu()" aria-label="Contents and tools" aria-controls="menu" aria-expanded="false">menu</button>
+<h1 class="post-title entry-title" itemprop="headline"><span id='title'>July 1773</span></h1>
+<button type="button" class="material-symbols-outlined menu-button login-button" onclick="handleLogin()" title="Log in" aria-label="Log in" aria-expanded="false">person</button>
+</header>
+<div id="menu" role="dialog" aria-label="Contents and tools" hidden></div>
+<div class="post-body entry-content" data-pagefind-body><h1 data-pagefind-meta="title" data-block-id="j8bg2d" data-audio-id="j8bg2d">Chapter 4: July 1773</h1><h2 data-number="4.1" id="andrew-hunter1-jr.-to-philip-vickers-fithian" data-block-id="z26qgw" data-audio-id="z26qgw"><span class="header-section-number">4.1</span> Andrew Hunter,<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> Jr., to Philip Vickers Fithian</h2>
+<p data-block-id="o93s6d" data-audio-id="o93s6d">Nassau-Hall June 26th 1773.</p>
+<p data-block-id="5m6ruz" data-audio-id="5m6ruz">Sir.</p>
+<p data-block-id="tt1hlr" data-audio-id="tt1hlr">I expected notwithstanding your small offence you would have let me know before this time whether you had made any determination different from what you designed when I left you. If you design teaching before you get into business, there are now several considerable offers made to young men who are willing to go to Virginia by some of the first gentlemen in the colony; one particularly who will give as good as 60£, the best accomodations, a room to study in and the advantage of a library, a horse kept and a servant to wait upon you.</p>
+<p data-block-id="rx3be4" data-audio-id="rx3be4">Dr Witherspoon<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> is very fond of getting a person to send him. I make no kind of doubt but if you were to write to the doctor but he would engage it to you, the terms are exactly as I write you as I have informed myself that I might let you know—</p>
+<p data-block-id="sc3ile" data-audio-id="sc3ile">There are a number of our friends and class-mates getting into business as fast as possible, whether they are called or not I cannot pretend to judge, this much I would say that I think it is not any ones duty to run too fast. No less than four Debow, Reese, McCorkle, Allen, under trials by a presbytery, and Bryan<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> trying to get license to plead law in some of the best courts on the continent, if infamy were law or lies were Gospel he might get license either to plead or preach.</p>
+<p data-block-id="zqpmjy" data-audio-id="zqpmjy">We have had the pleasure of Laura's<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> company here for some weeks past, I hope you will not envy us considering that continual pleasure is too much for such mortals as we to bear.</p>
+<p data-block-id="9ygcll" data-audio-id="9ygcll">I beg that you may no longer refrain from writing, as I should be very glad to hear many things from you and other of my friends in Cohansie which you can relate with little trouble. If you have been trying with me who could keep from writing longest, I own fairly beat. The number of our students are considerably increased, and our school consists of thirty-nine—I have heard there are some disagreeable stories going through your country I wish you would let me know something about them. Doctr Ward spent part of yesterday with me in his return.</p>
+<p data-block-id="l74ec0" data-audio-id="l74ec0">My love to Mr and Mrs Green.</p>
+<p data-block-id="g79lqi" data-audio-id="g79lqi">I am, Sir,<br>
+Your very friend,</p>
+<p data-block-id="hqan54" data-audio-id="hqan54">Andw Hunter.</p>
+<h2 data-number="4.2" id="july-1-1773" data-block-id="si86jx" data-audio-id="si86jx"><span class="header-section-number">4.2</span> July 1 [1773]</h2>
+<p data-block-id="0snq4h" data-audio-id="0snq4h">Rose at five. Read in the greek Testament, the third Chapter of the Acts. Breakfasted at seven. Busy the greater part of this Day in coppying off some loose miscellanous Pieces. P. M. Read the Spectator in my Course. Received in the Evening, by the Stage, a Letter from Mr and: Hunter jur In which he invites me to remove, &amp; accept a School, of very considerable Consequence, in Virginia. He also informs me that four of our Class-Mates, are on Trial, under a Presbytery, for Preachers; &amp; one has applied for Licence to plead Law in Maryland; Poor Boys! hard they push to be in the midst of Tumult, &amp; Labour.</p>
+<h2 data-number="4.3" id="philip-v.-fithian-to-andrew-hunter-jr." data-block-id="8ydxzn" data-audio-id="8ydxzn"><span class="header-section-number">4.3</span> Philip V. Fithian To Andrew Hunter, Jr.</h2>
+<p data-block-id="nlrez0" data-audio-id="nlrez0">Deerfield July 3. 1773.</p>
+<p data-block-id="ny2biq" data-audio-id="ny2biq">Sir</p>
+<p data-block-id="obkd9f"><span class="audio-chunk" data-audio-id="s5906q">I am sorry you impute neglect of writing in me to so wrong a cause, as an old trivial offense, I confess that I am to blame, and am willing to stand reproved by you, for having been so long silent. If I should offer any thing in excuse it would be great hurry arising from the duty of my station, on which account I have wrote only two or three letters since you left us. The school in town, which I had in view, as I make no doubt you know, is now occupied by Mr <em>Lynn</em>. And the terms of the school at <em>Blandensburg</em> are I think too low, to divert me from the course of my business. </span><span class="audio-chunk" data-audio-id="vv3634">I would not however forego a good offer in a school abroad, for some short time. What you write concerning the offer of a Gentleman in Virginia, is, I think of considerable consequence, provided the conditions of teaching are not over burdensome; I should speedily agree to go and apply for the place, were I made satisfied as to this.</span></p>
+<p data-block-id="9kk9jv"><span class="audio-chunk" data-audio-id="xj9uen">I shall however, beg the assistance of your friendship, to enquire in what county the school is; what number and degrees of scholars there are; and if you think the place suitable, and if the Docter shall think proper to appoint me to it, I am not unwilling to remove and accept it. Please to mention this to the Docter; and if he has not engaged a teacher, and is pleased to accept me, I hope you will acquaint me as speedily as may be, with what you can learn as to the time of beginning, the custom of the school, &amp;c. </span><span class="audio-chunk" data-audio-id="2lj05h">You mentioned four in your last, who have applied to Presbytery, and are on tryal, I can tell you another, Mr Heith; he applied to the Philadelphia Presbytery; but came to town, I understood so late, that before he made application the Presbytery was dissolved, some of the Members however, being still in town, at his request, gave him sundry pieces of exercise, which it is expected the Presbytery will acknowledge, so that he is the fifth out of our class who is designing soon to appear in public!</span></p>
+<p data-block-id="pgbbgw" data-audio-id="pgbbgw">I am Sir yours, &amp;c.</p>
+<p data-block-id="od58n6" data-audio-id="od58n6">Philip. V. Fithian</p>
+<h2 data-number="4.4" id="fryday-july-30" data-block-id="jzxaki" data-audio-id="jzxaki"><span class="header-section-number">4.4</span> Fryday july 30</h2>
+<p data-block-id="ry0rfq" data-audio-id="ry0rfq">Rose pretty early. Breakfasted with Mrs <em>Buck</em>. Wrote a Note, after Breakfast to Holinshead. Soon after which, I set out for Home, &amp; by the favour of a young man who lodges at Mr Bucks I rode to the Ferry, &amp; was home by eleven.</p>
+<p data-block-id="lo8b5f" data-audio-id="lo8b5f">Received several Letters by the Stage to Day; One especially from Mr Hunter, in which I am pressed to accept the proposal by the Gentleman in Virginia. The Offer is very proffitable; Colonel <em>Carter</em> has four Sons. To a private Tutor for which he proposes to give sixty-five Pounds pr Year; find him all Accomodations; Allow him a Room for his own Study; And the Use of an eligant Library of Books; A Horse to ride; &amp; a Servant to Wait. I am inclined to go, but dont meet with much Encouragement from those who have the Direction of my Studies.</p>
+<p data-block-id="f3hpnw" data-audio-id="f3hpnw">We had Company in the Afternoon; &amp; expected Miss <em>Grimes</em>, &amp; Miss Ewing, til Evening, but they never came.</p>
+<h2 data-number="4.5" id="saturday-july-31" data-block-id="hnc4af" data-audio-id="hnc4af"><span class="header-section-number">4.5</span> Saturday july 31</h2>
+<p data-block-id="2vozta" data-audio-id="2vozta">Rose early. After Breakfast rode to Deerfield, &amp; consulted with Mr Green<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> but he gives only his usual Indifference; Dined at Mr <em>Nathan Leeks</em>, the Day excessive hot; Drank Tea at Mrs <em>Pecks</em>.<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a> &amp; returned in the Evening to Greenwich.</p>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>Philip Vickers Fithian had left his home at Cohansie, New Jersey, in 1770, at the age of twenty-three, to enter the College of New Jersey at Princeton. Nassau Hall was the principal structure of the college, and the institution was often familiarly referred to by that name. Fithian was graduated there in September 1772. His parents had both died suddenly during the previous February. Andrew Hunter, Jr., of Cohansie, who wrote this letter, was the nephew of the Reverend Andrew Hunter, Sr., of Greenwich, New Jersey, under whom Philip was at this time studying Hebrew in connection with his preparation for the ministry.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Dr. John Witherspoon (1723-1794), a Scottish Presbyterian clergyman, served as president of the College of New Jersey at Princeton intermittently from 1768 until his death in 1794. A staunch Calvinist, Witherspoon exerted a strong influence on American educational, religious, and political development. Owing largely to the labors of his former students, a number of whom went as clergymen and tutors to the Southern colonies, his influence was very extensive in that region.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>John Debow, Oliver Reese, Samuel McCorkle and Moses Allen, and Andrew Bryan. With the exception of Andrew Bryan of Baltimore who was admitted to the bar, all of these young men were licensed as Presbyterian ministers.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>Elizabeth Beatty, Fithian's "Laura," frequently visited in the home of her brother, Dr. John Beatty, who lived at Princeton. Fithian had known Elizabeth earlier in the home of her sister, the wife of the Reverend Enoch Green, a Presbyterian minister of Deerfield, New Jersey, under whom he had prepared for college. Cf. Williams, John, ed., <em>The Journals and Letters of Philip Vickers Fithian, 1767-1774</em>, p. 55, fn. 3.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>The Reverend Enoch Green.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p>Mrs. Peck was the mother of Fithian's friend, John Peck of Deerfield. The two boys had studied together under the Reverend Enoch Green, and had later been classmates at Princeton. John Peck succeeded Fithian as tutor of the Carter children at Nomini Hall in 1774, and later married Anne Tasker or "Nancy" Carter, and settled in Richmond County, Virginia.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+<script type="application/json" id="audio-manifest">[{"id":"j8bg2d","src":"/audio/fithian/j8bg2d.mp3"},{"id":"z26qgw","src":"/audio/fithian/z26qgw.mp3"},{"id":"o93s6d","src":"/audio/fithian/o93s6d.mp3"},{"id":"5m6ruz","src":"/audio/fithian/5m6ruz.mp3"},{"id":"tt1hlr","src":"/audio/fithian/tt1hlr.mp3"},{"id":"rx3be4","src":"/audio/fithian/rx3be4.mp3"},{"id":"sc3ile","src":"/audio/fithian/sc3ile.mp3"},{"id":"zqpmjy","src":"/audio/fithian/zqpmjy.mp3"},{"id":"9ygcll","src":"/audio/fithian/9ygcll.mp3"},{"id":"l74ec0","src":"/audio/fithian/l74ec0.mp3"},{"id":"g79lqi","src":"/audio/fithian/g79lqi.mp3"},{"id":"hqan54","src":"/audio/fithian/hqan54.mp3"},{"id":"si86jx","src":"/audio/fithian/si86jx.mp3"},{"id":"0snq4h","src":"/audio/fithian/0snq4h.mp3"},{"id":"8ydxzn","src":"/audio/fithian/8ydxzn.mp3"},{"id":"nlrez0","src":"/audio/fithian/nlrez0.mp3"},{"id":"ny2biq","src":"/audio/fithian/ny2biq.mp3"},{"id":"s5906q","src":"/audio/fithian/s5906q.mp3"},{"id":"vv3634","src":"/audio/fithian/vv3634.mp3"},{"id":"xj9uen","src":"/audio/fithian/xj9uen.mp3"},{"id":"2lj05h","src":"/audio/fithian/2lj05h.mp3"},{"id":"pgbbgw","src":"/audio/fithian/pgbbgw.mp3"},{"id":"od58n6","src":"/audio/fithian/od58n6.mp3"},{"id":"jzxaki","src":"/audio/fithian/jzxaki.mp3"},{"id":"ry0rfq","src":"/audio/fithian/ry0rfq.mp3"},{"id":"lo8b5f","src":"/audio/fithian/lo8b5f.mp3"},{"id":"f3hpnw","src":"/audio/fithian/f3hpnw.mp3"},{"id":"hnc4af","src":"/audio/fithian/hnc4af.mp3"},{"id":"2vozta","src":"/audio/fithian/2vozta.mp3"}]</script></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "build": "1.0.0",
+  "pandoc": "3.14",
+  "builtAt": "2026-12-07T23:01:06.143Z",
+  "slug": "fithian",
+  "target": "availabooks",
+  "repository": "availabooks/fithian",
+  "commit": "7ea6c028c1b5a2b128d43e3d05c0912a5e6565c1",
+  "catalog": {
+    "title": "Journal & Letters of Philip Vickers Fithian",
+    "authors": [
+      "Philip Vickers Fithian"
+    ],
+    "subject": "Primary sources",
+    "description": "The 1773–74 journal and letters of a young tutor living with the Carter family at Nomini Hall, with introductions on colonial Virginia.",
+    "chapters": 20
+  }
+}
