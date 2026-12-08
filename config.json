@@ -117,5 +117,10 @@
   },
   "system": "dev",
   "chapterLabel": "Chapter",
-  "audioEnabled": true
+  "audioEnabled": true,
+  "narration": {
+    "voices": {
+      "heading": "aaron_byte"
+    }
+  }
 }
