@@ -120,7 +120,8 @@
   "audioEnabled": true,
   "narration": {
     "voices": {
-      "heading": "aaron_byte"
+      "heading": "aaron_byte",
+      "body": "academic_professor_vibe"
     }
   }
 }
