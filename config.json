@@ -120,7 +120,7 @@
   "audioEnabled": true,
   "narration": {
     "voices": {
-      "heading": "aaron_byte",
+      "heading": "adventurous_explorer_guide",
       "body": "academic_philosopher_professor"
     }
   }
